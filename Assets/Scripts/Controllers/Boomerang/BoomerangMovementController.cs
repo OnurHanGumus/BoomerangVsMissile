@@ -159,10 +159,9 @@ namespace Controllers
             float baseSpeed = boomerangData != null ? boomerangData.Speed : 5f;
             float baseThrowSpeed = baseSpeed + (_progress * 10f);
             float speed = baseThrowSpeed * _manager.EffectiveReturnSpeedMultiplier;
-            Vector3 recallVelocity = toTarget.normalized * speed;
-            _rig.linearVelocity = recallVelocity;
+            float distanceToTarget = toTarget.magnitude;
 
-            if (toTarget.sqrMagnitude <= 0.25f || Vector3.Dot(recallVelocity, toTarget) <= 0f)
+            if (distanceToTarget <= 0.5f || speed <= 0f)
             {
                 transform.position = _initializePos;
                 _isEmergencyRecalling = false;
@@ -171,7 +170,12 @@ namespace Controllers
                 _rig.linearVelocity = Vector3.zero;
                 _rig.angularVelocity = Vector3.zero;
                 BoomerangSignals.Instance.onBoomerangHasReturned?.Invoke();
+                return;
             }
+
+            // Keep the final physics step from overshooting the recall target.
+            float recallSpeed = Mathf.Min(speed, distanceToTarget / Time.fixedDeltaTime);
+            _rig.linearVelocity = (toTarget / distanceToTarget) * recallSpeed;
         }
 
         #endregion

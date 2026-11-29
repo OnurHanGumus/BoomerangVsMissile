@@ -31,10 +31,13 @@ MonoBehaviour:
     assemblyNames:
     - Assembly-CSharp-firstpass
     - MCPForUnity.Runtime
+    - Zenject
+    - Zenject-TestFramework
     - Assembly-CSharp
     - CFXRDemo
     - PPv2URPConverters
     - MCPForUnity.Editor
+    - Extenject-Async
     - RichTap
     - RichTap.Editor
     - GoogleMobileAds.Editor
