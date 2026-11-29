@@ -17,10 +17,10 @@ namespace Data.ValueObject
         public GameObject Prefab;
 
         [Header("Weapon Stats")]
-        [Range(3f, 30f)] public float Speed = 5f;
-        [Range(1f, 5f)] public float ReturnSpeedMultiplier = 1.25f;
+        [Range(3f, 100f)] public float Speed = 5f;
+        [Range(1f, 20f)] public float ReturnSpeedMultiplier = 1.25f;
         [Range(1, 10)] public int Damage = 1;
-        [Range(0.5f, 3f)] public float SizeMultiplier = 1f;
+        [Range(0.5f, 10f)] public float SizeMultiplier = 1f;
         public BoomerangTierEnums Tier;
 
         [Header("Unlock Requirements")]
@@ -54,6 +54,14 @@ namespace Data.ValueObject
                     return 160;
                 case BoomerangTierEnums.Tier4:
                     return 400;
+                case BoomerangTierEnums.Tier5:
+                    return 650;
+                case BoomerangTierEnums.Tier6:
+                    return 950;
+                case BoomerangTierEnums.Tier7:
+                    return 1300;
+                case BoomerangTierEnums.Tier8:
+                    return 1700;
                 default:
                     return 0;
             }

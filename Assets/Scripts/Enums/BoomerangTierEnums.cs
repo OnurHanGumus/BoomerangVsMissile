@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 
 namespace Enums
 {
@@ -9,5 +9,9 @@ namespace Enums
         Tier2,
         Tier3,
         Tier4,
+        Tier5,
+        Tier6,
+        Tier7,
+        Tier8,
     }
 }

@@ -14,8 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_Boomerangs
   Tier1UnlockLevel: 0
   Tier2UnlockLevel: 35
-  Tier3UnlockLevel: 120
-  Tier4UnlockLevel: 250
+  Tier3UnlockLevel: 65
+  Tier4UnlockLevel: 90
+  Tier5UnlockLevel: 150
+  Tier6UnlockLevel: 280
+  Tier7UnlockLevel: 340
+  Tier8UnlockLevel: 450
   Boomerangs:
   - Id: 0
     Title: Classic V-Curve
@@ -47,6 +51,261 @@ MonoBehaviour:
     ThemeColor: {r: 1, g: 0.2, b: 0.7, a: 1}
     HandLocalPosition: {x: -0.238, y: 0.137, z: -0.163}
     HandLocalEulerAngles: {x: 87.03912, y: 195.50125, z: 38.983047}
+  - Id: 26
+    Title: Boomerang 27
+    Description: Boomerang 27
+    Price: 25000
+    Icon: {fileID: 21300000, guid: 58d3ce53a03544499728e13fb20dd182, type: 3}
+    Prefab: {fileID: 3374490990581000655, guid: 885ec8cb25be10b4d8e0060fe8a893c4, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 0
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 30
+    Title: Boomerang 31
+    Description: Boomerang 31
+    Price: 33000
+    Icon: {fileID: 21300000, guid: 63d7a6d8464748cc904b31e4daaab5b0, type: 3}
+    Prefab: {fileID: 4854504472436649425, guid: 6de73dc5beeb12748acf5dd77afeec6c, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 0
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 33
+    Title: Boomerang 34
+    Description: Boomerang 34
+    Price: 39000
+    Icon: {fileID: 21300000, guid: 190c3a843d104ebba55c0e15a3e23ed0, type: 3}
+    Prefab: {fileID: 6109797225236554728, guid: b0c4181a289c6a44eb671b67f8e1ab8e, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 0
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 52
+    Title: Boomerang 53
+    Description: Boomerang 53
+    Price: 77000
+    Icon: {fileID: 21300000, guid: 162b067984d648d4b1f7af3d30dccb29, type: 3}
+    Prefab: {fileID: 7029076496806569273, guid: 735f232f2dfc18f46a5913e4478975e5, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 0
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 58
+    Title: Boomerang 59
+    Description: Boomerang 59
+    Price: 89000
+    Icon: {fileID: 21300000, guid: 0b2bedd666dd41caa37c90c229845546, type: 3}
+    Prefab: {fileID: 8843577879326605083, guid: 819f3fb2e06dde34fa6f1bc931173634, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 0
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 29
+    Title: Boomerang 30
+    Description: Boomerang 30
+    Price: 31000
+    Icon: {fileID: 21300000, guid: dbd75c6ea715422b9ceb86ddae6a4c40, type: 3}
+    Prefab: {fileID: 3287805870328109119, guid: ef1cf3b7b5c71aa448f79fc60c778c0b, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 1
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 32
+    Title: Boomerang 33
+    Description: Boomerang 33
+    Price: 37000
+    Icon: {fileID: 21300000, guid: ab2ddbb0f38b4196afcbb7456f5e36bf, type: 3}
+    Prefab: {fileID: 329249228232100510, guid: 0e323c1903700b74197f7a1b58c55fa5, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 1
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 34
+    Title: Boomerang 35
+    Description: Boomerang 35
+    Price: 41000
+    Icon: {fileID: 21300000, guid: d926f477bf7645ac820b2817577a668b, type: 3}
+    Prefab: {fileID: 8111226137214228111, guid: e048312e5ba15e54d9c9df20513d4c37, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 1
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 39
+    Title: Boomerang 40
+    Description: Boomerang 40
+    Price: 51000
+    Icon: {fileID: 21300000, guid: 15ca3c511ca74f61a6c4e92195a81c43, type: 3}
+    Prefab: {fileID: 3721268862279854470, guid: 673419efb962092409fc175b0f432419, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 1
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 45
+    Title: Boomerang 46
+    Description: Boomerang 46
+    Price: 63000
+    Icon: {fileID: 21300000, guid: feb06f7db9e14759a6d2daeaf803fa35, type: 3}
+    Prefab: {fileID: 5722137837121583446, guid: 6c73f40814fc09f49bd0cbdf02ec1764, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 1
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 43
+    Title: Boomerang 44
+    Description: Boomerang 44
+    Price: 59000
+    Icon: {fileID: 21300000, guid: 5f291b63dd734ddbb8272e57167f7f0e, type: 3}
+    Prefab: {fileID: 3721344381205274871, guid: 9409cf19b6133ad47b55dbcbf39b57cd, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 1
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 31
+    Title: Boomerang 32
+    Description: Boomerang 32
+    Price: 35000
+    Icon: {fileID: 21300000, guid: b110a0598be8431b8884551b8e9775d6, type: 3}
+    Prefab: {fileID: 163159435125712299, guid: 5a868f355ce4b5241b00569b77ae722c, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 2
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 36
+    Title: Boomerang 37
+    Description: Boomerang 37
+    Price: 45000
+    Icon: {fileID: 21300000, guid: ce5094b9f42941a8ab7a8aa9e1d09c8c, type: 3}
+    Prefab: {fileID: 2614123298616875467, guid: ed3f7a76bec0a0d4db9bb9ad9610c21e, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 2
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 38
+    Title: Boomerang 39
+    Description: Boomerang 39
+    Price: 49000
+    Icon: {fileID: 21300000, guid: d60949bb8cca4571b7d14346ad534c10, type: 3}
+    Prefab: {fileID: 4776692715619935383, guid: 8beb6abd98e213d488239d6b415f82ed, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 2
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 44
+    Title: Boomerang 45
+    Description: Boomerang 45
+    Price: 61000
+    Icon: {fileID: 21300000, guid: b5990aa3c8144bed8ce30e6a90d8a75a, type: 3}
+    Prefab: {fileID: 8433866958533096626, guid: 800c0b56add48174584776c790a7f376, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 2
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 51
+    Title: Boomerang 52
+    Description: Boomerang 52
+    Price: 75000
+    Icon: {fileID: 21300000, guid: f4682357c6be43fe9c3c1ec16d1437af, type: 3}
+    Prefab: {fileID: 7350487170202982118, guid: 99f180ef7a14e154998f327087217d19, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 2
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 53
+    Title: Boomerang 54
+    Description: Boomerang 54
+    Price: 79000
+    Icon: {fileID: 21300000, guid: 885631c4ab04402b99848b875874b76b, type: 3}
+    Prefab: {fileID: 4911948275064293748, guid: eb6ee5bb5454d0342a1f9d9e9e8b6300, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 2
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
   - Id: 1
     Title: Aero Talon
     Description: High-speed aerodynamic interceptor.
@@ -57,7 +316,7 @@ MonoBehaviour:
     ReturnSpeedMultiplier: 1.5
     Damage: 1
     SizeMultiplier: 0.6
-    Tier: 0
+    Tier: 3
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.2, g: 0.9, b: 0.6, a: 1}
     HandLocalPosition: {x: -0.115, y: 0.124, z: -0.161}
@@ -72,7 +331,7 @@ MonoBehaviour:
     ReturnSpeedMultiplier: 1.6
     Damage: 1
     SizeMultiplier: 0.6
-    Tier: 0
+    Tier: 3
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.9, g: 0.75, b: 0.2, a: 1}
     HandLocalPosition: {x: -0.164, y: 0.098, z: -0.178}
@@ -87,7 +346,7 @@ MonoBehaviour:
     ReturnSpeedMultiplier: 1.15
     Damage: 2
     SizeMultiplier: 0.7
-    Tier: 0
+    Tier: 3
     CustomUnlockLevel: -1
     ThemeColor: {r: 1, g: 0.25, b: 0.35, a: 1}
     HandLocalPosition: {x: -0.28, y: 0.124, z: -0.021}
@@ -102,7 +361,7 @@ MonoBehaviour:
     ReturnSpeedMultiplier: 1.1
     Damage: 1
     SizeMultiplier: 1
-    Tier: 0
+    Tier: 3
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.75, g: 0.3, b: 1, a: 1}
     HandLocalPosition: {x: -0.24, y: 0.124, z: -0.146}
@@ -117,11 +376,176 @@ MonoBehaviour:
     ReturnSpeedMultiplier: 1.1
     Damage: 2
     SizeMultiplier: 1
-    Tier: 0
+    Tier: 3
     CustomUnlockLevel: -1
     ThemeColor: {r: 1, g: 0.55, b: 0.1, a: 1}
     HandLocalPosition: {x: -0.224, y: 0.148, z: -0.154}
     HandLocalEulerAngles: {x: 80.95478, y: 278.1632, z: 189.74318}
+  - Id: 27
+    Title: Boomerang 28
+    Description: Boomerang 28
+    Price: 27000
+    Icon: {fileID: 21300000, guid: fac52ccd393c4746b512a91cb356fa57, type: 3}
+    Prefab: {fileID: 5735272814237121768, guid: be640d60ee35f3e4db5b0c0132ab3d69, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 3
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 28
+    Title: Boomerang 29
+    Description: Boomerang 29
+    Price: 29000
+    Icon: {fileID: 21300000, guid: bd4b8cab695f4436882a4b55dea2036f, type: 3}
+    Prefab: {fileID: 1622512051768175718, guid: 862e052f041094243ac0e1e428817c4d, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 4
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 35
+    Title: Boomerang 36
+    Description: Boomerang 36
+    Price: 43000
+    Icon: {fileID: 21300000, guid: f2569f79af6849a689181a71df85423d, type: 3}
+    Prefab: {fileID: 6474647946602099141, guid: 356e8941f8a31f94986e180a6dac4e28, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 4
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 37
+    Title: Boomerang 38
+    Description: Boomerang 38
+    Price: 47000
+    Icon: {fileID: 21300000, guid: 69036116fbaa4372b3cfa2bf454f3060, type: 3}
+    Prefab: {fileID: 1112059014530858511, guid: fecb9e3f85263424ebf0986a67c10b99, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 4
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 40
+    Title: Boomerang 41
+    Description: Boomerang 41
+    Price: 53000
+    Icon: {fileID: 21300000, guid: 08bd17ebfd2e4d89a0ad9dceacb620b2, type: 3}
+    Prefab: {fileID: 621702231123172122, guid: f6d3f14e3082b0d4486d0194908d65bd, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 4
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 41
+    Title: Boomerang 42
+    Description: Boomerang 42
+    Price: 55000
+    Icon: {fileID: 21300000, guid: b3f82dfc446f4a2a9c58ed1f64d1a7f2, type: 3}
+    Prefab: {fileID: 6239338949800609615, guid: 839b1a0a9b6ed4f478950fb3d3bf49b0, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 4
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 42
+    Title: Boomerang 43
+    Description: Boomerang 43
+    Price: 57000
+    Icon: {fileID: 21300000, guid: 38945872e63f42e4a59fe2d625b0bf81, type: 3}
+    Prefab: {fileID: 110852358849426232, guid: 6a78e00ae2e99aa4aa7e3d93e4c90c98, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 4
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 46
+    Title: Boomerang 47
+    Description: Boomerang 47
+    Price: 65000
+    Icon: {fileID: 21300000, guid: 451dccfcf6784d3cb54f5ea73c67e408, type: 3}
+    Prefab: {fileID: 4605823775883396533, guid: 938ec3655755aa344bd1b3d0af5cd9fe, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 4
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 48
+    Title: Boomerang 49
+    Description: Boomerang 49
+    Price: 69000
+    Icon: {fileID: 21300000, guid: 092717d678a74f5e95446b251f32c354, type: 3}
+    Prefab: {fileID: 5002254374409962589, guid: 35a3375e19bd37b40b5142732df214e8, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 4
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 47
+    Title: Boomerang 48
+    Description: Boomerang 48
+    Price: 67000
+    Icon: {fileID: 21300000, guid: 2f2518739d4d46f392e85826f3373021, type: 3}
+    Prefab: {fileID: 4924537472292902923, guid: 247c8b961647a3641af92c8cb66800a7, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 4
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 50
+    Title: Boomerang 51
+    Description: Boomerang 51
+    Price: 73000
+    Icon: {fileID: 21300000, guid: 001e715d787440df8374af356f20fb76, type: 3}
+    Prefab: {fileID: 7650684954176386521, guid: 5fd68d64bce628640b472d11aa717a61, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 4
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
   - Id: 6
     Title: Stealth Batwing Faceted
     Description: Shockwave wing with lightning return speed.
@@ -132,7 +556,7 @@ MonoBehaviour:
     ReturnSpeedMultiplier: 1.5
     Damage: 2
     SizeMultiplier: 1.1
-    Tier: 1
+    Tier: 5
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.1, g: 0.85, b: 1, a: 1}
     HandLocalPosition: {x: -0.205, y: 0.114, z: -0.025}
@@ -147,7 +571,7 @@ MonoBehaviour:
     ReturnSpeedMultiplier: 1.25
     Damage: 1
     SizeMultiplier: 1.2
-    Tier: 1
+    Tier: 5
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.4, g: 0.95, b: 0.2, a: 1}
     HandLocalPosition: {x: -0.227, y: 0.136, z: 0.045}
@@ -162,7 +586,7 @@ MonoBehaviour:
     ReturnSpeedMultiplier: 1.5
     Damage: 2
     SizeMultiplier: 1.4
-    Tier: 1
+    Tier: 5
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.5, g: 0.85, b: 1, a: 1}
     HandLocalPosition: {x: -0.276, y: 0.188, z: -0.053}
@@ -177,7 +601,7 @@ MonoBehaviour:
     ReturnSpeedMultiplier: 1.5
     Damage: 3
     SizeMultiplier: 1.3
-    Tier: 1
+    Tier: 5
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.6, g: 0.2, b: 0.85, a: 1}
     HandLocalPosition: {x: -0.107, y: 0.142, z: -0.172}
@@ -192,7 +616,7 @@ MonoBehaviour:
     ReturnSpeedMultiplier: 1.25
     Damage: 3
     SizeMultiplier: 1.3
-    Tier: 1
+    Tier: 5
     CustomUnlockLevel: -1
     ThemeColor: {r: 1, g: 0.85, b: 0.2, a: 1}
     HandLocalPosition: {x: -0.0968, y: 0.1388, z: -0.1538}
@@ -207,7 +631,7 @@ MonoBehaviour:
     ReturnSpeedMultiplier: 2.5
     Damage: 2
     SizeMultiplier: 1
-    Tier: 1
+    Tier: 5
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.9, g: 0.2, b: 0.2, a: 1}
     HandLocalPosition: {x: -0.262, y: 0.171, z: -0.154}
@@ -222,7 +646,7 @@ MonoBehaviour:
     ReturnSpeedMultiplier: 1.4
     Damage: 4
     SizeMultiplier: 1.4
-    Tier: 2
+    Tier: 6
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.2, g: 0.95, b: 0.85, a: 1}
     HandLocalPosition: {x: -0.207, y: 0.135, z: 0.013}
@@ -237,7 +661,7 @@ MonoBehaviour:
     ReturnSpeedMultiplier: 1.25
     Damage: 3
     SizeMultiplier: 1.3
-    Tier: 2
+    Tier: 6
     CustomUnlockLevel: -1
     ThemeColor: {r: 1, g: 0.3, b: 0.1, a: 1}
     HandLocalPosition: {x: -0.2687, y: 0.1425, z: 0.0344}
@@ -253,7 +677,7 @@ MonoBehaviour:
     ReturnSpeedMultiplier: 1.25
     Damage: 2
     SizeMultiplier: 2
-    Tier: 2
+    Tier: 6
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.1, g: 0.4, b: 0.8, a: 1}
     HandLocalPosition: {x: -0.1729, y: 0.129, z: -0.1076}
@@ -268,7 +692,7 @@ MonoBehaviour:
     ReturnSpeedMultiplier: 2.5
     Damage: 3
     SizeMultiplier: 1.4
-    Tier: 2
+    Tier: 6
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.7, g: 0.5, b: 1, a: 1}
     HandLocalPosition: {x: -0.104, y: 0.12, z: 0.011}
@@ -283,11 +707,56 @@ MonoBehaviour:
     ReturnSpeedMultiplier: 1.25
     Damage: 4
     SizeMultiplier: 1
-    Tier: 2
+    Tier: 6
     CustomUnlockLevel: -1
     ThemeColor: {r: 1, g: 0.65, b: 0.15, a: 1}
     HandLocalPosition: {x: 0.1727, y: 0.1535, z: 0.1976}
     HandLocalEulerAngles: {x: 84.79113, y: 74.30435, z: 179.99873}
+  - Id: 54
+    Title: Boomerang 55
+    Description: Boomerang 55
+    Price: 81000
+    Icon: {fileID: 21300000, guid: 234f1cc7e50248928cf595f50c495394, type: 3}
+    Prefab: {fileID: 7350073490123549879, guid: 8258da072d448f14b9282662b9bdf6fa, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 6
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 56
+    Title: Boomerang 57
+    Description: Boomerang 57
+    Price: 85000
+    Icon: {fileID: 21300000, guid: 42570e06b8b94373bcae2d60e3ef56a1, type: 3}
+    Prefab: {fileID: 6439224774098458166, guid: 353f9ac7110975b4aa454468625ff559, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 6
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 57
+    Title: Boomerang 58
+    Description: Boomerang 58
+    Price: 87000
+    Icon: {fileID: 21300000, guid: 3131e9d47b184c6ba9063f47187de961, type: 3}
+    Prefab: {fileID: 728709529003195008, guid: 684319bf43f58974d978758d41348d9d, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 6
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
   - Id: 18
     Title: Glacial Ice Shard
     Description: Multi-faceted frozen arctic crystal with fracture lines
@@ -298,7 +767,7 @@ MonoBehaviour:
     ReturnSpeedMultiplier: 1.4
     Damage: 4
     SizeMultiplier: 2
-    Tier: 3
+    Tier: 7
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.3, g: 0.5, b: 1, a: 1}
     HandLocalPosition: {x: -0.231, y: 0.13, z: -0.157}
@@ -313,7 +782,7 @@ MonoBehaviour:
     ReturnSpeedMultiplier: 1.25
     Damage: 4
     SizeMultiplier: 2
-    Tier: 3
+    Tier: 7
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.55, g: 0.65, b: 0.8, a: 1}
     HandLocalPosition: {x: -0.1, y: 0.132, z: -0.25}
@@ -328,7 +797,7 @@ MonoBehaviour:
     ReturnSpeedMultiplier: 2.5
     Damage: 5
     SizeMultiplier: 1.5
-    Tier: 3
+    Tier: 7
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.15, g: 0.85, b: 0.8, a: 1}
     HandLocalPosition: {x: -0.358, y: 0.1376, z: -0.025}
@@ -343,7 +812,7 @@ MonoBehaviour:
     ReturnSpeedMultiplier: 1.25
     Damage: 3
     SizeMultiplier: 1.46
-    Tier: 3
+    Tier: 7
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.4, g: 0.9, b: 0.7, a: 1}
     HandLocalPosition: {x: -0.0167, y: 0.1245, z: -0.195}
@@ -358,7 +827,7 @@ MonoBehaviour:
     ReturnSpeedMultiplier: 1.25
     Damage: 4
     SizeMultiplier: 1.7
-    Tier: 3
+    Tier: 7
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.7, g: 0.1, b: 0.6, a: 1}
     HandLocalPosition: {x: -0.081, y: 0.1555, z: -0.2017}
@@ -373,7 +842,7 @@ MonoBehaviour:
     ReturnSpeedMultiplier: 1.25
     Damage: 5
     SizeMultiplier: 1.5
-    Tier: 3
+    Tier: 7
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.6, g: 0.85, b: 1, a: 1}
     HandLocalPosition: {x: -0.193, y: 0.1445, z: 0.052}
@@ -388,7 +857,7 @@ MonoBehaviour:
     ReturnSpeedMultiplier: 3.5
     Damage: 4
     SizeMultiplier: 2.517
-    Tier: 3
+    Tier: 7
     CustomUnlockLevel: -1
     ThemeColor: {r: 1, g: 0.75, b: 0.3, a: 1}
     HandLocalPosition: {x: -0.281, y: 0.131, z: -0.092}
@@ -403,23 +872,218 @@ MonoBehaviour:
     ReturnSpeedMultiplier: 3.5
     Damage: 5
     SizeMultiplier: 2
-    Tier: 3
+    Tier: 7
     CustomUnlockLevel: -1
     ThemeColor: {r: 1, g: 0.15, b: 0.45, a: 1}
     HandLocalPosition: {x: -0.254, y: 0.107, z: -0.144}
     HandLocalEulerAngles: {x: 278.70413, y: 176.30818, z: 337.48706}
-  - Id: 26
-    Title: deneme
-    Description: deneme
-    Price: 23800
-    Icon: {fileID: 21300000, guid: c0d79aa7ac029c74fbb144e754526bf6, type: 3}
-    Prefab: {fileID: 8305168317822821725, guid: 6d04f68cfda996545aa8a4559f2050b9, type: 3}
-    Speed: 12.6
-    ReturnSpeedMultiplier: 2.48
-    Damage: 10
-    SizeMultiplier: 3
-    Tier: 3
+  - Id: 49
+    Title: Boomerang 50
+    Description: Boomerang 50
+    Price: 71000
+    Icon: {fileID: 21300000, guid: 62e5fca0f16a4ebb9bb71ac6ca9bc0bb, type: 3}
+    Prefab: {fileID: 881562831578596103, guid: 5951cf4bd3493944983cb60d913df4d8, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 7
     CustomUnlockLevel: -1
-    ThemeColor: {r: 1, g: 0.15, b: 0.45, a: 1}
-    HandLocalPosition: {x: -0.014, y: 0.097, z: 0.017}
-    HandLocalEulerAngles: {x: 83.93334, y: 260.68448, z: 72.820595}
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 55
+    Title: Boomerang 56
+    Description: Boomerang 56
+    Price: 83000
+    Icon: {fileID: 21300000, guid: a41086feb8d245468ed380169cfd15b9, type: 3}
+    Prefab: {fileID: 6993976719663624989, guid: e1d258c7118db42458820ad665f898ee, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 7
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 59
+    Title: Boomerang 60
+    Description: Boomerang 60
+    Price: 91000
+    Icon: {fileID: 21300000, guid: 81f81188d307434cb3a83522080ca90c, type: 3}
+    Prefab: {fileID: 7211630333831904948, guid: 29834e22c2889144e9095a52bacfbdbf, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 7
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 60
+    Title: Boomerang 61
+    Description: Boomerang 61
+    Price: 93000
+    Icon: {fileID: 21300000, guid: f242acfcbad2b6247825f168da7ad37e, type: 3}
+    Prefab: {fileID: 1524789192026081153, guid: 7df8f32f8d9cef94f9e0d4e954feb7f8, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 6
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 61
+    Title: Boomerang 62
+    Description: Boomerang 62
+    Price: 95000
+    Icon: {fileID: 21300000, guid: c0d79aa7ac029c74fbb144e754526bf6, type: 3}
+    Prefab: {fileID: 1158929628623526138, guid: ef86440b56e5bac459a484f07d025695, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 6
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 62
+    Title: Boomerang 63
+    Description: Boomerang 63
+    Price: 97000
+    Icon: {fileID: 21300000, guid: 199126a14a439614a93f8c7192fa28a7, type: 3}
+    Prefab: {fileID: 7222647659855174067, guid: 5fbacd4e5ac3c974bb77b1b42e547f43, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 7
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 63
+    Title: Boomerang 64
+    Description: Boomerang 64
+    Price: 99000
+    Icon: {fileID: 21300000, guid: 7148885df2fd89a43968924edd0e9b55, type: 3}
+    Prefab: {fileID: 1362872315159898782, guid: 46d25150b9c2a5048be93e5ea134444c, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 7
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 64
+    Title: Boomerang 65
+    Description: Boomerang 65
+    Price: 101000
+    Icon: {fileID: 21300000, guid: 7dda7a7bbba96bb49b6fef00a83ac16a, type: 3}
+    Prefab: {fileID: 4658104854747950565, guid: 3709c37528f0d4641a03c512f377eff6, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 7
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 65
+    Title: Boomerang 66
+    Description: Boomerang 66
+    Price: 103000
+    Icon: {fileID: 21300000, guid: e856340867d109a47b2244ecc3b94fa3, type: 3}
+    Prefab: {fileID: 7241083370772157509, guid: 5c640c910267a8d43970a1e416575f3b, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 7
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 66
+    Title: Boomerang 67
+    Description: Boomerang 67
+    Price: 105000
+    Icon: {fileID: 21300000, guid: b0c40dbbaf3153742afc61d88810fc21, type: 3}
+    Prefab: {fileID: 3254402709324268191, guid: 67f4402af50b6e747ae07071dd86fef7, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 7
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 67
+    Title: Boomerang 68
+    Description: Boomerang 68
+    Price: 107000
+    Icon: {fileID: 21300000, guid: 049cda43ac3c151479671991a552caa8, type: 3}
+    Prefab: {fileID: 5299469399751628862, guid: 2994c23d2e1b1c24b8683e745b560a00, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 7
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 68
+    Title: Boomerang 69
+    Description: Boomerang 69
+    Price: 109000
+    Icon: {fileID: 21300000, guid: 4fc5d1fc5629ed94591af5c9261685f1, type: 3}
+    Prefab: {fileID: 8686465645811207238, guid: 7cbf6114dd650424180c8b7b587c14d4, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 7
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 69
+    Title: Boomerang 70
+    Description: Boomerang 70
+    Price: 111000
+    Icon: {fileID: 21300000, guid: 04466a1479d2e694e8aed789c7756cae, type: 3}
+    Prefab: {fileID: 6095392021155389833, guid: b51ca92f919c880468902f05ca8d11ed, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 7
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+  - Id: 70
+    Title: Boomerang 71
+    Description: Boomerang 71
+    Price: 113000
+    Icon: {fileID: 21300000, guid: dc589c0a9491eec4faaa204a0e66f830, type: 3}
+    Prefab: {fileID: 6205747532064116310, guid: 83e24b80c4740374095eb1540a64caac, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 7
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}

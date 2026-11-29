@@ -13,6 +13,10 @@ namespace Data.UnityObject
         public int Tier2UnlockLevel = 35;
         public int Tier3UnlockLevel = 160;
         public int Tier4UnlockLevel = 400;
+        public int Tier5UnlockLevel = 650;
+        public int Tier6UnlockLevel = 950;
+        public int Tier7UnlockLevel = 1300;
+        public int Tier8UnlockLevel = 1700;
 
         [Header("Boomerang Catalog")]
         public List<BoomerangItemData> Boomerangs = new List<BoomerangItemData>();
@@ -29,6 +33,14 @@ namespace Data.UnityObject
                     return Tier3UnlockLevel;
                 case BoomerangTierEnums.Tier4:
                     return Tier4UnlockLevel;
+                case BoomerangTierEnums.Tier5:
+                    return Tier5UnlockLevel;
+                case BoomerangTierEnums.Tier6:
+                    return Tier6UnlockLevel;
+                case BoomerangTierEnums.Tier7:
+                    return Tier7UnlockLevel;
+                case BoomerangTierEnums.Tier8:
+                    return Tier8UnlockLevel;
                 default:
                     return 0;
             }
