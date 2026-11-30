@@ -366,12 +366,13 @@ namespace Commands
 
             for (int i = 0; i < boomerangsConfig.Boomerangs.Count; i++)
             {
-                var item = boomerangsConfig.Boomerangs[i];
-                if (item == null)
+                var itemAsset = boomerangsConfig.Boomerangs[i];
+                if (itemAsset == null)
                 {
                     continue;
                 }
 
+                BoomerangItemData item = itemAsset.Data;
                 bool isTierUnlocked = false;
                 if (BoomerangSignals.Instance != null)
                 {

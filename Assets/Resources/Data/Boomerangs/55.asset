@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc8a82c1e6f0d5546b7a6b0b23196df8, type: 3}
+  m_Name: 55
+  m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
+  Data:
+    Id: 24
+    Title: Celestial Wrath
+    Description: High-tech white composite hull with solar panel wings
+    Price: 21200
+    Icon: {fileID: 21300000, guid: 3bcdce688ee84b5391bab5515d86fa6c, type: 3}
+    Prefab: {fileID: 4994928663143384947, guid: ccf02f52383cdd74785f728b40c4e9ab, type: 3}
+    Speed: 14.3
+    ReturnSpeedMultiplier: 3.5
+    Damage: 4
+    SizeMultiplier: 2.517
+    Tier: 7
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 1, g: 0.75, b: 0.3, a: 1}
+    HandLocalPosition: {x: -0.281, y: 0.131, z: -0.092}
+    HandLocalEulerAngles: {x: 274.25528, y: 131.52211, z: 228.10046}

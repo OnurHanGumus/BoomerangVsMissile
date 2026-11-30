@@ -55,18 +55,19 @@ namespace BoomerangEditor
                 bool modified = false;
                 for (int i = 0; i < cdBoomerangs.Boomerangs.Count; i++)
                 {
-                    var item = cdBoomerangs.Boomerangs[i];
-                    if (item != null && item.HandLocalPosition == Vector3.zero && item.HandLocalEulerAngles == Vector3.zero)
+                    var itemAsset = cdBoomerangs.Boomerangs[i];
+                    if (itemAsset != null && itemAsset.Data.HandLocalPosition == Vector3.zero &&
+                        itemAsset.Data.HandLocalEulerAngles == Vector3.zero)
                     {
-                        item.HandLocalPosition = defaultPos;
-                        item.HandLocalEulerAngles = defaultRot;
+                        itemAsset.Data.HandLocalPosition = defaultPos;
+                        itemAsset.Data.HandLocalEulerAngles = defaultRot;
+                        EditorUtility.SetDirty(itemAsset);
                         modified = true;
                     }
                 }
 
                 if (modified)
                 {
-                    EditorUtility.SetDirty(cdBoomerangs);
                     AssetDatabase.SaveAssets();
                 }
             };
@@ -104,7 +105,7 @@ namespace BoomerangEditor
             EditorGUILayout.HelpBox(
                 "1. Pick a Boomerang and click 'Preview in BoomerangHand'.\n" +
                 "2. Adjust its Position & Rotation inside BoomerangHand in the Scene View.\n" +
-                "3. Click 'Capture Current Pose to CD_Boomerangs' to save.",
+                "3. Click 'Capture Current Pose to Boomerang Asset' to save.",
                 MessageType.Info);
 
             if (_cdBoomerangs == null || _cdBoomerangs.Boomerangs == null || _cdBoomerangs.Boomerangs.Count == 0)
@@ -122,8 +123,8 @@ namespace BoomerangEditor
             string[] options = new string[count];
             for (int i = 0; i < count; i++)
             {
-                var b = _cdBoomerangs.Boomerangs[i];
-                options[i] = b != null ? $"[{b.Id}] {b.Title}" : $"[{i}] Null";
+                var itemAsset = _cdBoomerangs.Boomerangs[i];
+                options[i] = itemAsset != null ? $"[{itemAsset.Data.Id}] {itemAsset.Data.Title}" : $"[{i}] Null";
             }
 
             // Navigation row
@@ -161,21 +162,22 @@ namespace BoomerangEditor
 
             EditorGUILayout.Space(8f);
 
-            BoomerangItemData currentItem = _cdBoomerangs.Boomerangs[_selectedIndex];
-            if (currentItem == null)
+            CD_BoomerangItem currentAsset = _cdBoomerangs.Boomerangs[_selectedIndex];
+            if (currentAsset == null)
             {
                 return;
             }
 
+            BoomerangItemData currentItem = currentAsset.Data;
             EditorGUI.BeginChangeCheck();
             Vector3 editedPos = EditorGUILayout.Vector3Field("Saved Hand Local Pos", currentItem.HandLocalPosition);
             Vector3 editedRot = EditorGUILayout.Vector3Field("Saved Hand Local Euler", currentItem.HandLocalEulerAngles);
             if (EditorGUI.EndChangeCheck())
             {
-                Undo.RecordObject(_cdBoomerangs, "Edit Boomerang Hand Pose");
+                Undo.RecordObject(currentAsset, "Edit Boomerang Hand Pose");
                 currentItem.HandLocalPosition = editedPos;
                 currentItem.HandLocalEulerAngles = editedRot;
-                EditorUtility.SetDirty(_cdBoomerangs);
+                EditorUtility.SetDirty(currentAsset);
 
                 Transform activeTarget = GetActiveHandBoomerangTransform();
                 if (activeTarget != null)
@@ -197,7 +199,7 @@ namespace BoomerangEditor
             EditorGUILayout.Space(4f);
 
             GUI.backgroundColor = new Color(0.4f, 1f, 0.55f);
-            if (GUILayout.Button("2. Capture Current Scene Pose to CD_Boomerangs", GUILayout.Height(36f)))
+            if (GUILayout.Button("2. Capture Current Scene Pose to Boomerang Asset", GUILayout.Height(36f)))
             {
                 CaptureActiveHandPose(_selectedIndex);
             }
@@ -208,7 +210,7 @@ namespace BoomerangEditor
             EditorGUILayout.BeginHorizontal();
             if (GUILayout.Button("Reset Pose to Default (CD_Player)"))
             {
-                ResetPoseToDefault(currentItem);
+                ResetPoseToDefault(currentAsset);
             }
 
             if (GUILayout.Button("Remove Preview Object"))
@@ -275,7 +277,8 @@ namespace BoomerangEditor
                 return;
             }
 
-            BoomerangItemData data = _cdBoomerangs.Boomerangs[index];
+            CD_BoomerangItem itemAsset = _cdBoomerangs.Boomerangs[index];
+            BoomerangItemData data = itemAsset != null ? itemAsset.Data : null;
             if (data == null || data.Prefab == null)
             {
                 Debug.LogWarning($"[BoomerangHandPoseEditor] Prefab missing for boomerang index {index}.");
@@ -339,17 +342,17 @@ namespace BoomerangEditor
                 return;
             }
 
-            BoomerangItemData data = _cdBoomerangs.Boomerangs[index];
-            CaptureTransformToData(_cdBoomerangs, data, targetTransform);
+            CaptureTransformToData(_cdBoomerangs.Boomerangs[index], targetTransform);
         }
 
-        public static void CaptureTransformToData(CD_Boomerangs asset, BoomerangItemData data, Transform boomerangRoot)
+        public static void CaptureTransformToData(CD_BoomerangItem asset, Transform boomerangRoot)
         {
-            if (asset == null || data == null || boomerangRoot == null)
+            if (asset == null || boomerangRoot == null)
             {
                 return;
             }
 
+            BoomerangItemData data = asset.Data;
             Undo.RecordObject(asset, $"Capture Hand Pose for {data.Title}");
             data.HandLocalPosition = boomerangRoot.localPosition;
             data.HandLocalEulerAngles = boomerangRoot.localEulerAngles;
@@ -359,7 +362,7 @@ namespace BoomerangEditor
             Debug.Log($"<color=#00FF99><b>[BoomerangHandPoseEditor]</b> Saved Hand Pose for <b>[{data.Id}] {data.Title}</b> -> Pos: {data.HandLocalPosition}, Rot: {data.HandLocalEulerAngles}</color>");
         }
 
-        private void ResetPoseToDefault(BoomerangItemData item)
+        private void ResetPoseToDefault(CD_BoomerangItem item)
         {
             Vector3 defaultPos = _cdPlayer != null && _cdPlayer.Data != null
                 ? _cdPlayer.Data.BoomerangHandLocalPosition
@@ -368,10 +371,10 @@ namespace BoomerangEditor
                 ? _cdPlayer.Data.BoomerangHandLocalEulerAngles
                 : new Vector3(19.138f, 52.601f, -105.943f);
 
-            Undo.RecordObject(_cdBoomerangs, "Reset Boomerang Hand Pose");
-            item.HandLocalPosition = defaultPos;
-            item.HandLocalEulerAngles = defaultRot;
-            EditorUtility.SetDirty(_cdBoomerangs);
+            Undo.RecordObject(item, "Reset Boomerang Hand Pose");
+            item.Data.HandLocalPosition = defaultPos;
+            item.Data.HandLocalEulerAngles = defaultRot;
+            EditorUtility.SetDirty(item);
             AssetDatabase.SaveAssets();
 
             Transform activeTarget = GetActiveHandBoomerangTransform();
@@ -444,7 +447,7 @@ namespace BoomerangEditor
                 return;
             }
 
-            BoomerangItemData item = null;
+            CD_BoomerangItem item = null;
 
             // 1. Try matching by Prefab source (works in Edit Mode for Prefab instances)
             GameObject prefabSource = PrefabUtility.GetCorrespondingObjectFromSource(manager.gameObject);
@@ -452,9 +455,10 @@ namespace BoomerangEditor
             {
                 for (int i = 0; i < cdBoomerangs.Boomerangs.Count; i++)
                 {
-                    if (cdBoomerangs.Boomerangs[i] != null && cdBoomerangs.Boomerangs[i].Prefab == prefabSource)
+                    CD_BoomerangItem candidate = cdBoomerangs.Boomerangs[i];
+                    if (candidate != null && candidate.Data.Prefab == prefabSource)
                     {
-                        item = cdBoomerangs.Boomerangs[i];
+                        item = candidate;
                         break;
                     }
                 }
@@ -465,13 +469,13 @@ namespace BoomerangEditor
             {
                 var storeMgr = Object.FindFirstObjectByType<BoomerangStoreManager>();
                 int equippedId = storeMgr != null ? storeMgr.SelectedItemId : 0;
-                item = cdBoomerangs.GetBoomerang(equippedId);
+                item = cdBoomerangs.GetBoomerangAsset(equippedId);
             }
 
             // 3. Fallback to ID 0
             if (item == null)
             {
-                item = cdBoomerangs.GetBoomerang(0);
+                item = cdBoomerangs.GetBoomerangAsset(0);
             }
 
             if (item == null)
@@ -480,7 +484,7 @@ namespace BoomerangEditor
                 return;
             }
 
-            BoomerangHandPoseEditor.CaptureTransformToData(cdBoomerangs, item, manager.transform);
+            BoomerangHandPoseEditor.CaptureTransformToData(item, manager.transform);
         }
     }
 }

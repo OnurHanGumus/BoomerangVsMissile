@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc8a82c1e6f0d5546b7a6b0b23196df8, type: 3}
+  m_Name: 20
+  m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
+  Data:
+    Id: 2
+    Title: Quad-Blade X-Cross
+    Description: Curved blades channeling whirlwind momentum.
+    Price: 3200
+    Icon: {fileID: 21300000, guid: 1f641fa3641b4a9c8c84c2abb4e6c5e9, type: 3}
+    Prefab: {fileID: 8326371004721621578, guid: 16639a049a1de7a49991812ad553522f, type: 3}
+    Speed: 5.8
+    ReturnSpeedMultiplier: 1.6
+    Damage: 1
+    SizeMultiplier: 0.6
+    Tier: 3
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 0.9, g: 0.75, b: 0.2, a: 1}
+    HandLocalPosition: {x: -0.164, y: 0.098, z: -0.178}
+    HandLocalEulerAngles: {x: 78.12864, y: 95.478035, z: 281.07846}

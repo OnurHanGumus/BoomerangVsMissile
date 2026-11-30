@@ -19,7 +19,7 @@ namespace Data.UnityObject
         public int Tier8UnlockLevel = 1700;
 
         [Header("Boomerang Catalog")]
-        public List<BoomerangItemData> Boomerangs = new List<BoomerangItemData>();
+        public List<CD_BoomerangItem> Boomerangs = new List<CD_BoomerangItem>();
 
         public int GetRequiredUnlockLevel(BoomerangTierEnums tier)
         {
@@ -48,6 +48,12 @@ namespace Data.UnityObject
 
         public BoomerangItemData GetBoomerang(int id)
         {
+            CD_BoomerangItem item = GetBoomerangAsset(id);
+            return item != null ? item.Data : null;
+        }
+
+        public CD_BoomerangItem GetBoomerangAsset(int id)
+        {
             if (Boomerangs == null)
             {
                 return null;
@@ -55,9 +61,10 @@ namespace Data.UnityObject
 
             for (int i = 0; i < Boomerangs.Count; i++)
             {
-                if (Boomerangs[i] != null && Boomerangs[i].Id == id)
+                CD_BoomerangItem item = Boomerangs[i];
+                if (item != null && item.Data.Id == id)
                 {
-                    return Boomerangs[i];
+                    return item;
                 }
             }
 

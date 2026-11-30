@@ -9,6 +9,8 @@ namespace BoomerangEditor
 {
     public static class BoomerangCatalogPopulator
     {
+        private const string BoomerangItemsFolder = "Assets/Resources/Data/Boomerangs";
+
         [MenuItem("Tools/Boomerang/Populate Missing Boomerangs")]
         public static void PopulateMissingBoomerangs()
         {
@@ -22,8 +24,9 @@ namespace BoomerangEditor
 
             HashSet<int> existingIds = new HashSet<int>();
             HashSet<GameObject> existingPrefabs = new HashSet<GameObject>();
-            foreach (BoomerangItemData item in cd.Boomerangs)
+            foreach (CD_BoomerangItem itemAsset in cd.Boomerangs)
             {
+                BoomerangItemData item = itemAsset.Data;
                 existingIds.Add(item.Id);
                 if (item.Prefab != null)
                 {
@@ -74,7 +77,11 @@ namespace BoomerangEditor
                     ThemeColor = Color.cyan
                 };
 
-                cd.Boomerangs.Add(data);
+                CD_BoomerangItem itemAsset = ScriptableObject.CreateInstance<CD_BoomerangItem>();
+                itemAsset.Data = data;
+                string itemPath = AssetDatabase.GenerateUniqueAssetPath($"{BoomerangItemsFolder}/{cd.Boomerangs.Count}.asset");
+                AssetDatabase.CreateAsset(itemAsset, itemPath);
+                cd.Boomerangs.Add(itemAsset);
                 addedCount++;
             }
 

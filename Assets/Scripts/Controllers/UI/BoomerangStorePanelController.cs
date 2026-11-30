@@ -230,13 +230,13 @@ namespace Controllers.UI
                 return;
             }
 
-            foreach (BoomerangItemData data in config.Boomerangs)
+            foreach (CD_BoomerangItem item in config.Boomerangs)
             {
                 GameObject tileObj = Instantiate(tilePrefab, tilesContainer);
                 var tileUI = tileObj.GetComponent<BoomerangGridTileUI>();
                 if (tileUI != null)
                 {
-                    tileUI.Setup(data, OnTileClicked);
+                    tileUI.Setup(item.Data, OnTileClicked);
                     _spawnedTiles.Add(tileUI);
                 }
             }

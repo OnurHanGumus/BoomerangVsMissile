@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc8a82c1e6f0d5546b7a6b0b23196df8, type: 3}
+  m_Name: 21
+  m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
+  Data:
+    Id: 3
+    Title: Asymmetric Hook / Scythe
+    Description: Razor-edged scythe with heavy impact.
+    Price: 3400
+    Icon: {fileID: 21300000, guid: 071a5c9ae467488baa8d997a6d5fb2dc, type: 3}
+    Prefab: {fileID: 5115873570973722597, guid: 236640d6b51281545ad2eb8a89bf4e7f, type: 3}
+    Speed: 5.5
+    ReturnSpeedMultiplier: 1.15
+    Damage: 2
+    SizeMultiplier: 0.7
+    Tier: 3
+    CustomUnlockLevel: -1
+    ThemeColor: {r: 1, g: 0.25, b: 0.35, a: 1}
+    HandLocalPosition: {x: -0.28, y: 0.124, z: -0.021}
+    HandLocalEulerAngles: {x: 80.200195, y: 182.85092, z: 34.291336}
