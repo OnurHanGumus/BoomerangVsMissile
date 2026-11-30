@@ -118,6 +118,9 @@ namespace Managers
                     _mappingLookup.Add(mapping.pitchType, mapping);
                 }
             }
+
+            _mappingLookup.TryAdd(PitchEnums.StartHold, new PitchPresetMapping(PitchEnums.StartHold, RichtapPreset.RT_CLICK, 90));
+            _mappingLookup.TryAdd(PitchEnums.StartConfirmed, new PitchPresetMapping(PitchEnums.StartConfirmed, RichtapPreset.RT_SUCCESS, 210));
         }
 
         private void EnsureRichtapInitialized()

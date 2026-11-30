@@ -20,8 +20,8 @@ MonoBehaviour:
     Icon: {fileID: 21300000, guid: a9bf9e763e2e4ed19918f9767b510567, type: 3}
     Prefab: {fileID: 2195662692127935843, guid: ef58cec941ceec14a94ccf6dad4d5197, type: 3}
     Speed: 11.5
-    ReturnSpeedMultiplier: 2.5
-    Damage: 3
+    ReturnSpeedMultiplier: 5
+    Damage: 4
     SizeMultiplier: 1.4
     Tier: 6
     CustomUnlockLevel: -1

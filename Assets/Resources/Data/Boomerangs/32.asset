@@ -19,9 +19,9 @@ MonoBehaviour:
     Price: 69000
     Icon: {fileID: 21300000, guid: 092717d678a74f5e95446b251f32c354, type: 3}
     Prefab: {fileID: 5002254374409962589, guid: 35a3375e19bd37b40b5142732df214e8, type: 3}
-    Speed: 15
-    ReturnSpeedMultiplier: 1.5
-    Damage: 5
+    Speed: 9.8
+    ReturnSpeedMultiplier: 1.4
+    Damage: 4
     SizeMultiplier: 1.5
     Tier: 4
     CustomUnlockLevel: -1

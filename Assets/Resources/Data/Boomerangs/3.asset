@@ -16,13 +16,13 @@ MonoBehaviour:
     Id: 30
     Title: Watermelon Slice
     Description: Juicy red arc with black seeds and a striped green rind
-    Price: 33000
+    Price: 3200
     Icon: {fileID: 21300000, guid: 63d7a6d8464748cc904b31e4daaab5b0, type: 3}
     Prefab: {fileID: 4854504472436649425, guid: 6de73dc5beeb12748acf5dd77afeec6c, type: 3}
-    Speed: 7
-    ReturnSpeedMultiplier: 1.5
+    Speed: 6.2
+    ReturnSpeedMultiplier: 1.2
     Damage: 1
-    SizeMultiplier: 1.5
+    SizeMultiplier: 0.6
     Tier: 0
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}

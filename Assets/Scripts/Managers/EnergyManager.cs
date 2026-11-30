@@ -62,6 +62,7 @@ namespace Managers
         private void SubscribeEvents()
         {
             EnergySignals.Instance.onTryConsumeEnergy += OnTryConsumeEnergy;
+            EnergySignals.Instance.onIsStartFree += IsTutorialStartFree;
             EnergySignals.Instance.onAddEnergy += OnAddEnergy;
             EnergySignals.Instance.onGetCurrentEnergy += OnGetCurrentEnergy;
             EnergySignals.Instance.onGetMaxEnergy += OnGetMaxEnergy;
@@ -73,6 +74,7 @@ namespace Managers
             if (EnergySignals.Instance != null)
             {
                 EnergySignals.Instance.onTryConsumeEnergy -= OnTryConsumeEnergy;
+                EnergySignals.Instance.onIsStartFree -= IsTutorialStartFree;
                 EnergySignals.Instance.onAddEnergy -= OnAddEnergy;
                 EnergySignals.Instance.onGetCurrentEnergy -= OnGetCurrentEnergy;
                 EnergySignals.Instance.onGetMaxEnergy -= OnGetMaxEnergy;
@@ -197,12 +199,17 @@ namespace Managers
             BroadcastState(forceBroadcast || energyChanged);
         }
 
+        private bool IsTutorialStartFree()
+        {
+            return _data.IsTutorialFree && LevelSignals.Instance.onGetMaxReachedLevelId() == 0;
+        }
+
         private bool OnTryConsumeEnergy(int amount)
         {
             EnsureLoaded();
             EvaluateRegeneration(false);
 
-            if (_data.IsTutorialFree && LevelSignals.Instance.onGetMaxReachedLevelId() == 0)
+            if (IsTutorialStartFree())
             {
                 return true;
             }

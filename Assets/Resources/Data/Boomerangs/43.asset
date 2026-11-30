@@ -22,8 +22,8 @@ MonoBehaviour:
     Prefab: {fileID: 7973053591209062451, guid: 05df99ab1e8cb9b40815bf107933a181, type: 3}
     Speed: 11
     ReturnSpeedMultiplier: 1.25
-    Damage: 2
-    SizeMultiplier: 2
+    Damage: 3
+    SizeMultiplier: 2.2
     Tier: 6
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.1, g: 0.4, b: 0.8, a: 1}

@@ -16,13 +16,13 @@ MonoBehaviour:
     Id: 52
     Title: Cherry Blossom Branch
     Description: Curved dark branch dotted with soft pink blossoms and buds
-    Price: 77000
+    Price: 3800
     Icon: {fileID: 21300000, guid: 162b067984d648d4b1f7af3d30dccb29, type: 3}
     Prefab: {fileID: 7029076496806569273, guid: 735f232f2dfc18f46a5913e4478975e5, type: 3}
-    Speed: 7.7
-    ReturnSpeedMultiplier: 1.5
+    Speed: 6.3
+    ReturnSpeedMultiplier: 1.1
     Damage: 2
-    SizeMultiplier: 1
+    SizeMultiplier: 0.6
     Tier: 0
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}

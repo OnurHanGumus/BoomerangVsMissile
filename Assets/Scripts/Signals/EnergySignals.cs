@@ -7,6 +7,7 @@ namespace Signals
     public class EnergySignals : MonoSingleton<EnergySignals>
     {
         public Func<int, bool> onTryConsumeEnergy = delegate { return true; };
+        public Func<bool> onIsStartFree = delegate { return true; };
         public UnityAction<int> onAddEnergy = delegate { };
 
         public Func<int> onGetCurrentEnergy = delegate { return 5; };

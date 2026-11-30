@@ -30,6 +30,7 @@ namespace Managers
 
         #endregion
         #region Private Variables
+        private const int StartEnergyCost = 1;
         private UIData _data;
         private bool _isStorePanelOpened = false;
         private bool _isGameActive = false;
@@ -199,21 +200,26 @@ namespace Managers
             UISignals.Instance.onOpenPanel?.Invoke(UIPanels.WinPanel);
         }
 
-        public void Play()
+        public int GetStartEnergyCost() => EnergySignals.Instance.onIsStartFree() ? 0 : StartEnergyCost;
+
+        public void Play() => TryPlay();
+
+        public bool TryPlay()
         {
             if (_isGameActive)
             {
-                return;
+                return false;
             }
 
-            if (EnergySignals.Instance != null && !EnergySignals.Instance.onTryConsumeEnergy(1))
+            if (EnergySignals.Instance != null && !EnergySignals.Instance.onTryConsumeEnergy(StartEnergyCost))
             {
-                return;
+                return false;
             }
 
             CoreGameSignals.Instance.onPlay?.Invoke();
             UISignals.Instance.onClosePanel?.Invoke(UIPanels.StorePanel);
             _isStorePanelOpened = false;
+            return true;
         }
 
         public void NextLevel()

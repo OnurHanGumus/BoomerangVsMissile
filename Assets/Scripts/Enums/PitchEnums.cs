@@ -11,6 +11,8 @@ namespace Enums
         Hit,
         Win,
         Lose,
-        ShieldBroke
+        ShieldBroke,
+        StartHold,
+        StartConfirmed
     }
 }

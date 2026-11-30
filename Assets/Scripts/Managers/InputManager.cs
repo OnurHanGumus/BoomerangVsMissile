@@ -49,6 +49,7 @@ namespace Managers
         private bool _hasSelectedDragDirection = false;
         private float _lastThrowTime = -1f;
         private bool _isInputEnabled = true;
+        private bool _waitForStartInputRelease;
         #endregion
 
         #endregion
@@ -82,6 +83,12 @@ namespace Managers
 
         private void Update()
         {
+            if (_waitForStartInputRelease)
+            {
+                _waitForStartInputRelease = HasPressedPointer();
+                return;
+            }
+
             if (!_isInputEnabled)
             {
                 return;
@@ -253,7 +260,27 @@ namespace Managers
 
         private void OnPlay()
         {
+            _waitForStartInputRelease = HasPressedPointer() || Input.GetMouseButtonUp(0);
             _isInputEnabled = true;
+        }
+
+        private static bool HasPressedPointer()
+        {
+            if (Input.GetMouseButton(0))
+            {
+                return true;
+            }
+
+            for (int i = 0; i < Input.touchCount; i++)
+            {
+                TouchPhase phase = Input.GetTouch(i).phase;
+                if (phase != TouchPhase.Ended && phase != TouchPhase.Canceled)
+                {
+                    return true;
+                }
+            }
+
+            return false;
         }
 
         private void OnBoomerangReturned()
