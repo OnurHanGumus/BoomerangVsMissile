@@ -203,7 +203,7 @@ namespace Controllers
 
         public void OnPlay()
         {
-            
+            _isFailed = false;
         }
 
         public void OnLevelFailed()
