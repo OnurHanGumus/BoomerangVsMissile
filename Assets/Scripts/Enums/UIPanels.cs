@@ -14,7 +14,6 @@ namespace Enums
         HighScorePanel,
         OptionsPanel,
         GameOverPanel,
-        BoomerangPanel,
         StorePanel,
         SourcesPanel,
         ApprovalPanel,
