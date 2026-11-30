@@ -69,16 +69,6 @@ namespace Controllers.UI
         private int _inspectedId = 0;
         private Sequence _inspectorTweenSequence;
         private Sequence _actionPunchSequence;
-
-        // Stat normalization limits
-        private const float MinSpeed = 3f;
-        private const float MaxSpeed = 15f;
-        private const float MinReturnSpeed = 0f;
-        private const float MaxReturnSpeed = 3.5f;
-        private const float MinDamage = 0f;
-        private const float MaxDamage = 5f;
-        private const float MinSize = 0f;
-        private const float MaxSize = 2f;
         #endregion
 
         #endregion
@@ -317,10 +307,10 @@ namespace Controllers.UI
             }
 
             // 2. Animate Stat Sliders
-            float speedNormalized = Mathf.Clamp01((data.Speed - MinSpeed) / (MaxSpeed - MinSpeed));
-            float returnNormalized = Mathf.Clamp01((data.ReturnSpeedMultiplier - MinReturnSpeed) / (MaxReturnSpeed - MinReturnSpeed));
-            float damageNormalized = Mathf.Clamp01((data.Damage - MinDamage) / (MaxDamage - MinDamage));
-            float sizeNormalized = Mathf.Clamp01((data.SizeMultiplier - MinSize) / (MaxSize - MinSize));
+            float speedNormalized = Mathf.InverseLerp(0, BoomerangItemData.MaxSpeed, data.Speed);
+            float returnNormalized = Mathf.InverseLerp(0, BoomerangItemData.MaxReturnSpeedMultiplier, data.ReturnSpeedMultiplier);
+            float damageNormalized = Mathf.InverseLerp(0, BoomerangItemData.MaxDamage, data.Damage);
+            float sizeNormalized = Mathf.InverseLerp(0, BoomerangItemData.MaxSizeMultiplier, data.SizeMultiplier);
 
             float tweenDuration = animate ? 0.3f : 0f;
 

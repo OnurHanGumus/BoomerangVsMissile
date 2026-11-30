@@ -8,6 +8,15 @@ namespace Data.ValueObject
     [Serializable]
     public class BoomerangItemData
     {
+        public const float MinSpeed = 3f;
+        public const float MaxSpeed = 30f;
+        public const float MinReturnSpeedMultiplier = 1f;
+        public const float MaxReturnSpeedMultiplier = 6f;
+        public const int MinDamage = 1;
+        public const int MaxDamage = 10;
+        public const float MinSizeMultiplier = 0.5f;
+        public const float MaxSizeMultiplier = 3f;
+
         public int Id;
         public string Title;
         [TextArea(2, 3)]
@@ -17,10 +26,10 @@ namespace Data.ValueObject
         public GameObject Prefab;
 
         [Header("Weapon Stats")]
-        [Range(3f, 100f)] public float Speed = 5f;
-        [Range(1f, 20f)] public float ReturnSpeedMultiplier = 1.25f;
-        [Range(1, 10)] public int Damage = 1;
-        [Range(0.5f, 10f)] public float SizeMultiplier = 1f;
+        [Range(MinSpeed, MaxSpeed)] public float Speed = 5f;
+        [Range(MinReturnSpeedMultiplier, MaxReturnSpeedMultiplier)] public float ReturnSpeedMultiplier = 1.25f;
+        [Range(MinDamage, MaxDamage)] public int Damage = 1;
+        [Range(MinSizeMultiplier, MaxSizeMultiplier)] public float SizeMultiplier = 1f;
         public BoomerangTierEnums Tier;
 
         [Header("Unlock Requirements")]
