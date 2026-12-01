@@ -3,6 +3,7 @@ using Data.ValueObject;
 using DG.Tweening;
 using TMPro;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
 namespace Controllers.UI
@@ -36,101 +37,101 @@ namespace Controllers.UI
         private BoomerangItemData _data;
         private Action<int> _onSelectedCallback;
         private Sequence _punchSequence;
+        private Tween _entranceTween;
+        private int _priceLabelValue;
+        private bool _priceLabelIsLocked;
+        private bool _hasPriceLabel;
         #endregion
 
         #endregion
 
-        public int BoomerangId => _data != null ? _data.Id : -1;
+        public int BoomerangId => _data.Id;
+        internal BoomerangItemData BoundItem => _data;
 
-        public void Setup(BoomerangItemData data, Action<int> onSelectedCallback)
+        private void Awake()
         {
-            _data = data;
+            tileButton.onClick.AddListener(OnTileClicked);
+        }
+
+        internal void SetClickHandler(Action<int> onSelectedCallback)
+        {
             _onSelectedCallback = onSelectedCallback;
+        }
 
-            if (iconImage != null && _data.Icon != null)
+        internal void Bind(BoomerangItemData data)
+        {
+            var eventSystem = EventSystem.current;
+            if (eventSystem.currentSelectedGameObject == gameObject)
             {
-                iconImage.sprite = _data.Icon;
-                iconImage.preserveAspect = true;
+                eventSystem.SetSelectedGameObject(null);
             }
+            ResetMotion();
+            _data = data;
+            iconImage.sprite = data.Icon;
+            iconImage.preserveAspect = true;
+            nameText.text = data.Title;
+        }
 
-            if (nameText != null)
-            {
-                nameText.text = _data.Title;
-            }
+        internal void SetSelected(bool isSelected)
+        {
+            selectedBorder.SetActive(isSelected);
+        }
 
-            if (tileButton != null)
+        internal void UpdateAvailability(bool isEquipped, bool isOwned, bool isLockedByLevel, int unlockLevel)
+        {
+            equippedBadge.SetActive(isEquipped);
+            // Lock overlay covers unowned as well as level-locked boomerangs.
+            lockOverlay.SetActive(!isOwned);
+            tileBackground.color = isLockedByLevel ? lockedTileColor : isOwned ? ownedTileColor : unownedTileColor;
+
+            int labelValue = isLockedByLevel ? unlockLevel : _data.Price;
+            if (!_hasPriceLabel || _priceLabelIsLocked != isLockedByLevel || _priceLabelValue != labelValue)
             {
-                tileButton.onClick.RemoveAllListeners();
-                tileButton.onClick.AddListener(OnTileClicked);
+                _hasPriceLabel = true;
+                _priceLabelIsLocked = isLockedByLevel;
+                _priceLabelValue = labelValue;
+                priceText.text = isLockedByLevel ? $"LV {labelValue}" : labelValue > 0 ? labelValue.ToString() : "FREE";
             }
         }
 
-        public void UpdateState(bool isSelected, bool isEquipped, bool isOwned, bool isLockedByLevel = false, int unlockLevel = 0)
+        internal void PlayEntrance(int index)
         {
-            if (selectedBorder != null)
-            {
-                selectedBorder.SetActive(isSelected);
-            }
-
-            if (equippedBadge != null)
-            {
-                equippedBadge.SetActive(isEquipped);
-            }
-
-            if (lockOverlay != null)
-            {
-                // Lock overlay covers unowned as well as level-locked boomerangs
-                lockOverlay.SetActive(!isOwned);
-            }
-
-            if (priceText != null && _data != null)
-            {
-                if (isLockedByLevel)
-                {
-                    priceText.text = $"LV {unlockLevel}";
-                }
-                else
-                {
-                    priceText.text = _data.Price > 0 ? _data.Price.ToString() : "FREE";
-                }
-            }
-
-            if (tileBackground != null)
-            {
-                if (isLockedByLevel)
-                {
-                    tileBackground.color = lockedTileColor;
-                }
-                else
-                {
-                    tileBackground.color = isOwned ? ownedTileColor : unownedTileColor;
-                }
-            }
+            ResetMotion();
+            transform.localScale = Vector3.one * 0.86f;
+            _entranceTween = transform.DOScale(Vector3.one, 0.24f)
+                .SetDelay(0.06f + index * 0.025f)
+                .SetEase(Ease.OutBack)
+                .SetUpdate(true);
         }
 
         private void OnTileClicked()
         {
-            if (_data == null)
-            {
-                return;
-            }
-
             // Punch scale feedback
-            _punchSequence?.Kill();
+            ResetMotion();
             _punchSequence = DOTween.Sequence();
             _punchSequence.Append(transform.DOPunchScale(Vector3.one * 0.08f, 0.15f, 6, 1f));
             _punchSequence.SetUpdate(true);
 
-            _onSelectedCallback?.Invoke(_data.Id);
+            _onSelectedCallback(_data.Id);
+        }
+
+        private void ResetMotion()
+        {
+            _entranceTween?.Kill();
+            _entranceTween = null;
+            _punchSequence?.Kill();
+            _punchSequence = null;
+            transform.localScale = Vector3.one;
+        }
+
+        private void OnDisable()
+        {
+            ResetMotion();
         }
 
         private void OnDestroy()
         {
-            _punchSequence?.Kill();
-            if (tileButton != null)
-            {
-                tileButton.onClick.RemoveAllListeners();
-            }
+            tileButton.onClick.RemoveListener(OnTileClicked);
         }
     }
 }

@@ -244,6 +244,13 @@ namespace Managers
                 : BoomerangItemData.GetDefaultTierUnlockLevel(tier);
         }
 
+        public (bool IsOwned, bool IsUnlocked, int UnlockLevel) GetAvailability(BoomerangItemData data, int playerLevel)
+        {
+            bool isOwned = IsOwned(data.Id);
+            int unlockLevel = data.GetUnlockLevel(cdBoomerangs);
+            return (isOwned, isOwned || playerLevel >= unlockLevel, unlockLevel);
+        }
+
         public bool IsBoomerangUnlocked(int id)
         {
             // Starter boomerang is always unlocked
@@ -264,8 +271,7 @@ namespace Managers
                 return false;
             }
 
-            int requiredLevel = data.GetUnlockLevel(cdBoomerangs);
-            return GetCurrentPlayerLevel() >= requiredLevel;
+            return GetAvailability(data, GetCurrentPlayerLevel()).IsUnlocked;
         }
 
         public bool IsOwned(int id)

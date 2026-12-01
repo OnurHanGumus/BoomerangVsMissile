@@ -1,6 +1,3 @@
-using System;
-using System.Collections.Generic;
-using Data.UnityObject;
 using Data.ValueObject;
 using DG.Tweening;
 using Enums;
@@ -65,9 +62,13 @@ namespace Controllers.UI
         #endregion
 
         #region Private Variables
-        private readonly List<BoomerangGridTileUI> _spawnedTiles = new List<BoomerangGridTileUI>();
-        private int _inspectedId = 0;
-        private Sequence _inspectorTweenSequence;
+        private BoomerangStoreGrid _grid;
+        private UIPanelAnimator _panelAnimator;
+        private LevelSignals _levelSignals;
+        private BoomerangStoreManager _store;
+        private int _inspectedId;
+        private int _playerLevel;
+        private bool _isOpen;
         private Sequence _actionPunchSequence;
         #endregion
 
@@ -75,6 +76,9 @@ namespace Controllers.UI
 
         private void Awake()
         {
+            _grid = new BoomerangStoreGrid((RectTransform)tilesContainer, tilePrefab, OnTileClicked);
+            _panelAnimator = GetComponentInParent<UIPanelAnimator>();
+            _levelSignals = LevelSignals.Instance;
             SubscribeEvents();
         }
 
@@ -91,17 +95,17 @@ namespace Controllers.UI
                 actionButton.onClick.RemoveAllListeners();
                 actionButton.onClick.AddListener(OnActionClicked);
             }
-
-            InitPanel();
         }
 
         #region Event Subscription
         private void SubscribeEvents()
         {
             BoomerangSignals.Instance.onSelectBoomerang += OnBoomerangSelected;
-            ScoreSignals.Instance.onScoreDecrease += OnMoneyChanged;
-            ScoreSignals.Instance.onScoreIncrease += OnMoneyIncreased;
+            _levelSignals.onLevelLoaded += OnLevelLoaded;
             UISignals.Instance.onOpenPanel += OnOpenPanel;
+            UISignals.Instance.onClosePanel += OnClosePanel;
+            UISignals.Instance.onSetChangedText += OnMoneyChanged;
+            _panelAnimator.Closed += OnCloseCompleted;
         }
 
         private void UnsubscribeEvents()
@@ -111,22 +115,21 @@ namespace Controllers.UI
                 BoomerangSignals.Instance.onSelectBoomerang -= OnBoomerangSelected;
             }
 
-            if (ScoreSignals.Instance != null)
-            {
-                ScoreSignals.Instance.onScoreDecrease -= OnMoneyChanged;
-                ScoreSignals.Instance.onScoreIncrease -= OnMoneyIncreased;
-            }
+            _levelSignals.onLevelLoaded -= OnLevelLoaded;
 
             if (UISignals.Instance != null)
             {
                 UISignals.Instance.onOpenPanel -= OnOpenPanel;
+                UISignals.Instance.onClosePanel -= OnClosePanel;
+                UISignals.Instance.onSetChangedText -= OnMoneyChanged;
             }
+            _panelAnimator.Closed -= OnCloseCompleted;
         }
 
         private void OnDestroy()
         {
             UnsubscribeEvents();
-            _inspectorTweenSequence?.Kill();
+            _grid.Dispose();
             _actionPunchSequence?.Kill();
 
             if (closeButton != null)
@@ -143,37 +146,52 @@ namespace Controllers.UI
 
         private void OnOpenPanel(UIPanels panel)
         {
+            if (panel != UIPanels.StorePanel)
+            {
+                return;
+            }
+
+            _store = BoomerangStoreManager.Instance;
+            _playerLevel = _store.GetCurrentPlayerLevel();
+            _isOpen = true;
+            _grid.Open(_store, _playerLevel, _store.SelectedItemId);
+            InspectBoomerang(_store.SelectedItemId, false);
+        }
+
+        private void OnClosePanel(UIPanels panel)
+        {
             if (panel == UIPanels.StorePanel)
             {
-                int currentEquipped = BoomerangStoreManager.Instance != null
-                    ? BoomerangStoreManager.Instance.SelectedItemId
-                    : 0;
-
-                InspectBoomerang(currentEquipped, false);
-                RefreshAllTiles();
-                PlayTilesStaggerEntrance();
+                _isOpen = false;
             }
         }
 
-        private void PlayTilesStaggerEntrance()
+        private void OnCloseCompleted()
         {
-            int animatedCount = Mathf.Min(_spawnedTiles.Count, 12);
-            for (int i = 0; i < animatedCount; i++)
+            if (!_isOpen)
             {
-                Transform tileTransform = _spawnedTiles[i].transform;
-                tileTransform.DOKill();
-                tileTransform.localScale = Vector3.one * 0.86f;
-                tileTransform
-                    .DOScale(Vector3.one, 0.24f)
-                    .SetDelay(0.06f + i * 0.025f)
-                    .SetEase(Ease.OutBack)
-                    .SetUpdate(true);
+                _grid.Close();
+            }
+        }
+
+        private void OnLevelLoaded(int levelIndex)
+        {
+            if (_isOpen)
+            {
+                _playerLevel = _store.GetCurrentPlayerLevel();
+                _grid.RefreshAvailability(_playerLevel);
+                InspectBoomerang(_inspectedId, false);
             }
         }
 
         private void OnBoomerangSelected(int id)
         {
-            RefreshAllTiles();
+            if (!_isOpen)
+            {
+                return;
+            }
+
+            _grid.SetEquipped(id);
             if (_inspectedId == id)
             {
                 InspectBoomerang(id, false);
@@ -182,66 +200,12 @@ namespace Controllers.UI
 
         private void OnMoneyChanged(ScoreTypeEnums type, int amount)
         {
-            if (type == ScoreTypeEnums.Money)
+            if (_isOpen && type == ScoreTypeEnums.Money)
             {
-                RefreshInspectorActionButton();
+                var data = _store.GetBoomerangData(_inspectedId);
+                var availability = _store.GetAvailability(data, _playerLevel);
+                RefreshInspectorActionButton(data, availability.IsOwned, availability.IsUnlocked);
             }
-        }
-
-        private void OnMoneyIncreased(ScoreTypeEnums type, int amount)
-        {
-            if (type == ScoreTypeEnums.Money)
-            {
-                RefreshInspectorActionButton();
-            }
-        }
-
-        public void InitPanel()
-        {
-            PopulateGrid();
-
-            int initialId = BoomerangStoreManager.Instance != null
-                ? BoomerangStoreManager.Instance.SelectedItemId
-                : 0;
-
-            InspectBoomerang(initialId, false);
-        }
-
-        public void PopulateGrid()
-        {
-            if (tilesContainer == null)
-            {
-                return;
-            }
-
-            // Clear previous tiles
-            foreach (Transform child in tilesContainer)
-            {
-                Destroy(child.gameObject);
-            }
-            _spawnedTiles.Clear();
-
-            CD_Boomerangs config = BoomerangStoreManager.Instance != null
-                ? BoomerangStoreManager.Instance.Config
-                : Resources.Load<CD_Boomerangs>("Data/CD_Boomerangs");
-
-            if (config == null || config.Boomerangs == null || tilePrefab == null)
-            {
-                return;
-            }
-
-            foreach (CD_BoomerangItem item in config.Boomerangs)
-            {
-                GameObject tileObj = Instantiate(tilePrefab, tilesContainer);
-                var tileUI = tileObj.GetComponent<BoomerangGridTileUI>();
-                if (tileUI != null)
-                {
-                    tileUI.Setup(item.Data, OnTileClicked);
-                    _spawnedTiles.Add(tileUI);
-                }
-            }
-
-            RefreshAllTiles();
         }
 
         private void OnTileClicked(int id)
@@ -254,20 +218,19 @@ namespace Controllers.UI
 
         public void InspectBoomerang(int id, bool animate = true)
         {
-            _inspectedId = id;
+            if (!_isOpen)
+            {
+                return;
+            }
 
-            CD_Boomerangs config = BoomerangStoreManager.Instance != null
-                ? BoomerangStoreManager.Instance.Config
-                : Resources.Load<CD_Boomerangs>("Data/CD_Boomerangs");
-
-            BoomerangItemData data = config != null ? config.GetBoomerang(id) : null;
+            BoomerangItemData data = _store.GetBoomerangData(id);
             if (data == null)
             {
                 return;
             }
 
-            bool isUnlocked = BoomerangStoreManager.Instance == null || BoomerangStoreManager.Instance.IsBoomerangUnlocked(id);
-            int unlockLevel = BoomerangStoreManager.Instance != null ? BoomerangStoreManager.Instance.GetUnlockLevel(id) : 0;
+            _inspectedId = id;
+            var availability = _store.GetAvailability(data, _playerLevel);
 
             // 1. Update Weapon Visuals
             if (inspectorIcon != null && data.Icon != null)
@@ -296,9 +259,9 @@ namespace Controllers.UI
             if (inspectorTierText != null)
             {
                 int tierNumber = (int)data.Tier + 1;
-                if (!isUnlocked)
+                if (!availability.IsUnlocked)
                 {
-                    inspectorTierText.text = $"TIER {tierNumber}  •  <color=#FF6666>LOCKED (LV {unlockLevel})</color>";
+                    inspectorTierText.text = $"TIER {tierNumber}  •  <color=#FF6666>LOCKED (LV {availability.UnlockLevel})</color>";
                 }
                 else
                 {
@@ -347,28 +310,18 @@ namespace Controllers.UI
             if (sizeValueText != null) sizeValueText.text = $"{data.SizeMultiplier:0.0}x";
 
             // 3. Update Action Button
-            RefreshInspectorActionButton();
+            RefreshInspectorActionButton(data, availability.IsOwned, availability.IsUnlocked);
 
             // 4. Update Grid Tiles State
-            RefreshAllTiles();
+            _grid.Select(id);
         }
 
-        private void RefreshInspectorActionButton()
+        private void RefreshInspectorActionButton(BoomerangItemData data, bool isOwned, bool isUnlocked)
         {
-            if (actionButton == null || BoomerangStoreManager.Instance == null)
+            if (actionButton == null)
             {
                 return;
             }
-
-            bool isOwned = BoomerangStoreManager.Instance.IsOwned(_inspectedId);
-            bool isEquipped = BoomerangStoreManager.Instance.IsEquipped(_inspectedId);
-            bool isUnlocked = BoomerangStoreManager.Instance.IsBoomerangUnlocked(_inspectedId);
-            bool canAfford = BoomerangStoreManager.Instance.CanAfford(_inspectedId);
-            int unlockLevel = BoomerangStoreManager.Instance.GetUnlockLevel(_inspectedId);
-
-            CD_Boomerangs config = BoomerangStoreManager.Instance.Config;
-            BoomerangItemData data = config != null ? config.GetBoomerang(_inspectedId) : null;
-            int price = data != null ? data.Price : 0;
 
             if (!isOwned)
             {
@@ -389,9 +342,10 @@ namespace Controllers.UI
                 }
                 else
                 {
+                    bool canAfford = _store.CanAfford(data.Id);
                     if (actionButtonText != null)
                     {
-                        actionButtonText.text = price > 0 ? $"BUY  {price}" : "CLAIM FREE";
+                        actionButtonText.text = data.Price > 0 ? $"BUY  {data.Price}" : "CLAIM FREE";
                     }
 
                     if (actionButtonBackground != null)
@@ -403,7 +357,7 @@ namespace Controllers.UI
                     actionButton.interactable = canAfford;
                 }
             }
-            else if (isEquipped)
+            else if (_store.IsEquipped(data.Id))
             {
                 if (actionButtonText != null)
                 {
@@ -437,7 +391,7 @@ namespace Controllers.UI
 
         private void OnActionClicked()
         {
-            if (BoomerangStoreManager.Instance == null)
+            if (!_isOpen)
             {
                 return;
             }
@@ -451,52 +405,20 @@ namespace Controllers.UI
                 _actionPunchSequence.SetUpdate(true);
             }
 
-            bool isOwned = BoomerangStoreManager.Instance.IsOwned(_inspectedId);
-            bool isUnlocked = BoomerangStoreManager.Instance.IsBoomerangUnlocked(_inspectedId);
-
-            if (!isOwned)
+            if (!_store.IsOwned(_inspectedId))
             {
-                if (!isUnlocked)
-                {
-                    return;
-                }
-
-                bool bought = BoomerangStoreManager.Instance.TryBuyBoomerang(_inspectedId);
+                bool bought = _store.TryBuyBoomerang(_inspectedId);
                 if (bought)
                 {
                     AudioSignals.Instance.onPlaySound?.Invoke(AudioSoundEnums.Click);
                     PitchSignals.Instance.onPlayPitch?.Invoke(PitchEnums.Click);
-                    InspectBoomerang(_inspectedId, false);
                 }
             }
             else
             {
-                BoomerangStoreManager.Instance.SelectBoomerang(_inspectedId);
+                _store.SelectBoomerang(_inspectedId);
                 AudioSignals.Instance.onPlaySound?.Invoke(AudioSoundEnums.Click);
                 PitchSignals.Instance.onPlayPitch?.Invoke(PitchEnums.Click);
-                InspectBoomerang(_inspectedId, false);
-            }
-        }
-
-        public void RefreshAllTiles()
-        {
-            if (BoomerangStoreManager.Instance == null)
-            {
-                return;
-            }
-
-            foreach (var tile in _spawnedTiles)
-            {
-                if (tile != null)
-                {
-                    bool isSelected = tile.BoomerangId == _inspectedId;
-                    bool isEquipped = BoomerangStoreManager.Instance.IsEquipped(tile.BoomerangId);
-                    bool isOwned = BoomerangStoreManager.Instance.IsOwned(tile.BoomerangId);
-                    bool isUnlocked = BoomerangStoreManager.Instance.IsBoomerangUnlocked(tile.BoomerangId);
-                    int unlockLevel = BoomerangStoreManager.Instance.GetUnlockLevel(tile.BoomerangId);
-
-                    tile.UpdateState(isSelected, isEquipped, isOwned, !isUnlocked, unlockLevel);
-                }
             }
         }
 

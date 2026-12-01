@@ -10,6 +10,8 @@ namespace Controllers.UI
     [RequireComponent(typeof(CanvasGroup))]
     public class UIPanelAnimator : MonoBehaviour
     {
+        public event Action Closed;
+
         [Serializable]
         public struct PopTargetConfig
         {
@@ -189,7 +191,13 @@ namespace Controllers.UI
                     cfg.target.DOAnchorPos(_slideInitialPositions[i] + cfg.exitOffset, closeFadeDuration).SetEase(cfg.closeEase));
             }
 
-            _activeSequence.OnComplete(RestoreRestTransforms);
+            _activeSequence.OnComplete(OnCloseCompleted);
+        }
+
+        private void OnCloseCompleted()
+        {
+            RestoreRestTransforms();
+            Closed?.Invoke();
         }
 
         private void RestoreRestTransforms()
