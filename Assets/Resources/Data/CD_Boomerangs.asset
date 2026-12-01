@@ -20,6 +20,8 @@ MonoBehaviour:
   Tier6UnlockLevel: 280
   Tier7UnlockLevel: 340
   Tier8UnlockLevel: 450
+  Tier9UnlockLevel: 540
+  Tier10UnlockLevel: 620
   Boomerangs:
   - {fileID: 11400000, guid: 3b58f9f55bfcd7d42926580416a37eea, type: 2}
   - {fileID: 11400000, guid: 0f6b20d600c0e2549b1ccc9e636d297c, type: 2}
@@ -77,18 +79,18 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 343d480202f37f847a59f0784d87e3dc, type: 2}
   - {fileID: 11400000, guid: f194e89f806810542929dee3abede95f, type: 2}
   - {fileID: 11400000, guid: 22ab921594def5d47b96e5e328e95fca, type: 2}
-  - {fileID: 11400000, guid: a376ed9886385ec468d329f304d09dd2, type: 2}
-  - {fileID: 11400000, guid: e2a792707ffa55b4aad8e272ce37ab02, type: 2}
-  - {fileID: 11400000, guid: 79f328df0bd1ce64bb822c30a08c152b, type: 2}
   - {fileID: 11400000, guid: 67b418e529c1b594fa00febf16fa2305, type: 2}
   - {fileID: 11400000, guid: 5157183353c9c324e8f73ac1c1c745fd, type: 2}
-  - {fileID: 11400000, guid: b5578721e0dcce24d895918c1f758618, type: 2}
   - {fileID: 11400000, guid: 87d0fba0672b2f34f92595ac0ed54b11, type: 2}
-  - {fileID: 11400000, guid: 27b57fdcfbb3e8e48aafc3d28293ce4e, type: 2}
   - {fileID: 11400000, guid: 62230d57dfe3efb4588163d309b28488, type: 2}
-  - {fileID: 11400000, guid: da3b9ae203e09db4b9a1f172030e1122, type: 2}
-  - {fileID: 11400000, guid: 64079916c5503f64e88b39f0a11d4ab1, type: 2}
-  - {fileID: 11400000, guid: fd0d8ef389571a64c9d4251002d3f720, type: 2}
-  - {fileID: 11400000, guid: 5da87270714edef4aae5e5e052beefb7, type: 2}
-  - {fileID: 11400000, guid: 0374e2ae4c28f7941bbc49b5ced0db1d, type: 2}
   - {fileID: 11400000, guid: f779333a094f28642a60e3df22546237, type: 2}
+  - {fileID: 11400000, guid: 64079916c5503f64e88b39f0a11d4ab1, type: 2}
+  - {fileID: 11400000, guid: b5578721e0dcce24d895918c1f758618, type: 2}
+  - {fileID: 11400000, guid: e2a792707ffa55b4aad8e272ce37ab02, type: 2}
+  - {fileID: 11400000, guid: a376ed9886385ec468d329f304d09dd2, type: 2}
+  - {fileID: 11400000, guid: da3b9ae203e09db4b9a1f172030e1122, type: 2}
+  - {fileID: 11400000, guid: 0374e2ae4c28f7941bbc49b5ced0db1d, type: 2}
+  - {fileID: 11400000, guid: 79f328df0bd1ce64bb822c30a08c152b, type: 2}
+  - {fileID: 11400000, guid: 27b57fdcfbb3e8e48aafc3d28293ce4e, type: 2}
+  - {fileID: 11400000, guid: 5da87270714edef4aae5e5e052beefb7, type: 2}
+  - {fileID: 11400000, guid: fd0d8ef389571a64c9d4251002d3f720, type: 2}

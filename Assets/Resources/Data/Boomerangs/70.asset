@@ -13,17 +13,17 @@ MonoBehaviour:
   m_Name: 70
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 63
-    Title: Brass Compass Rose
-    Description: Brass compass rose with faceted points and a ruby-red center
-    Price: 99000
-    Icon: {fileID: 21300000, guid: 7148885df2fd89a43968924edd0e9b55, type: 3}
-    Prefab: {fileID: 1362872315159898782, guid: 46d25150b9c2a5048be93e5ea134444c, type: 3}
+    Id: 60
+    Title: "Storm Hammer (Mj\xF6lnir)"
+    Description: Squared steel hammer with cyan runes and a leather-wrapped grip
+    Price: 93000
+    Icon: {fileID: 21300000, guid: f242acfcbad2b6247825f168da7ad37e, type: 3}
+    Prefab: {fileID: 1524789192026081153, guid: 7df8f32f8d9cef94f9e0d4e954feb7f8, type: 3}
     Speed: 15
     ReturnSpeedMultiplier: 1.5
     Damage: 5
     SizeMultiplier: 1.5
-    Tier: 7
+    Tier: 9
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
     HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}

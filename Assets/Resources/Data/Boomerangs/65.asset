@@ -23,7 +23,7 @@ MonoBehaviour:
     ReturnSpeedMultiplier: 1.5
     Damage: 5
     SizeMultiplier: 1.5
-    Tier: 7
+    Tier: 8
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
     HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}

@@ -13,5 +13,7 @@ namespace Enums
         Tier6,
         Tier7,
         Tier8,
+        Tier9,
+        Tier10,
     }
 }

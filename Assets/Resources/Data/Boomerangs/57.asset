@@ -13,18 +13,18 @@ MonoBehaviour:
   m_Name: 57
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 19
-    Title: Volcanic Magma Rock
-    Description: Jagged obsidian basalt with glowing deep ruby lava veins
-    Price: 13200
-    Icon: {fileID: 21300000, guid: f87b208ac2544b58862b24f480c1f07c, type: 3}
-    Prefab: {fileID: 1789958762951803810, guid: 0b13d6d42e4b42f41bff47d8fa439804, type: 3}
-    Speed: 13.3
+    Id: 22
+    Title: Poison Dart Frog
+    Description: Vivid turquoise aerofoil with midnight organic poison spots
+    Price: 17600
+    Icon: {fileID: 21300000, guid: bd10b6c431584e1f951138f11cdd1254, type: 3}
+    Prefab: {fileID: 1315642688188308475, guid: 18e321043aaf77642babd1ed02c2a918, type: 3}
+    Speed: 30
     ReturnSpeedMultiplier: 1.25
     Damage: 4
-    SizeMultiplier: 2
+    SizeMultiplier: 1.7
     Tier: 7
     CustomUnlockLevel: -1
-    ThemeColor: {r: 0.55, g: 0.65, b: 0.8, a: 1}
-    HandLocalPosition: {x: -0.1, y: 0.132, z: -0.25}
-    HandLocalEulerAngles: {x: 86.65461, y: 252.01747, z: 352.2585}
+    ThemeColor: {r: 0.7, g: 0.1, b: 0.6, a: 1}
+    HandLocalPosition: {x: -0.081, y: 0.1555, z: -0.2017}
+    HandLocalEulerAngles: {x: 280.49976, y: 58.89793, z: 119.97917}

@@ -13,18 +13,18 @@ MonoBehaviour:
   m_Name: 68
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 61
-    Title: Hero's Star Shield
-    Description: Raised silver star set in a cobalt center with red and silver rings
-    Price: 95000
-    Icon: {fileID: 21300000, guid: c0d79aa7ac029c74fbb144e754526bf6, type: 3}
-    Prefab: {fileID: 1158929628623526138, guid: ef86440b56e5bac459a484f07d025695, type: 3}
-    Speed: 15
-    ReturnSpeedMultiplier: 1.5
+    Id: 25
+    Title: 'Desert Scorpion Stinger '
+    Description: Sandstone terracotta chitin pincers and curved stinger
+    Price: 23500
+    Icon: {fileID: 21300000, guid: ef83be793bec4a81a7a2ca985454f970, type: 3}
+    Prefab: {fileID: 4707204977931166528, guid: b4ded3a76f0d29e41838e0d4603772f4, type: 3}
+    Speed: 30
+    ReturnSpeedMultiplier: 3.5
     Damage: 5
-    SizeMultiplier: 1.5
-    Tier: 6
+    SizeMultiplier: 2
+    Tier: 9
     CustomUnlockLevel: -1
-    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    ThemeColor: {r: 1, g: 0.15, b: 0.45, a: 1}
+    HandLocalPosition: {x: -0.254, y: 0.107, z: -0.144}
+    HandLocalEulerAngles: {x: 278.70413, y: 176.30818, z: 337.48706}

@@ -13,18 +13,18 @@ MonoBehaviour:
   m_Name: 64
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 49
-    Title: Amethyst Crystal Cluster
-    Description: Jagged violet and rose crystals clustered along a dark stone arc
-    Price: 71000
-    Icon: {fileID: 21300000, guid: 62e5fca0f16a4ebb9bb71ac6ca9bc0bb, type: 3}
-    Prefab: {fileID: 881562831578596103, guid: 5951cf4bd3493944983cb60d913df4d8, type: 3}
-    Speed: 15
-    ReturnSpeedMultiplier: 1.5
-    Damage: 5
-    SizeMultiplier: 1.5
-    Tier: 7
+    Id: 18
+    Title: Glacial Ice Shard
+    Description: Multi-faceted frozen arctic crystal with fracture lines
+    Price: 11900
+    Icon: {fileID: 21300000, guid: eafe19e8983941428e51abe1504465be, type: 3}
+    Prefab: {fileID: 6069581403035780651, guid: 30b1b1f4c2c2fed4ab6a5a9bfd4d9966, type: 3}
+    Speed: 13.1
+    ReturnSpeedMultiplier: 1.4
+    Damage: 4
+    SizeMultiplier: 2
+    Tier: 8
     CustomUnlockLevel: -1
-    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    ThemeColor: {r: 0.3, g: 0.5, b: 1, a: 1}
+    HandLocalPosition: {x: -0.231, y: 0.13, z: -0.157}
+    HandLocalEulerAngles: {x: 279.62616, y: 140.79857, z: 232.24673}

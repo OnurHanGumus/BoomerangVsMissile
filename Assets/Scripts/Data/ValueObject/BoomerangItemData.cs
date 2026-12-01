@@ -71,6 +71,8 @@ namespace Data.ValueObject
                 case BoomerangTierEnums.Tier7:
                     return 1300;
                 case BoomerangTierEnums.Tier8:
+                case BoomerangTierEnums.Tier9:
+                case BoomerangTierEnums.Tier10:
                     return 1700;
                 default:
                     return 0;

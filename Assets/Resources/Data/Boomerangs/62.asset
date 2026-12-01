@@ -13,18 +13,18 @@ MonoBehaviour:
   m_Name: 62
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 24
-    Title: Celestial Wrath
-    Description: High-tech white composite hull with solar panel wings
-    Price: 21200
-    Icon: {fileID: 21300000, guid: 3bcdce688ee84b5391bab5515d86fa6c, type: 3}
-    Prefab: {fileID: 4994928663143384947, guid: ccf02f52383cdd74785f728b40c4e9ab, type: 3}
-    Speed: 14.3
-    ReturnSpeedMultiplier: 3.5
-    Damage: 4
-    SizeMultiplier: 2.517
-    Tier: 7
+    Id: 23
+    Title: Batarang
+    Description: Serrated midnight bat silhouette with blood-ruby medallion
+    Price: 19300
+    Icon: {fileID: 21300000, guid: e51aa1dbc5984c2fa5acfe2ad73561cb, type: 3}
+    Prefab: {fileID: 8364285020603852533, guid: 83d1ad0385e838b4787e6600a0f3895d, type: 3}
+    Speed: 14.1
+    ReturnSpeedMultiplier: 1.25
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 8
     CustomUnlockLevel: -1
-    ThemeColor: {r: 1, g: 0.75, b: 0.3, a: 1}
-    HandLocalPosition: {x: -0.281, y: 0.131, z: -0.092}
-    HandLocalEulerAngles: {x: 274.25528, y: 131.52211, z: 228.10046}
+    ThemeColor: {r: 0.6, g: 0.85, b: 1, a: 1}
+    HandLocalPosition: {x: -0.193, y: 0.1445, z: 0.052}
+    HandLocalEulerAngles: {x: 276.21814, y: 93.3212, z: 263.43384}
