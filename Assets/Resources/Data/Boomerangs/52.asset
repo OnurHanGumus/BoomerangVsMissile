@@ -13,18 +13,18 @@ MonoBehaviour:
   m_Name: 52
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 21
-    Title: Retro Arcade Polygon
-    Description: Geometric aerofoil in electric cyan & neon violet chamfers
-    Price: 16000
-    Icon: {fileID: 21300000, guid: fe9634893271446c88a5ef63b949ed2a, type: 3}
-    Prefab: {fileID: 2359732562205684842, guid: 76d861a4f85d6354fbb23621464694ee, type: 3}
-    Speed: 15
-    ReturnSpeedMultiplier: 1.25
-    Damage: 3
-    SizeMultiplier: 1.46
-    Tier: 7
+    Id: 54
+    Title: Aztec Jade Serpent
+    Description: Carved jade serpent wings with a turquoise and rust-red sun crest
+    Price: 81000
+    Icon: {fileID: 21300000, guid: 234f1cc7e50248928cf595f50c495394, type: 3}
+    Prefab: {fileID: 7350073490123549879, guid: 8258da072d448f14b9282662b9bdf6fa, type: 3}
+    Speed: 14
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 6
     CustomUnlockLevel: -1
-    ThemeColor: {r: 0.4, g: 0.9, b: 0.7, a: 1}
-    HandLocalPosition: {x: -0.0167, y: 0.1245, z: -0.195}
-    HandLocalEulerAngles: {x: 87.49587, y: 26.81361, z: 147.8579}
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}

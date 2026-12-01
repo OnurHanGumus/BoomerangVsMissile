@@ -13,18 +13,18 @@ MonoBehaviour:
   m_Name: 61
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 61
-    Title: Hero's Star Shield
-    Description: Raised silver star set in a cobalt center with red and silver rings
-    Price: 95000
-    Icon: {fileID: 21300000, guid: c0d79aa7ac029c74fbb144e754526bf6, type: 3}
-    Prefab: {fileID: 1158929628623526138, guid: ef86440b56e5bac459a484f07d025695, type: 3}
-    Speed: 15
-    ReturnSpeedMultiplier: 1.5
+    Id: 23
+    Title: Batarang
+    Description: Serrated midnight bat silhouette with blood-ruby medallion
+    Price: 19300
+    Icon: {fileID: 21300000, guid: e51aa1dbc5984c2fa5acfe2ad73561cb, type: 3}
+    Prefab: {fileID: 8364285020603852533, guid: 83d1ad0385e838b4787e6600a0f3895d, type: 3}
+    Speed: 14.1
+    ReturnSpeedMultiplier: 1.25
     Damage: 5
     SizeMultiplier: 1.5
-    Tier: 6
+    Tier: 7
     CustomUnlockLevel: -1
-    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    ThemeColor: {r: 0.6, g: 0.85, b: 1, a: 1}
+    HandLocalPosition: {x: -0.193, y: 0.1445, z: 0.052}
+    HandLocalEulerAngles: {x: 276.21814, y: 93.3212, z: 263.43384}

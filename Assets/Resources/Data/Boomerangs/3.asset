@@ -13,16 +13,16 @@ MonoBehaviour:
   m_Name: 3
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 30
-    Title: Watermelon Slice
-    Description: Juicy red arc with black seeds and a striped green rind
-    Price: 3200
-    Icon: {fileID: 21300000, guid: 63d7a6d8464748cc904b31e4daaab5b0, type: 3}
-    Prefab: {fileID: 4854504472436649425, guid: 6de73dc5beeb12748acf5dd77afeec6c, type: 3}
-    Speed: 6.2
+    Id: 58
+    Title: Jester Harlequin
+    Description: Violet and turquoise diamond checks with fluffy white pom-poms
+    Price: 2400
+    Icon: {fileID: 21300000, guid: 0b2bedd666dd41caa37c90c229845546, type: 3}
+    Prefab: {fileID: 8843577879326605083, guid: 819f3fb2e06dde34fa6f1bc931173634, type: 3}
+    Speed: 5
     ReturnSpeedMultiplier: 1.2
     Damage: 1
-    SizeMultiplier: 0.6
+    SizeMultiplier: 1.2
     Tier: 0
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}

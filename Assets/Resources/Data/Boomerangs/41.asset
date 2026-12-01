@@ -13,18 +13,18 @@ MonoBehaviour:
   m_Name: 41
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 13
-    Title: Pirate Anchor
-    Description: Precision nanotech rotor with hyper-mobility.
-    Price: 6800
-    Icon: {fileID: 21300000, guid: 9d041c3ec2a546f2a557e9795e6b31b9, type: 3}
-    Prefab: {fileID: 668118317709568152, guid: 3475129e998325b43b99be3e22ee479e, type: 3}
-    Speed: 12
-    ReturnSpeedMultiplier: 1.4
-    Damage: 6
-    SizeMultiplier: 1.6
-    Tier: 6
+    Id: 7
+    Title: Halo Flying Ring / Aerobie
+    Description: Venom-coated edge cutting wide swathes.
+    Price: 12000
+    Icon: {fileID: 21300000, guid: 64191809c70941f8a3bad54bfa7c4335, type: 3}
+    Prefab: {fileID: 3962817556403557322, guid: 65cb3e9544ddffd43825ffb5645a3605, type: 3}
+    Speed: 13
+    ReturnSpeedMultiplier: 1.25
+    Damage: 2
+    SizeMultiplier: 1.2
+    Tier: 5
     CustomUnlockLevel: -1
-    ThemeColor: {r: 0.2, g: 0.95, b: 0.85, a: 1}
-    HandLocalPosition: {x: -0.207, y: 0.135, z: 0.013}
-    HandLocalEulerAngles: {x: 273.31793, y: 171.58533, z: 291.30835}
+    ThemeColor: {r: 0.4, g: 0.95, b: 0.2, a: 1}
+    HandLocalPosition: {x: -0.227, y: 0.136, z: 0.045}
+    HandLocalEulerAngles: {x: 85.07173, y: 207.13876, z: 55.991188}

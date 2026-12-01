@@ -13,18 +13,18 @@ MonoBehaviour:
   m_Name: 50
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 19
-    Title: Volcanic Magma Rock
-    Description: Jagged obsidian basalt with glowing deep ruby lava veins
-    Price: 13200
-    Icon: {fileID: 21300000, guid: f87b208ac2544b58862b24f480c1f07c, type: 3}
-    Prefab: {fileID: 1789958762951803810, guid: 0b13d6d42e4b42f41bff47d8fa439804, type: 3}
-    Speed: 13.3
-    ReturnSpeedMultiplier: 1.25
+    Id: 16
+    Title: Ninja Kunai Shuriken
+    Description: Triple-kunai obsidian throwing glaive with crimson cord wrap
+    Price: 9600
+    Icon: {fileID: 21300000, guid: a9bf9e763e2e4ed19918f9767b510567, type: 3}
+    Prefab: {fileID: 2195662692127935843, guid: ef58cec941ceec14a94ccf6dad4d5197, type: 3}
+    Speed: 11.5
+    ReturnSpeedMultiplier: 5
     Damage: 4
-    SizeMultiplier: 2
-    Tier: 7
+    SizeMultiplier: 1.4
+    Tier: 6
     CustomUnlockLevel: -1
-    ThemeColor: {r: 0.55, g: 0.65, b: 0.8, a: 1}
-    HandLocalPosition: {x: -0.1, y: 0.132, z: -0.25}
-    HandLocalEulerAngles: {x: 86.65461, y: 252.01747, z: 352.2585}
+    ThemeColor: {r: 0.7, g: 0.5, b: 1, a: 1}
+    HandLocalPosition: {x: -0.104, y: 0.12, z: 0.011}
+    HandLocalEulerAngles: {x: 287.24213, y: 356.6599, z: 322.67957}

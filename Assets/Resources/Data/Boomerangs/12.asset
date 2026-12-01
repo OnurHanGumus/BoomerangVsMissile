@@ -13,15 +13,16 @@ MonoBehaviour:
   m_Name: 12
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 29
-    Title: Twin Electric Guitar
-    Description: Crimson guitar wings with twin fretboards and silver pickups
-    Price: 8000
-    Icon: {fileID: 21300000, guid: dbd75c6ea715422b9ceb86ddae6a4c40, type: 3}
-    Prefab: {fileID: 3287805870328109119, guid: ef1cf3b7b5c71aa448f79fc60c778c0b, type: 3}
-    Speed: 7.8
-    ReturnSpeedMultiplier: 1.3
-    Damage: 3
+    Id: 32
+    Title: Morpho Butterfly
+    Description: Iridescent blue-violet wings traced in black with pearl-spotted
+      tips
+    Price: 37000
+    Icon: {fileID: 21300000, guid: ab2ddbb0f38b4196afcbb7456f5e36bf, type: 3}
+    Prefab: {fileID: 329249228232100510, guid: 0e323c1903700b74197f7a1b58c55fa5, type: 3}
+    Speed: 7.1
+    ReturnSpeedMultiplier: 1.5
+    Damage: 2
     SizeMultiplier: 1.2
     Tier: 1
     CustomUnlockLevel: -1

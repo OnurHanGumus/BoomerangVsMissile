@@ -13,18 +13,18 @@ MonoBehaviour:
   m_Name: 45
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 17
-    Title: Steampunk Cog & Piston
-    Description: Clockwork copper machinery with curved interlocking gear teeth
-    Price: 10700
-    Icon: {fileID: 21300000, guid: 4fbb5337563e421e90380602c2d2950c, type: 3}
-    Prefab: {fileID: 6573949909203007823, guid: eac714b91142f164c99ab7429ae408cb, type: 3}
-    Speed: 12
-    ReturnSpeedMultiplier: 1.25
-    Damage: 6
+    Id: 11
+    Title: Cyberpunk Neon Boomerang
+    Description: Hardened volcanic rock tearing through targets.
+    Price: 20000
+    Icon: {fileID: 21300000, guid: a6b61211e5a94f858cfe61856f34cf0e, type: 3}
+    Prefab: {fileID: 1823877004989422377, guid: 64c93983eb55bcf4e8a9a1f03b0ae5cf, type: 3}
+    Speed: 18
+    ReturnSpeedMultiplier: 4.5
+    Damage: 2
     SizeMultiplier: 1
-    Tier: 6
+    Tier: 5
     CustomUnlockLevel: -1
-    ThemeColor: {r: 1, g: 0.65, b: 0.15, a: 1}
-    HandLocalPosition: {x: 0.1727, y: 0.1535, z: 0.1976}
-    HandLocalEulerAngles: {x: 84.79113, y: 74.30435, z: 179.99873}
+    ThemeColor: {r: 0.9, g: 0.2, b: 0.2, a: 1}
+    HandLocalPosition: {x: -0.262, y: 0.171, z: -0.154}
+    HandLocalEulerAngles: {x: 80.79566, y: 245.3833, z: 80.091}

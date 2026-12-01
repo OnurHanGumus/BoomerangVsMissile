@@ -13,18 +13,18 @@ MonoBehaviour:
   m_Name: 56
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 25
-    Title: 'Desert Scorpion Stinger '
-    Description: Sandstone terracotta chitin pincers and curved stinger
-    Price: 23500
-    Icon: {fileID: 21300000, guid: ef83be793bec4a81a7a2ca985454f970, type: 3}
-    Prefab: {fileID: 4707204977931166528, guid: b4ded3a76f0d29e41838e0d4603772f4, type: 3}
-    Speed: 30
-    ReturnSpeedMultiplier: 3.5
-    Damage: 5
+    Id: 18
+    Title: Glacial Ice Shard
+    Description: Multi-faceted frozen arctic crystal with fracture lines
+    Price: 11900
+    Icon: {fileID: 21300000, guid: eafe19e8983941428e51abe1504465be, type: 3}
+    Prefab: {fileID: 6069581403035780651, guid: 30b1b1f4c2c2fed4ab6a5a9bfd4d9966, type: 3}
+    Speed: 13.1
+    ReturnSpeedMultiplier: 1.4
+    Damage: 4
     SizeMultiplier: 2
     Tier: 7
     CustomUnlockLevel: -1
-    ThemeColor: {r: 1, g: 0.15, b: 0.45, a: 1}
-    HandLocalPosition: {x: -0.254, y: 0.107, z: -0.144}
-    HandLocalEulerAngles: {x: 278.70413, y: 176.30818, z: 337.48706}
+    ThemeColor: {r: 0.3, g: 0.5, b: 1, a: 1}
+    HandLocalPosition: {x: -0.231, y: 0.13, z: -0.157}
+    HandLocalEulerAngles: {x: 279.62616, y: 140.79857, z: 232.24673}

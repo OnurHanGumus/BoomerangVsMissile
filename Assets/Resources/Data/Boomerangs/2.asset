@@ -13,16 +13,16 @@ MonoBehaviour:
   m_Name: 2
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 58
-    Title: Jester Harlequin
-    Description: Violet and turquoise diamond checks with fluffy white pom-poms
-    Price: 2400
-    Icon: {fileID: 21300000, guid: 0b2bedd666dd41caa37c90c229845546, type: 3}
-    Prefab: {fileID: 8843577879326605083, guid: 819f3fb2e06dde34fa6f1bc931173634, type: 3}
-    Speed: 5
-    ReturnSpeedMultiplier: 1.2
+    Id: 26
+    Title: Candy Cane
+    Description: Glossy peppermint curve with red-and-white spiral stripes
+    Price: 2200
+    Icon: {fileID: 21300000, guid: 58d3ce53a03544499728e13fb20dd182, type: 3}
+    Prefab: {fileID: 3374490990581000655, guid: 885ec8cb25be10b4d8e0060fe8a893c4, type: 3}
+    Speed: 5.3
+    ReturnSpeedMultiplier: 1.1
     Damage: 1
-    SizeMultiplier: 1.2
+    SizeMultiplier: 0.7
     Tier: 0
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}

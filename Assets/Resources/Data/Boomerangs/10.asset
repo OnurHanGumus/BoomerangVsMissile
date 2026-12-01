@@ -13,15 +13,14 @@ MonoBehaviour:
   m_Name: 10
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 32
-    Title: Morpho Butterfly
-    Description: Iridescent blue-violet wings traced in black with pearl-spotted
-      tips
-    Price: 37000
-    Icon: {fileID: 21300000, guid: ab2ddbb0f38b4196afcbb7456f5e36bf, type: 3}
-    Prefab: {fileID: 329249228232100510, guid: 0e323c1903700b74197f7a1b58c55fa5, type: 3}
+    Id: 39
+    Title: Voxel Cyber
+    Description: Stepped charcoal blocks edged in neon cyan and violet
+    Price: 51000
+    Icon: {fileID: 21300000, guid: 15ca3c511ca74f61a6c4e92195a81c43, type: 3}
+    Prefab: {fileID: 3721268862279854470, guid: 673419efb962092409fc175b0f432419, type: 3}
     Speed: 7.1
-    ReturnSpeedMultiplier: 1.5
+    ReturnSpeedMultiplier: 1.2
     Damage: 2
     SizeMultiplier: 1.2
     Tier: 1

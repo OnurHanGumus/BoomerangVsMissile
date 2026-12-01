@@ -13,18 +13,18 @@ MonoBehaviour:
   m_Name: 44
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 16
-    Title: Ninja Kunai Shuriken
-    Description: Triple-kunai obsidian throwing glaive with crimson cord wrap
-    Price: 9600
-    Icon: {fileID: 21300000, guid: a9bf9e763e2e4ed19918f9767b510567, type: 3}
-    Prefab: {fileID: 2195662692127935843, guid: ef58cec941ceec14a94ccf6dad4d5197, type: 3}
-    Speed: 11.5
-    ReturnSpeedMultiplier: 5
-    Damage: 4
-    SizeMultiplier: 1.4
-    Tier: 6
+    Id: 10
+    Title: Knight Sword Boomerang
+    Description: Mythic crest delivering explosive strikes.
+    Price: 18500
+    Icon: {fileID: 21300000, guid: 3739069eb8274c108eb562355e701543, type: 3}
+    Prefab: {fileID: 956928931719424861, guid: 568937f45284adb4786f38c504cc23f3, type: 3}
+    Speed: 10.8
+    ReturnSpeedMultiplier: 1.25
+    Damage: 5
+    SizeMultiplier: 1.5
+    Tier: 5
     CustomUnlockLevel: -1
-    ThemeColor: {r: 0.7, g: 0.5, b: 1, a: 1}
-    HandLocalPosition: {x: -0.104, y: 0.12, z: 0.011}
-    HandLocalEulerAngles: {x: 287.24213, y: 356.6599, z: 322.67957}
+    ThemeColor: {r: 1, g: 0.85, b: 0.2, a: 1}
+    HandLocalPosition: {x: -0.0968, y: 0.1388, z: -0.1538}
+    HandLocalEulerAngles: {x: 273.78967, y: 47.112606, z: 245.43}

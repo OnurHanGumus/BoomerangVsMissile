@@ -13,16 +13,16 @@ MonoBehaviour:
   m_Name: 70
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 70
-    Title: Flying-V Electric Guitar
-    Description: Crimson V-shaped guitar with a white pickguard and a dark fretboard
-    Price: 113000
-    Icon: {fileID: 21300000, guid: dc589c0a9491eec4faaa204a0e66f830, type: 3}
-    Prefab: {fileID: 6205747532064116310, guid: 83e24b80c4740374095eb1540a64caac, type: 3}
-    Speed: 30
-    ReturnSpeedMultiplier: 6
-    Damage: 10
-    SizeMultiplier: 3
+    Id: 63
+    Title: Brass Compass Rose
+    Description: Brass compass rose with faceted points and a ruby-red center
+    Price: 99000
+    Icon: {fileID: 21300000, guid: 7148885df2fd89a43968924edd0e9b55, type: 3}
+    Prefab: {fileID: 1362872315159898782, guid: 46d25150b9c2a5048be93e5ea134444c, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
     Tier: 7
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}

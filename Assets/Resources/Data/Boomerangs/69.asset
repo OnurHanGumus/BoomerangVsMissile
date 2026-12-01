@@ -13,12 +13,12 @@ MonoBehaviour:
   m_Name: 69
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 69
-    Title: Mini Flying Saucer (UFO)
-    Description: Silver saucer with a glowing cyan dome and a ring of white lights
-    Price: 111000
-    Icon: {fileID: 21300000, guid: 04466a1479d2e694e8aed789c7756cae, type: 3}
-    Prefab: {fileID: 6095392021155389833, guid: b51ca92f919c880468902f05ca8d11ed, type: 3}
+    Id: 62
+    Title: Golden Chakram
+    Description: Golden ring with a silver rim and a winding turquoise inlay
+    Price: 97000
+    Icon: {fileID: 21300000, guid: 199126a14a439614a93f8c7192fa28a7, type: 3}
+    Prefab: {fileID: 7222647659855174067, guid: 5fbacd4e5ac3c974bb77b1b42e547f43, type: 3}
     Speed: 15
     ReturnSpeedMultiplier: 1.5
     Damage: 5

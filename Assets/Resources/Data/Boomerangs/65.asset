@@ -13,13 +13,12 @@ MonoBehaviour:
   m_Name: 65
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 65
-    Title: Pink Sprinkle Donut
-    Description: Golden dough ring glazed in pink and scattered with rainbow sprinkles
-    Price: 103000
-    PurchaseMethod: 1
-    Icon: {fileID: 21300000, guid: e856340867d109a47b2244ecc3b94fa3, type: 3}
-    Prefab: {fileID: 7241083370772157509, guid: 5c640c910267a8d43970a1e416575f3b, type: 3}
+    Id: 55
+    Title: Fire And Ice Ring
+    Description: Crimson flame and faceted blue ice joined at a dark central ring
+    Price: 83000
+    Icon: {fileID: 21300000, guid: a41086feb8d245468ed380169cfd15b9, type: 3}
+    Prefab: {fileID: 6993976719663624989, guid: e1d258c7118db42458820ad665f898ee, type: 3}
     Speed: 15
     ReturnSpeedMultiplier: 1.5
     Damage: 5

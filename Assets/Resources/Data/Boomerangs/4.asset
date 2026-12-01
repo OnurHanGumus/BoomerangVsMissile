@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 4
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 33
-    Title: Twin Chili Peppers
-    Description: Curved scarlet peppers joined at their green stems
-    Price: 3300
-    Icon: {fileID: 21300000, guid: 190c3a843d104ebba55c0e15a3e23ed0, type: 3}
-    Prefab: {fileID: 6109797225236554728, guid: b0c4181a289c6a44eb671b67f8e1ab8e, type: 3}
-    Speed: 5.8
-    ReturnSpeedMultiplier: 1.5
+    Id: 30
+    Title: Watermelon Slice
+    Description: Juicy red arc with black seeds and a striped green rind
+    Price: 3200
+    Icon: {fileID: 21300000, guid: 63d7a6d8464748cc904b31e4daaab5b0, type: 3}
+    Prefab: {fileID: 4854504472436649425, guid: 6de73dc5beeb12748acf5dd77afeec6c, type: 3}
+    Speed: 6.2
+    ReturnSpeedMultiplier: 1.2
     Damage: 1
     SizeMultiplier: 0.6
     Tier: 0

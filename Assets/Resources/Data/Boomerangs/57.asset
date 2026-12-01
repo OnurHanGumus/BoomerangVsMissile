@@ -13,18 +13,18 @@ MonoBehaviour:
   m_Name: 57
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 49
-    Title: Amethyst Crystal Cluster
-    Description: Jagged violet and rose crystals clustered along a dark stone arc
-    Price: 71000
-    Icon: {fileID: 21300000, guid: 62e5fca0f16a4ebb9bb71ac6ca9bc0bb, type: 3}
-    Prefab: {fileID: 881562831578596103, guid: 5951cf4bd3493944983cb60d913df4d8, type: 3}
-    Speed: 15
-    ReturnSpeedMultiplier: 1.5
-    Damage: 5
-    SizeMultiplier: 1.5
+    Id: 19
+    Title: Volcanic Magma Rock
+    Description: Jagged obsidian basalt with glowing deep ruby lava veins
+    Price: 13200
+    Icon: {fileID: 21300000, guid: f87b208ac2544b58862b24f480c1f07c, type: 3}
+    Prefab: {fileID: 1789958762951803810, guid: 0b13d6d42e4b42f41bff47d8fa439804, type: 3}
+    Speed: 13.3
+    ReturnSpeedMultiplier: 1.25
+    Damage: 4
+    SizeMultiplier: 2
     Tier: 7
     CustomUnlockLevel: -1
-    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    ThemeColor: {r: 0.55, g: 0.65, b: 0.8, a: 1}
+    HandLocalPosition: {x: -0.1, y: 0.132, z: -0.25}
+    HandLocalEulerAngles: {x: 86.65461, y: 252.01747, z: 352.2585}

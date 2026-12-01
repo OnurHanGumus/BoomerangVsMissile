@@ -13,17 +13,17 @@ MonoBehaviour:
   m_Name: 14
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 36
-    Title: Shark Fin
-    Description: Slate-blue shark silhouette with a white belly and etched gill slits
-    Price: 45000
-    Icon: {fileID: 21300000, guid: ce5094b9f42941a8ab7a8aa9e1d09c8c, type: 3}
-    Prefab: {fileID: 2614123298616875467, guid: ed3f7a76bec0a0d4db9bb9ad9610c21e, type: 3}
-    Speed: 7.6
-    ReturnSpeedMultiplier: 1.2
-    Damage: 3
-    SizeMultiplier: 1.2
-    Tier: 2
+    Id: 45
+    Title: Playing Card Ace
+    Description: White card panels marked with a crimson heart and a black spade
+    Price: 63000
+    Icon: {fileID: 21300000, guid: feb06f7db9e14759a6d2daeaf803fa35, type: 3}
+    Prefab: {fileID: 5722137837121583446, guid: 6c73f40814fc09f49bd0cbdf02ec1764, type: 3}
+    Speed: 6.9
+    ReturnSpeedMultiplier: 1.6
+    Damage: 2
+    SizeMultiplier: 1.1
+    Tier: 1
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
     HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}

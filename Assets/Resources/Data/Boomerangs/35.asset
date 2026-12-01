@@ -13,18 +13,18 @@ MonoBehaviour:
   m_Name: 35
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 6
-    Title: Stealth Batwing Faceted
-    Description: Shockwave wing with lightning return speed.
-    Price: 8000
-    Icon: {fileID: 21300000, guid: 900007440f914cf2bbbe73127f3841c3, type: 3}
-    Prefab: {fileID: 1510903760207974566, guid: 935eb0bb97cc54d4bb7839aa592b50ca, type: 3}
-    Speed: 10.5
+    Id: 40
+    Title: Samurai Katana Twin
+    Description: Twin curved steel blades joined at a crimson-wrapped guard
+    Price: 53000
+    Icon: {fileID: 21300000, guid: 08bd17ebfd2e4d89a0ad9dceacb620b2, type: 3}
+    Prefab: {fileID: 621702231123172122, guid: f6d3f14e3082b0d4486d0194908d65bd, type: 3}
+    Speed: 10.2
     ReturnSpeedMultiplier: 1.5
-    Damage: 2
-    SizeMultiplier: 1.4
-    Tier: 5
+    Damage: 5
+    SizeMultiplier: 1.3
+    Tier: 4
     CustomUnlockLevel: -1
-    ThemeColor: {r: 0.1, g: 0.85, b: 1, a: 1}
-    HandLocalPosition: {x: -0.205, y: 0.114, z: -0.025}
-    HandLocalEulerAngles: {x: 286.32816, y: 171.4275, z: 192.50789}
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}

@@ -13,18 +13,18 @@ MonoBehaviour:
   m_Name: 9
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 34
-    Title: Pastel Origami
-    Description: Folded sky-blue and coral paper with crisp triangular creases
-    Price: 41000
-    Icon: {fileID: 21300000, guid: d926f477bf7645ac820b2817577a668b, type: 3}
-    Prefab: {fileID: 8111226137214228111, guid: e048312e5ba15e54d9c9df20513d4c37, type: 3}
-    Speed: 7.5
-    ReturnSpeedMultiplier: 1.4
+    Id: 12
+    Title: Traditional Kylie Boomerang
+    Description: Supercharged plasma arc with wide impact zone.
+    Price: 4000
+    Icon: {fileID: 21300000, guid: 644b14c7fe6a4f52b29c79309cf76734, type: 3}
+    Prefab: {fileID: 2929460499409832372, guid: 68e34943f5d0dd346bbef89b410897fc, type: 3}
+    Speed: 7
+    ReturnSpeedMultiplier: 1.2
     Damage: 2
-    SizeMultiplier: 1.2
-    Tier: 1
+    SizeMultiplier: 1
+    Tier: 0
     CustomUnlockLevel: -1
-    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    ThemeColor: {r: 1, g: 0.2, b: 0.7, a: 1}
+    HandLocalPosition: {x: -0.238, y: 0.137, z: -0.163}
+    HandLocalEulerAngles: {x: 87.03912, y: 195.50125, z: 38.983047}

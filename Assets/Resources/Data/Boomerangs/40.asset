@@ -13,18 +13,18 @@ MonoBehaviour:
   m_Name: 40
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 11
-    Title: Cyberpunk Neon Boomerang
-    Description: Hardened volcanic rock tearing through targets.
-    Price: 20000
-    Icon: {fileID: 21300000, guid: a6b61211e5a94f858cfe61856f34cf0e, type: 3}
-    Prefab: {fileID: 1823877004989422377, guid: 64c93983eb55bcf4e8a9a1f03b0ae5cf, type: 3}
-    Speed: 18
-    ReturnSpeedMultiplier: 4.5
+    Id: 6
+    Title: Stealth Batwing Faceted
+    Description: Shockwave wing with lightning return speed.
+    Price: 8000
+    Icon: {fileID: 21300000, guid: 900007440f914cf2bbbe73127f3841c3, type: 3}
+    Prefab: {fileID: 1510903760207974566, guid: 935eb0bb97cc54d4bb7839aa592b50ca, type: 3}
+    Speed: 10.5
+    ReturnSpeedMultiplier: 1.5
     Damage: 2
-    SizeMultiplier: 1
+    SizeMultiplier: 1.4
     Tier: 5
     CustomUnlockLevel: -1
-    ThemeColor: {r: 0.9, g: 0.2, b: 0.2, a: 1}
-    HandLocalPosition: {x: -0.262, y: 0.171, z: -0.154}
-    HandLocalEulerAngles: {x: 80.79566, y: 245.3833, z: 80.091}
+    ThemeColor: {r: 0.1, g: 0.85, b: 1, a: 1}
+    HandLocalPosition: {x: -0.205, y: 0.114, z: -0.025}
+    HandLocalEulerAngles: {x: 286.32816, y: 171.4275, z: 192.50789}

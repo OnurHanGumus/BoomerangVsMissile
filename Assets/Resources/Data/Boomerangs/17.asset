@@ -13,13 +13,13 @@ MonoBehaviour:
   m_Name: 17
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 51
-    Title: Cyber Equalizer Audio
-    Description: Ribbed charcoal housing with a round neon equalizer display
-    Price: 75000
-    Icon: {fileID: 21300000, guid: f4682357c6be43fe9c3c1ec16d1437af, type: 3}
-    Prefab: {fileID: 7350487170202982118, guid: 99f180ef7a14e154998f327087217d19, type: 3}
-    Speed: 8
+    Id: 36
+    Title: Shark Fin
+    Description: Slate-blue shark silhouette with a white belly and etched gill slits
+    Price: 45000
+    Icon: {fileID: 21300000, guid: ce5094b9f42941a8ab7a8aa9e1d09c8c, type: 3}
+    Prefab: {fileID: 2614123298616875467, guid: ed3f7a76bec0a0d4db9bb9ad9610c21e, type: 3}
+    Speed: 7.6
     ReturnSpeedMultiplier: 1.2
     Damage: 3
     SizeMultiplier: 1.2

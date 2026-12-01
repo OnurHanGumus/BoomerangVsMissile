@@ -13,18 +13,19 @@ MonoBehaviour:
   m_Name: 49
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 18
-    Title: Glacial Ice Shard
-    Description: Multi-faceted frozen arctic crystal with fracture lines
-    Price: 11900
-    Icon: {fileID: 21300000, guid: eafe19e8983941428e51abe1504465be, type: 3}
-    Prefab: {fileID: 6069581403035780651, guid: 30b1b1f4c2c2fed4ab6a5a9bfd4d9966, type: 3}
-    Speed: 13.1
-    ReturnSpeedMultiplier: 1.4
-    Damage: 4
-    SizeMultiplier: 2
-    Tier: 7
+    Id: 15
+    Title: Zombie Toxic Bone
+    Description: Fossilized pale beast bone wrapped in biohazard bandages with toxic
+      emerald ooze
+    Price: 8600
+    Icon: {fileID: 21300000, guid: ce16c1d8d6d2456b8acd5933292800b0, type: 3}
+    Prefab: {fileID: 7973053591209062451, guid: 05df99ab1e8cb9b40815bf107933a181, type: 3}
+    Speed: 11
+    ReturnSpeedMultiplier: 1.25
+    Damage: 3
+    SizeMultiplier: 2.2
+    Tier: 6
     CustomUnlockLevel: -1
-    ThemeColor: {r: 0.3, g: 0.5, b: 1, a: 1}
-    HandLocalPosition: {x: -0.231, y: 0.13, z: -0.157}
-    HandLocalEulerAngles: {x: 279.62616, y: 140.79857, z: 232.24673}
+    ThemeColor: {r: 0.1, g: 0.4, b: 0.8, a: 1}
+    HandLocalPosition: {x: -0.1729, y: 0.129, z: -0.1076}
+    HandLocalEulerAngles: {x: 272.2788, y: 44.435608, z: 1.5491322}

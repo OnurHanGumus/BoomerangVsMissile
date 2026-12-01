@@ -13,18 +13,19 @@ MonoBehaviour:
   m_Name: 19
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 1
-    Title: Aero Talon
-    Description: High-speed aerodynamic interceptor.
-    Price: 3200
-    Icon: {fileID: 21300000, guid: c5c76f5c391749589682feee5544f9f7, type: 3}
-    Prefab: {fileID: 7359562933283536233, guid: 61140532366557e43a32efd67efb3bb8, type: 3}
-    Speed: 8.6
-    ReturnSpeedMultiplier: 1.6
-    Damage: 2
-    SizeMultiplier: 1.4
+    Id: 68
+    Title: Retro Vinyl Record
+    Description: Black vinyl grooves circling an orange sunset label
+    Price: 109000
+    PurchaseMethod: 1
+    Icon: {fileID: 21300000, guid: 4fc5d1fc5629ed94591af5c9261685f1, type: 3}
+    Prefab: {fileID: 8686465645811207238, guid: 7cbf6114dd650424180c8b7b587c14d4, type: 3}
+    Speed: 15
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
+    SizeMultiplier: 1.5
     Tier: 3
     CustomUnlockLevel: -1
-    ThemeColor: {r: 0.2, g: 0.9, b: 0.6, a: 1}
-    HandLocalPosition: {x: -0.115, y: 0.124, z: -0.161}
-    HandLocalEulerAngles: {x: 85.540825, y: 119.96165, z: 330.9967}
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}

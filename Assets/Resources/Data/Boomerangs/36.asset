@@ -13,18 +13,18 @@ MonoBehaviour:
   m_Name: 36
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 7
-    Title: Halo Flying Ring / Aerobie
-    Description: Venom-coated edge cutting wide swathes.
-    Price: 12000
-    Icon: {fileID: 21300000, guid: 64191809c70941f8a3bad54bfa7c4335, type: 3}
-    Prefab: {fileID: 3962817556403557322, guid: 65cb3e9544ddffd43825ffb5645a3605, type: 3}
-    Speed: 13
-    ReturnSpeedMultiplier: 1.25
-    Damage: 2
-    SizeMultiplier: 1.2
-    Tier: 5
+    Id: 48
+    Title: Twin Horn Tusk
+    Description: Twin pale tusks with dark tips and a red-wrapped steel collar
+    Price: 69000
+    Icon: {fileID: 21300000, guid: 092717d678a74f5e95446b251f32c354, type: 3}
+    Prefab: {fileID: 5002254374409962589, guid: 35a3375e19bd37b40b5142732df214e8, type: 3}
+    Speed: 9.8
+    ReturnSpeedMultiplier: 1.4
+    Damage: 4
+    SizeMultiplier: 1.5
+    Tier: 4
     CustomUnlockLevel: -1
-    ThemeColor: {r: 0.4, g: 0.95, b: 0.2, a: 1}
-    HandLocalPosition: {x: -0.227, y: 0.136, z: 0.045}
-    HandLocalEulerAngles: {x: 85.07173, y: 207.13876, z: 55.991188}
+    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
+    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
+    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}

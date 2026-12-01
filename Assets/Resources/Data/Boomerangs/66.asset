@@ -13,13 +13,12 @@ MonoBehaviour:
   m_Name: 66
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 66
-    Title: Golden Banana
-    Description: Speckled golden peel with a tiny blue sticker and darkened tips
-    Price: 105000
-    PurchaseMethod: 1
-    Icon: {fileID: 21300000, guid: b0c40dbbaf3153742afc61d88810fc21, type: 3}
-    Prefab: {fileID: 3254402709324268191, guid: 67f4402af50b6e747ae07071dd86fef7, type: 3}
+    Id: 59
+    Title: Bionic Cyber Spine
+    Description: Silver vertebrae threaded with bright cyan cables
+    Price: 91000
+    Icon: {fileID: 21300000, guid: 81f81188d307434cb3a83522080ca90c, type: 3}
+    Prefab: {fileID: 7211630333831904948, guid: 29834e22c2889144e9095a52bacfbdbf, type: 3}
     Speed: 15
     ReturnSpeedMultiplier: 1.5
     Damage: 5
