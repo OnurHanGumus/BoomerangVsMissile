@@ -17,6 +17,7 @@ MonoBehaviour:
     Title: Golden Banana
     Description: Speckled golden peel with a tiny blue sticker and darkened tips
     Price: 105000
+    PurchaseMethod: 1
     Icon: {fileID: 21300000, guid: b0c40dbbaf3153742afc61d88810fc21, type: 3}
     Prefab: {fileID: 3254402709324268191, guid: 67f4402af50b6e747ae07071dd86fef7, type: 3}
     Speed: 15

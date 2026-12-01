@@ -24,6 +24,7 @@ namespace Managers
 
         private List<int> _ownershipList = new List<int>();
         private int _selectedItemId = 0;
+        private bool _isAdUnlockPending;
         #endregion
 
         #endregion
@@ -31,6 +32,7 @@ namespace Managers
         #region Public Properties
         public CD_Boomerangs Config => cdBoomerangs;
         public int SelectedItemId => _selectedItemId;
+        public bool IsAdUnlockPending => _isAdUnlockPending;
         public BoomerangItemData CurrentBoomerangData
         {
             get
@@ -292,7 +294,7 @@ namespace Managers
         public bool CanAfford(int id)
         {
             BoomerangItemData data = cdBoomerangs != null ? cdBoomerangs.GetBoomerang(id) : null;
-            if (data == null)
+            if (data == null || data.PurchaseMethod != BoomerangPurchaseMethod.Coins)
             {
                 return false;
             }
@@ -316,13 +318,13 @@ namespace Managers
             }
 
             BoomerangItemData data = cdBoomerangs != null ? cdBoomerangs.GetBoomerang(id) : null;
-            if (data == null)
+            if (data == null || data.PurchaseMethod != BoomerangPurchaseMethod.Coins)
             {
                 return false;
             }
 
             int currentMoney = ScoreSignals.Instance.onGetMoney != null ? ScoreSignals.Instance.onGetMoney() : 0;
-            if (currentMoney < data.Price)
+            if (currentMoney < data.Price || !TryGrantOwnership(id))
             {
                 return false;
             }
@@ -330,23 +332,64 @@ namespace Managers
             // Deduct money
             ScoreSignals.Instance.onScoreDecrease?.Invoke(ScoreTypeEnums.Money, data.Price);
 
-            // Mark owned
+            // Automatically equip purchased boomerang
+            SelectBoomerang(id);
+
+            return true;
+        }
+
+        public bool TryUnlockBoomerangWithAd(int id)
+        {
+            if (_isAdUnlockPending || IsOwned(id) || !IsBoomerangUnlocked(id) ||
+                GetBoomerangData(id).PurchaseMethod != BoomerangPurchaseMethod.RewardedAd)
+            {
+                return false;
+            }
+
+            _isAdUnlockPending = true;
+            BoomerangSignals.Instance.onBoomerangAdUnlockStateChanged.Invoke(id);
+            AdSignals.Instance.onShowRewardedAd.Invoke(
+                () => CompleteAdUnlock(id, rewardEarned: true),
+                () => CompleteAdUnlock(id, rewardEarned: false));
+            return true;
+        }
+
+        private void CompleteAdUnlock(int id, bool rewardEarned)
+        {
+            if (rewardEarned && !IsOwned(id))
+            {
+                TryGrantOwnership(id);
+            }
+
+            _isAdUnlockPending = false;
+            BoomerangSignals.Instance.onBoomerangAdUnlockStateChanged.Invoke(id);
+        }
+
+        private bool TryGrantOwnership(int id)
+        {
             EnsureOwnershipListLength();
+            int previousOwnership = _ownershipList[id];
             _ownershipList[id] = 1;
 
-            // Save ownership
             try
             {
                 ES3.Save(BuyItemKey, _ownershipList, SaveFileName);
+            }
+            catch (Exception e)
+            {
+                _ownershipList[id] = previousOwnership;
+                Debug.LogError($"[BoomerangStoreManager] Failed to save {BuyItemKey}: {e.Message}");
+                return false;
+            }
+
+            try
+            {
                 SaveSignals.Instance.onBuyItem?.Invoke(_ownershipList, SaveLoadStates.BuyItem, SaveFiles.SaveFile);
             }
             catch (Exception e)
             {
-                Debug.LogError($"[BoomerangStoreManager] Failed to save {BuyItemKey}: {e.Message}");
+                Debug.LogError($"[BoomerangStoreManager] Failed to notify listeners for {BuyItemKey}: {e.Message}");
             }
-
-            // Automatically equip purchased boomerang
-            SelectBoomerang(id);
 
             return true;
         }

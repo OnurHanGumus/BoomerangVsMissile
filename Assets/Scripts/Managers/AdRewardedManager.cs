@@ -21,12 +21,17 @@ namespace Managers
         #endregion
 
         #region Private Variables
-        private readonly string _testRewardedId = "ca-app-pub-3940256099942544/5224354917";
+#if UNITY_IOS
+        private const string TestRewardedId = "ca-app-pub-3940256099942544/1712485313";
+#else
+        private const string TestRewardedId = "ca-app-pub-3940256099942544/5224354917";
+#endif
         private RewardedAd _rewardedAd;
         private AdRequest _adRequest;
         private UnityAction _pendingRewardCallback;
         private UnityAction _pendingFailureCallback;
         private bool _isLoading;
+        private bool _isShowing;
         private bool _rewardGrantedForCurrentShow;
         #endregion
 
@@ -81,7 +86,7 @@ namespace Managers
 
         public void RequestRewardedAd()
         {
-            if (_isLoading)
+            if (_isLoading || _isShowing)
             {
                 return;
             }
@@ -96,7 +101,7 @@ namespace Managers
             _adRequest = new AdRequest();
             _adRequest.Keywords.Add("unity-admob-sample");
 
-            string adUnitId = isTest ? _testRewardedId : rewardedId;
+            string adUnitId = isTest ? TestRewardedId : rewardedId;
 
             RewardedAd.Load(adUnitId, _adRequest, OnAdLoaded);
         }
@@ -117,76 +122,97 @@ namespace Managers
 
         private void RegisterAdEvents(RewardedAd ad)
         {
-            ad.OnAdFullScreenContentClosed += HandleAdClosed;
-            ad.OnAdFullScreenContentFailed += HandleAdFailedToOpen;
+            ad.OnAdFullScreenContentClosed += () => HandleAdClosed(ad);
+            ad.OnAdFullScreenContentFailed += error => HandleAdFailedToOpen(ad, error);
         }
 
-        private void HandleAdClosed()
+        private void HandleAdClosed(RewardedAd ad)
         {
+            if (!_isShowing || ad != _rewardedAd)
+            {
+                return;
+            }
+
 #if UNITY_EDITOR
             // In Unity Editor, if the tester closed the placeholder ad before Google's 5s countdown finished,
             // award the reward so testing works properly.
             if (isTest && !_rewardGrantedForCurrentShow && _pendingRewardCallback != null)
             {
                 Debug.Log("[AdRewardedManager] Unity Editor test ad closed: awarding reward.");
-                _rewardGrantedForCurrentShow = true;
-                _pendingRewardCallback?.Invoke();
-                AdSignals.Instance.onRewardedAdCompleted?.Invoke();
+                GrantPendingReward();
             }
 #endif
-            _rewardGrantedForCurrentShow = false;
-            _pendingRewardCallback = null;
-            _pendingFailureCallback = null;
-            RequestRewardedAd();
+            FinishAdShow();
         }
 
-        private void HandleAdFailedToOpen(AdError error)
+        private void HandleAdFailedToOpen(RewardedAd ad, AdError error)
         {
+            if (!_isShowing || ad != _rewardedAd)
+            {
+                return;
+            }
+
             Debug.LogWarning($"[AdRewardedManager] Rewarded ad failed to open full screen: {error}");
 
 #if UNITY_EDITOR
             if (isTest && !_rewardGrantedForCurrentShow && _pendingRewardCallback != null)
             {
                 Debug.Log("[AdRewardedManager] Editor test fallback: awarding reward on open failure.");
-                _rewardGrantedForCurrentShow = true;
-                _pendingRewardCallback?.Invoke();
-                AdSignals.Instance.onRewardedAdCompleted?.Invoke();
-                _pendingRewardCallback = null;
-                _pendingFailureCallback = null;
-                RequestRewardedAd();
-                return;
+                GrantPendingReward();
             }
 #endif
-            _rewardGrantedForCurrentShow = false;
-            UnityAction failureAction = _pendingFailureCallback;
+            FinishAdShow();
+        }
+
+        private void FinishAdShow()
+        {
+            UnityAction failureAction = _rewardGrantedForCurrentShow ? null : _pendingFailureCallback;
             _pendingRewardCallback = null;
             _pendingFailureCallback = null;
+            _isShowing = false;
 
-            failureAction?.Invoke();
             RequestRewardedAd();
+            failureAction?.Invoke();
+        }
+
+        private void GrantPendingReward()
+        {
+            _rewardGrantedForCurrentShow = true;
+            NotifyRewardEarned(_pendingRewardCallback);
+        }
+
+        private static void NotifyRewardEarned(UnityAction onRewardEarned)
+        {
+            onRewardEarned?.Invoke();
+            AdSignals.Instance.onRewardedAdCompleted?.Invoke();
         }
 
         public bool IsAdReady()
         {
-            return _rewardedAd != null && _rewardedAd.CanShowAd();
+            return !_isShowing && _rewardedAd != null && _rewardedAd.CanShowAd();
         }
 
         public void ShowRewardedAd(UnityAction onRewardEarned, UnityAction onAdFailedOrSkipped)
         {
-            _pendingRewardCallback = onRewardEarned;
-            _pendingFailureCallback = onAdFailedOrSkipped;
-            _rewardGrantedForCurrentShow = false;
+            if (_isShowing)
+            {
+                onAdFailedOrSkipped?.Invoke();
+                return;
+            }
 
             if (IsAdReady())
             {
-                _rewardedAd.Show((Reward reward) =>
+                RewardedAd ad = _rewardedAd;
+                _isShowing = true;
+                _rewardGrantedForCurrentShow = false;
+                _pendingRewardCallback = onRewardEarned;
+                _pendingFailureCallback = onAdFailedOrSkipped;
+                ad.Show(reward =>
                 {
-                    if (!_rewardGrantedForCurrentShow)
+                    if (_isShowing && ad == _rewardedAd && !_rewardGrantedForCurrentShow)
                     {
-                        _rewardGrantedForCurrentShow = true;
                         Debug.Log($"[AdRewardedManager] User earned reward: {reward.Type} ({reward.Amount})");
-                        _pendingRewardCallback?.Invoke();
-                        AdSignals.Instance.onRewardedAdCompleted?.Invoke();
+                        GrantPendingReward();
                     }
                 });
                 return;
@@ -196,21 +222,14 @@ namespace Managers
             if (isTest)
             {
                 Debug.Log("[AdRewardedManager] Editor Simulation: Rewarded ad not cached yet, granting simulated reward.");
-                _pendingRewardCallback?.Invoke();
-                AdSignals.Instance.onRewardedAdCompleted?.Invoke();
-                _pendingRewardCallback = null;
-                _pendingFailureCallback = null;
+                NotifyRewardEarned(onRewardEarned);
                 RequestRewardedAd();
                 return;
             }
 #endif
 
             Debug.LogWarning("[AdRewardedManager] Rewarded ad is not ready to display.");
-            UnityAction failure = _pendingFailureCallback;
-            _pendingRewardCallback = null;
-            _pendingFailureCallback = null;
-            failure?.Invoke();
-
+            onAdFailedOrSkipped?.Invoke();
             RequestRewardedAd();
         }
     }

@@ -22,6 +22,7 @@ namespace Data.ValueObject
         [TextArea(2, 3)]
         public string Description;
         public int Price;
+        public BoomerangPurchaseMethod PurchaseMethod;
         public Sprite Icon;
         public GameObject Prefab;
 

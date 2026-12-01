@@ -101,6 +101,7 @@ namespace Controllers.UI
         private void SubscribeEvents()
         {
             BoomerangSignals.Instance.onSelectBoomerang += OnBoomerangSelected;
+            BoomerangSignals.Instance.onBoomerangAdUnlockStateChanged += OnBoomerangAdUnlockStateChanged;
             _levelSignals.onLevelLoaded += OnLevelLoaded;
             UISignals.Instance.onOpenPanel += OnOpenPanel;
             UISignals.Instance.onClosePanel += OnClosePanel;
@@ -113,6 +114,7 @@ namespace Controllers.UI
             if (BoomerangSignals.Instance != null)
             {
                 BoomerangSignals.Instance.onSelectBoomerang -= OnBoomerangSelected;
+                BoomerangSignals.Instance.onBoomerangAdUnlockStateChanged -= OnBoomerangAdUnlockStateChanged;
             }
 
             _levelSignals.onLevelLoaded -= OnLevelLoaded;
@@ -206,6 +208,19 @@ namespace Controllers.UI
                 var availability = _store.GetAvailability(data, _playerLevel);
                 RefreshInspectorActionButton(data, availability.IsOwned, availability.IsUnlocked);
             }
+        }
+
+        private void OnBoomerangAdUnlockStateChanged(int id)
+        {
+            if (!_isOpen)
+            {
+                return;
+            }
+
+            _grid.RefreshItem(id);
+            var data = _store.GetBoomerangData(_inspectedId);
+            var availability = _store.GetAvailability(data, _playerLevel);
+            RefreshInspectorActionButton(data, availability.IsOwned, availability.IsUnlocked);
         }
 
         private void OnTileClicked(int id)
@@ -318,75 +333,49 @@ namespace Controllers.UI
 
         private void RefreshInspectorActionButton(BoomerangItemData data, bool isOwned, bool isUnlocked)
         {
+            if (isOwned)
+            {
+                bool isEquipped = _store.IsEquipped(data.Id);
+                SetActionButton(isEquipped ? "EQUIPPED" : "EQUIP", isEquipped ? slateRibbonSprite : equipRibbonSprite,
+                    isEquipped ? equippedColor : equipColor, !isEquipped);
+            }
+            else if (!isUnlocked)
+            {
+                SetActionButton("LOCKED", lockedRibbonSprite, lockedColor, false);
+            }
+            else if (data.PurchaseMethod == BoomerangPurchaseMethod.RewardedAd)
+            {
+                bool isPending = _store.IsAdUnlockPending;
+                SetActionButton(isPending ? "Opening ad..." : "Watch 1 ad to unlock",
+                    isPending ? slateRibbonSprite : buyRibbonSprite, isPending ? disabledColor : buyColor, !isPending);
+            }
+            else
+            {
+                bool canAfford = _store.CanAfford(data.Id);
+                SetActionButton(data.Price > 0 ? $"BUY  {data.Price}" : "CLAIM FREE",
+                    canAfford ? buyRibbonSprite : slateRibbonSprite, canAfford ? buyColor : disabledColor, canAfford);
+            }
+        }
+
+        private void SetActionButton(string label, Sprite background, Color color, bool isInteractable)
+        {
             if (actionButton == null)
             {
                 return;
             }
 
-            if (!isOwned)
+            if (actionButtonText != null)
             {
-                if (!isUnlocked)
-                {
-                    if (actionButtonText != null)
-                    {
-                        actionButtonText.text = "LOCKED";
-                    }
-
-                    if (actionButtonBackground != null)
-                    {
-                        actionButtonBackground.sprite = lockedRibbonSprite;
-                        actionButtonBackground.color = lockedColor;
-                    }
-
-                    actionButton.interactable = false;
-                }
-                else
-                {
-                    bool canAfford = _store.CanAfford(data.Id);
-                    if (actionButtonText != null)
-                    {
-                        actionButtonText.text = data.Price > 0 ? $"BUY  {data.Price}" : "CLAIM FREE";
-                    }
-
-                    if (actionButtonBackground != null)
-                    {
-                        actionButtonBackground.sprite = canAfford ? buyRibbonSprite : slateRibbonSprite;
-                        actionButtonBackground.color = canAfford ? buyColor : disabledColor;
-                    }
-
-                    actionButton.interactable = canAfford;
-                }
+                actionButtonText.text = label;
             }
-            else if (_store.IsEquipped(data.Id))
+
+            if (actionButtonBackground != null)
             {
-                if (actionButtonText != null)
-                {
-                    actionButtonText.text = "EQUIPPED";
-                }
-
-                if (actionButtonBackground != null)
-                {
-                    actionButtonBackground.sprite = slateRibbonSprite;
-                    actionButtonBackground.color = equippedColor;
-                }
-
-                actionButton.interactable = false;
+                actionButtonBackground.sprite = background;
+                actionButtonBackground.color = color;
             }
-            else
-            {
-                if (actionButtonText != null)
-                {
-                    actionButtonText.text = "EQUIP";
-                }
 
-                if (actionButtonBackground != null)
-                {
-                    actionButtonBackground.sprite = equipRibbonSprite;
-                    actionButtonBackground.color = equipColor;
-                }
-
-                actionButton.interactable = true;
-            }
+            actionButton.interactable = isInteractable;
         }
 
         private void OnActionClicked()
@@ -405,18 +394,22 @@ namespace Controllers.UI
                 _actionPunchSequence.SetUpdate(true);
             }
 
-            if (!_store.IsOwned(_inspectedId))
+            bool actionAccepted;
+            if (_store.IsOwned(_inspectedId))
             {
-                bool bought = _store.TryBuyBoomerang(_inspectedId);
-                if (bought)
-                {
-                    AudioSignals.Instance.onPlaySound?.Invoke(AudioSoundEnums.Click);
-                    PitchSignals.Instance.onPlayPitch?.Invoke(PitchEnums.Click);
-                }
+                _store.SelectBoomerang(_inspectedId);
+                actionAccepted = true;
             }
             else
             {
-                _store.SelectBoomerang(_inspectedId);
+                var data = _store.GetBoomerangData(_inspectedId);
+                actionAccepted = data.PurchaseMethod == BoomerangPurchaseMethod.RewardedAd
+                    ? _store.TryUnlockBoomerangWithAd(_inspectedId)
+                    : _store.TryBuyBoomerang(_inspectedId);
+            }
+
+            if (actionAccepted)
+            {
                 AudioSignals.Instance.onPlaySound?.Invoke(AudioSoundEnums.Click);
                 PitchSignals.Instance.onPlayPitch?.Invoke(PitchEnums.Click);
             }

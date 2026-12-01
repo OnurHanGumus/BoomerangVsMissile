@@ -120,6 +120,18 @@ namespace Controllers.UI
             UpdateVisibleTiles(true);
         }
 
+        public void RefreshItem(int id)
+        {
+            foreach (var tile in _tiles)
+            {
+                if (tile.gameObject.activeSelf && tile.BoomerangId == id)
+                {
+                    RefreshTile(tile);
+                    return;
+                }
+            }
+        }
+
         private void OnScroll(Vector2 position)
         {
             UpdateVisibleTiles(false);

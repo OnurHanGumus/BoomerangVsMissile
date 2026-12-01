@@ -17,6 +17,7 @@ MonoBehaviour:
     Title: Pepperoni Pizza
     Description: Golden crust topped with pepperoni rounds, olives and basil leaves
     Price: 101000
+    PurchaseMethod: 1
     Icon: {fileID: 21300000, guid: 7dda7a7bbba96bb49b6fef00a83ac16a, type: 3}
     Prefab: {fileID: 4658104854747950565, guid: 3709c37528f0d4641a03c512f377eff6, type: 3}
     Speed: 15

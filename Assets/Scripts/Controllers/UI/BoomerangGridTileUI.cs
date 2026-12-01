@@ -1,6 +1,7 @@
 using System;
 using Data.ValueObject;
 using DG.Tweening;
+using Enums;
 using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
@@ -10,6 +11,14 @@ namespace Controllers.UI
 {
     public class BoomerangGridTileUI : MonoBehaviour
     {
+        private enum PriceLabel
+        {
+            Coins,
+            Level,
+            RewardedAd,
+            Owned
+        }
+
         #region Self Variables
 
         #region Serialized Variables
@@ -39,7 +48,7 @@ namespace Controllers.UI
         private Sequence _punchSequence;
         private Tween _entranceTween;
         private int _priceLabelValue;
-        private bool _priceLabelIsLocked;
+        private PriceLabel _priceLabel;
         private bool _hasPriceLabel;
         #endregion
 
@@ -84,14 +93,34 @@ namespace Controllers.UI
             lockOverlay.SetActive(!isOwned);
             tileBackground.color = isLockedByLevel ? lockedTileColor : isOwned ? ownedTileColor : unownedTileColor;
 
-            int labelValue = isLockedByLevel ? unlockLevel : _data.Price;
-            if (!_hasPriceLabel || _priceLabelIsLocked != isLockedByLevel || _priceLabelValue != labelValue)
+            PriceLabel label = PriceLabel.Coins;
+            int labelValue = _data.Price;
+            if (isLockedByLevel)
             {
-                _hasPriceLabel = true;
-                _priceLabelIsLocked = isLockedByLevel;
-                _priceLabelValue = labelValue;
-                priceText.text = isLockedByLevel ? $"LV {labelValue}" : labelValue > 0 ? labelValue.ToString() : "FREE";
+                label = PriceLabel.Level;
+                labelValue = unlockLevel;
             }
+            else if (_data.PurchaseMethod == BoomerangPurchaseMethod.RewardedAd)
+            {
+                label = isOwned ? PriceLabel.Owned : PriceLabel.RewardedAd;
+                labelValue = 0;
+            }
+
+            if (_hasPriceLabel && _priceLabel == label && _priceLabelValue == labelValue)
+            {
+                return;
+            }
+
+            _hasPriceLabel = true;
+            _priceLabel = label;
+            _priceLabelValue = labelValue;
+            priceText.text = label switch
+            {
+                PriceLabel.Level => $"LV {labelValue}",
+                PriceLabel.RewardedAd => "1 AD",
+                PriceLabel.Owned => "OWNED",
+                _ => labelValue > 0 ? labelValue.ToString() : "FREE"
+            };
         }
 
         internal void PlayEntrance(int index)
