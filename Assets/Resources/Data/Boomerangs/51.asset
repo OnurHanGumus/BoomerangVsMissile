@@ -16,7 +16,7 @@ MonoBehaviour:
     Id: 17
     Title: Steampunk Cog & Piston
     Description: Clockwork copper machinery with curved interlocking gear teeth
-    Price: 10700
+    Price: 38000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 4fbb5337563e421e90380602c2d2950c, type: 3}
     Prefab: {fileID: 6573949909203007823, guid: eac714b91142f164c99ab7429ae408cb, type: 3}

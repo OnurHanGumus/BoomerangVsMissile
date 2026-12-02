@@ -16,7 +16,7 @@ MonoBehaviour:
     Id: 23
     Title: Batarang
     Description: Serrated midnight bat silhouette with blood-ruby medallion
-    Price: 19300
+    Price: 107000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: e51aa1dbc5984c2fa5acfe2ad73561cb, type: 3}
     Prefab: {fileID: 8364285020603852533, guid: 83d1ad0385e838b4787e6600a0f3895d, type: 3}

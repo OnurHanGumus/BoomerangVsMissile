@@ -179,8 +179,6 @@ namespace Managers
         {
             CoreGameSignals.Instance.onPlay += OnPlay;
             CoreGameSignals.Instance.onLevelSuccessful += OnLevelSuccessful;
-            CoreGameSignals.Instance.onLevelFailed += physicsController.OnLevelFailed;
-            CoreGameSignals.Instance.onPlay += physicsController.OnPlay;
         }
 
         #endregion

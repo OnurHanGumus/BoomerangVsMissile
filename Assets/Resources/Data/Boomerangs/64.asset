@@ -16,7 +16,7 @@ MonoBehaviour:
     Id: 18
     Title: Glacial Ice Shard
     Description: Multi-faceted frozen arctic crystal with fracture lines
-    Price: 11900
+    Price: 94000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: eafe19e8983941428e51abe1504465be, type: 3}
     Prefab: {fileID: 6069581403035780651, guid: 30b1b1f4c2c2fed4ab6a5a9bfd4d9966, type: 3}

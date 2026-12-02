@@ -17,7 +17,7 @@ MonoBehaviour:
     Title: Pirate Ship Wheel
     Description: Curved wooden ship helm with turned spokes and a weathered green
       brace
-    Price: 65000
+    Price: 26000
     Icon: {fileID: 21300000, guid: 451dccfcf6784d3cb54f5ea73c67e408, type: 3}
     Prefab: {fileID: 4605823775883396533, guid: 938ec3655755aa344bd1b3d0af5cd9fe, type: 3}
     Speed: 10

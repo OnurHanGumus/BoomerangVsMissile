@@ -16,7 +16,7 @@ MonoBehaviour:
     Id: 42
     Title: Tribal Feather Wing
     Description: Layered ivory and russet feathers bound around a turquoise clasp
-    Price: 57000
+    Price: 18000
     Icon: {fileID: 21300000, guid: 38945872e63f42e4a59fe2d625b0bf81, type: 3}
     Prefab: {fileID: 110852358849426232, guid: 6a78e00ae2e99aa4aa7e3d93e4c90c98, type: 3}
     Speed: 12

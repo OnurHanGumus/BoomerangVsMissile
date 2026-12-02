@@ -16,7 +16,7 @@ MonoBehaviour:
     Id: 19
     Title: Volcanic Magma Rock
     Description: Jagged obsidian basalt with glowing deep ruby lava veins
-    Price: 13200
+    Price: 112000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: f87b208ac2544b58862b24f480c1f07c, type: 3}
     Prefab: {fileID: 1789958762951803810, guid: 0b13d6d42e4b42f41bff47d8fa439804, type: 3}

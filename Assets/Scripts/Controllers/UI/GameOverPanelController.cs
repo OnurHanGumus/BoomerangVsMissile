@@ -79,7 +79,9 @@ public class GameOverPanelController : MonoBehaviour
     }
     public void Open()
     {
-        CoreGameSignals.Instance.onLevelFailed?.Invoke();
-        AudioSignals.Instance.onPlaySound(AudioSoundEnums.Lose);
+        if (CoreGameSignals.Instance.TryFailLevel())
+        {
+            AudioSignals.Instance.onPlaySound(AudioSoundEnums.Lose);
+        }
     }
 }

@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
     Id: 60
-    Title: "Storm Hammer (Mj\xF6lnir)"
+    Title: Storm Hammer
     Description: Squared steel hammer with cyan runes and a leather-wrapped grip
-    Price: 93000
+    Price: 134000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: f242acfcbad2b6247825f168da7ad37e, type: 3}
     Prefab: {fileID: 1524789192026081153, guid: 7df8f32f8d9cef94f9e0d4e954feb7f8, type: 3}

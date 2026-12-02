@@ -18,5 +18,36 @@ namespace Signals
         public UnityAction onReset = delegate { };
 
         public UnityAction onSetCameraTarget = delegate { };
+
+        private bool _hasLevelFailed;
+
+        protected override void Awake()
+        {
+            base.Awake();
+            onPlay += ResetLevelFailure;
+        }
+
+        protected override void OnDestroy()
+        {
+            onPlay -= ResetLevelFailure;
+            base.OnDestroy();
+        }
+
+        public bool TryFailLevel()
+        {
+            if (_hasLevelFailed)
+            {
+                return false;
+            }
+
+            _hasLevelFailed = true;
+            onLevelFailed?.Invoke();
+            return true;
+        }
+
+        private void ResetLevelFailure()
+        {
+            _hasLevelFailed = false;
+        }
     }
 }

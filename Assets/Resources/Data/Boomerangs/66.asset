@@ -16,7 +16,7 @@ MonoBehaviour:
     Id: 62
     Title: Golden Chakram
     Description: Golden ring with a silver rim and a winding turquoise inlay
-    Price: 97000
+    Price: 84000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 199126a14a439614a93f8c7192fa28a7, type: 3}
     Prefab: {fileID: 7222647659855174067, guid: 5fbacd4e5ac3c974bb77b1b42e547f43, type: 3}

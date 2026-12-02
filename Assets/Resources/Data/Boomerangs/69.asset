@@ -15,15 +15,16 @@ MonoBehaviour:
   Data:
     Id: 61
     Title: Hero's Star Shield
-    Description: Raised silver star set in a cobalt center with red and silver rings
-    Price: 95000
+    Description: Raised silver boomerang set in a blue center with burnt orange and
+      silver rings
+    Price: 88000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: c0d79aa7ac029c74fbb144e754526bf6, type: 3}
     Prefab: {fileID: 1158929628623526138, guid: ef86440b56e5bac459a484f07d025695, type: 3}
     Speed: 30
     ReturnSpeedMultiplier: 6
     Damage: 8
-    SizeMultiplier: 3
+    SizeMultiplier: 2
     Tier: 9
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}

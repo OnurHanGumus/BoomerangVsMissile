@@ -23,7 +23,6 @@ namespace Controllers
         private const float HitCooldown = 0.30f;
         private const float ShieldDeflectCooldown = 0.20f;
 
-        private bool _isFailed = false;
         private float _lastDamageTime = -1f;
         private float _lastShieldDeflectFeedbackTime = -1f;
         private Collider _selfCollider;
@@ -49,13 +48,10 @@ namespace Controllers
             }
             else if (other.CompareTag("SafeArea"))
             {
-                //transform.parent.gameObject.SetActive(false);
-                if (!_isFailed)
+                if (CoreGameSignals.Instance.TryFailLevel())
                 {
-                    CoreGameSignals.Instance.onLevelFailed?.Invoke();
                     AudioSignals.Instance.onPlaySound(AudioSoundEnums.Lose);
                 }
-                _isFailed = true;
                 manager.Explode();
             }
             else if (other.CompareTag("Missile"))
@@ -201,19 +197,8 @@ namespace Controllers
             }
         }
 
-        public void OnPlay()
-        {
-            _isFailed = false;
-        }
-
-        public void OnLevelFailed()
-        {
-            _isFailed = true;
-        }
-
         private void OnDisable()
         {
-            _isFailed = false;
             _waitingForUnshieldedStay = false;
             _lastShieldDeflectFeedbackTime = -1f;
         }

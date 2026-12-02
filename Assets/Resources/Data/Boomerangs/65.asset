@@ -16,7 +16,7 @@ MonoBehaviour:
     Id: 55
     Title: Fire And Ice Ring
     Description: Crimson flame and faceted blue ice joined at a dark central ring
-    Price: 83000
+    Price: 95000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: a41086feb8d245468ed380169cfd15b9, type: 3}
     Prefab: {fileID: 6993976719663624989, guid: e1d258c7118db42458820ad665f898ee, type: 3}

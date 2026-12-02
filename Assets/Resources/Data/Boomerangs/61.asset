@@ -16,7 +16,7 @@ MonoBehaviour:
     Id: 59
     Title: Bionic Cyber Spine
     Description: Silver vertebrae threaded with bright cyan cables
-    Price: 91000
+    Price: 114000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 81f81188d307434cb3a83522080ca90c, type: 3}
     Prefab: {fileID: 7211630333831904948, guid: 29834e22c2889144e9095a52bacfbdbf, type: 3}
