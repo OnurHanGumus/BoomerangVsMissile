@@ -17,9 +17,10 @@ MonoBehaviour:
     Title: Viking Battleaxe Boomerang
     Description: Phases through air with stealthy precision.
     Price: 18000
+    PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 5f365a9b756e46feadce0adbb325a5c1, type: 3}
     Prefab: {fileID: 4019453805779702877, guid: a22ed4ce4b4e3564fb97ef30a0d975df, type: 3}
-    Speed: 9.8
+    Speed: 10
     ReturnSpeedMultiplier: 1.5
     Damage: 6
     SizeMultiplier: 1.3

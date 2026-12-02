@@ -20,9 +20,9 @@ MonoBehaviour:
     PurchaseMethod: 1
     Icon: {fileID: 21300000, guid: dc589c0a9491eec4faaa204a0e66f830, type: 3}
     Prefab: {fileID: 6205747532064116310, guid: 83e24b80c4740374095eb1540a64caac, type: 3}
-    Speed: 30
-    ReturnSpeedMultiplier: 6
-    Damage: 10
+    Speed: 15
+    ReturnSpeedMultiplier: 1
+    Damage: 1
     SizeMultiplier: 3
     Tier: 6
     CustomUnlockLevel: -1

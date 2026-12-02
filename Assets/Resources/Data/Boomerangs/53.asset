@@ -17,10 +17,11 @@ MonoBehaviour:
     Title: Sci-Fi Rocket Thruster
     Description: White rocket shell with scarlet inlays and twin dark thruster nozzles
     Price: 85000
+    PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 42570e06b8b94373bcae2d60e3ef56a1, type: 3}
     Prefab: {fileID: 6439224774098458166, guid: 353f9ac7110975b4aa454468625ff559, type: 3}
-    Speed: 13
-    ReturnSpeedMultiplier: 1.7
+    Speed: 13.5
+    ReturnSpeedMultiplier: 1.8
     Damage: 5
     SizeMultiplier: 1.5
     Tier: 6

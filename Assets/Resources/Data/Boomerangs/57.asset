@@ -17,11 +17,12 @@ MonoBehaviour:
     Title: Poison Dart Frog
     Description: Vivid turquoise aerofoil with midnight organic poison spots
     Price: 17600
+    PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: bd10b6c431584e1f951138f11cdd1254, type: 3}
     Prefab: {fileID: 1315642688188308475, guid: 18e321043aaf77642babd1ed02c2a918, type: 3}
-    Speed: 30
-    ReturnSpeedMultiplier: 1.25
-    Damage: 4
+    Speed: 18
+    ReturnSpeedMultiplier: 1.5
+    Damage: 5
     SizeMultiplier: 1.7
     Tier: 7
     CustomUnlockLevel: -1

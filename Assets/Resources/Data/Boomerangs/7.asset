@@ -13,19 +13,18 @@ MonoBehaviour:
   m_Name: 7
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 65
-    Title: Pink Sprinkle Donut
-    Description: Golden dough ring glazed in pink and scattered with rainbow sprinkles
-    Price: 103000
-    PurchaseMethod: 1
-    Icon: {fileID: 21300000, guid: e856340867d109a47b2244ecc3b94fa3, type: 3}
-    Prefab: {fileID: 7241083370772157509, guid: 5c640c910267a8d43970a1e416575f3b, type: 3}
-    Speed: 15
-    ReturnSpeedMultiplier: 1.5
-    Damage: 5
-    SizeMultiplier: 1.5
-    Tier: 1
+    Id: 12
+    Title: Traditional Kylie Boomerang
+    Description: Supercharged plasma arc with wide impact zone.
+    Price: 4000
+    Icon: {fileID: 21300000, guid: 644b14c7fe6a4f52b29c79309cf76734, type: 3}
+    Prefab: {fileID: 2929460499409832372, guid: 68e34943f5d0dd346bbef89b410897fc, type: 3}
+    Speed: 7
+    ReturnSpeedMultiplier: 1.2
+    Damage: 2
+    SizeMultiplier: 1
+    Tier: 0
     CustomUnlockLevel: -1
-    ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    ThemeColor: {r: 1, g: 0.2, b: 0.7, a: 1}
+    HandLocalPosition: {x: -0.238, y: 0.137, z: -0.163}
+    HandLocalEulerAngles: {x: 87.03912, y: 195.50125, z: 38.983047}

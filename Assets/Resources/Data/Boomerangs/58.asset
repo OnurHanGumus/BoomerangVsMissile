@@ -17,11 +17,12 @@ MonoBehaviour:
     Title: Celestial Wrath
     Description: High-tech white composite hull with solar panel wings
     Price: 21200
+    PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 3bcdce688ee84b5391bab5515d86fa6c, type: 3}
     Prefab: {fileID: 4994928663143384947, guid: ccf02f52383cdd74785f728b40c4e9ab, type: 3}
-    Speed: 14.3
+    Speed: 16
     ReturnSpeedMultiplier: 3.5
-    Damage: 4
+    Damage: 6
     SizeMultiplier: 2.517
     Tier: 7
     CustomUnlockLevel: -1

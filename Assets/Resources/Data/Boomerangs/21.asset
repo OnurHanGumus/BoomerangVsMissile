@@ -13,16 +13,17 @@ MonoBehaviour:
   m_Name: 21
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 51
-    Title: Cyber Equalizer Audio
-    Description: Ribbed charcoal housing with a round neon equalizer display
-    Price: 75000
-    Icon: {fileID: 21300000, guid: f4682357c6be43fe9c3c1ec16d1437af, type: 3}
-    Prefab: {fileID: 7350487170202982118, guid: 99f180ef7a14e154998f327087217d19, type: 3}
-    Speed: 8
-    ReturnSpeedMultiplier: 1.2
-    Damage: 3
-    SizeMultiplier: 1.2
+    Id: 53
+    Title: Ocean Dolphin Glider
+    Description: Streamlined ocean-blue wings with white edges and pale blue swooshes
+    Price: 79000
+    PurchaseMethod: 0
+    Icon: {fileID: 21300000, guid: 885631c4ab04402b99848b875874b76b, type: 3}
+    Prefab: {fileID: 4911948275064293748, guid: eb6ee5bb5454d0342a1f9d9e9e8b6300, type: 3}
+    Speed: 9
+    ReturnSpeedMultiplier: 1.4
+    Damage: 2
+    SizeMultiplier: 1.5
     Tier: 2
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}

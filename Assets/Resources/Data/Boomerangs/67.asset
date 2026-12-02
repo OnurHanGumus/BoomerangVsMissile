@@ -17,12 +17,13 @@ MonoBehaviour:
     Title: Mythical Dragon Wing
     Description: Amethyst purple leathery wing supported by crimson clawed bone ribs
     Price: 14500
+    PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: bae60c4b5d344770b56bc49373155ba6, type: 3}
     Prefab: {fileID: 1133893475614931423, guid: 303e91259b45dd041aa882a37223b882, type: 3}
-    Speed: 13.5
-    ReturnSpeedMultiplier: 2.5
-    Damage: 5
-    SizeMultiplier: 1.5
+    Speed: 25
+    ReturnSpeedMultiplier: 6
+    Damage: 10
+    SizeMultiplier: 3
     Tier: 9
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.15, g: 0.85, b: 0.8, a: 1}

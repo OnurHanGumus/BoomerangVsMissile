@@ -13,17 +13,18 @@ MonoBehaviour:
   m_Name: 22
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 53
-    Title: Ocean Dolphin Glider
-    Description: Streamlined ocean-blue wings with white edges and pale blue swooshes
-    Price: 79000
-    Icon: {fileID: 21300000, guid: 885631c4ab04402b99848b875874b76b, type: 3}
-    Prefab: {fileID: 4911948275064293748, guid: eb6ee5bb5454d0342a1f9d9e9e8b6300, type: 3}
-    Speed: 8.8
-    ReturnSpeedMultiplier: 1.4
+    Id: 68
+    Title: Retro Vinyl Record
+    Description: Black vinyl grooves circling an orange sunset label
+    Price: 109000
+    PurchaseMethod: 1
+    Icon: {fileID: 21300000, guid: 4fc5d1fc5629ed94591af5c9261685f1, type: 3}
+    Prefab: {fileID: 8686465645811207238, guid: 7cbf6114dd650424180c8b7b587c14d4, type: 3}
+    Speed: 10.3
+    ReturnSpeedMultiplier: 1.2
     Damage: 2
-    SizeMultiplier: 1.4
-    Tier: 2
+    SizeMultiplier: 1.5
+    Tier: 3
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
     HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}

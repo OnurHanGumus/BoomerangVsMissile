@@ -17,11 +17,12 @@ MonoBehaviour:
     Title: Knight Sword Boomerang
     Description: Mythic crest delivering explosive strikes.
     Price: 18500
+    PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 3739069eb8274c108eb562355e701543, type: 3}
     Prefab: {fileID: 956928931719424861, guid: 568937f45284adb4786f38c504cc23f3, type: 3}
-    Speed: 10.8
-    ReturnSpeedMultiplier: 1.25
-    Damage: 5
+    Speed: 10
+    ReturnSpeedMultiplier: 1.7
+    Damage: 4
     SizeMultiplier: 1.5
     Tier: 5
     CustomUnlockLevel: -1

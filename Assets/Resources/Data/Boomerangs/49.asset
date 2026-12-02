@@ -18,12 +18,13 @@ MonoBehaviour:
     Description: Fossilized pale beast bone wrapped in biohazard bandages with toxic
       emerald ooze
     Price: 8600
+    PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: ce16c1d8d6d2456b8acd5933292800b0, type: 3}
     Prefab: {fileID: 7973053591209062451, guid: 05df99ab1e8cb9b40815bf107933a181, type: 3}
-    Speed: 11
-    ReturnSpeedMultiplier: 1.25
+    Speed: 13
+    ReturnSpeedMultiplier: 1.4
     Damage: 3
-    SizeMultiplier: 2.2
+    SizeMultiplier: 2.5
     Tier: 6
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.1, g: 0.4, b: 0.8, a: 1}

@@ -17,12 +17,13 @@ MonoBehaviour:
     Title: Volcanic Magma Rock
     Description: Jagged obsidian basalt with glowing deep ruby lava veins
     Price: 13200
+    PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: f87b208ac2544b58862b24f480c1f07c, type: 3}
     Prefab: {fileID: 1789958762951803810, guid: 0b13d6d42e4b42f41bff47d8fa439804, type: 3}
-    Speed: 13.3
-    ReturnSpeedMultiplier: 1.25
-    Damage: 4
-    SizeMultiplier: 2
+    Speed: 20
+    ReturnSpeedMultiplier: 4
+    Damage: 10
+    SizeMultiplier: 2.1
     Tier: 8
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.55, g: 0.65, b: 0.8, a: 1}

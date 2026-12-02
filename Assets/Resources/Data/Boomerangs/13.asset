@@ -13,18 +13,17 @@ MonoBehaviour:
   m_Name: 13
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_BoomerangItem
   Data:
-    Id: 64
-    Title: Pepperoni Pizza
-    Description: Golden crust topped with pepperoni rounds, olives and basil leaves
-    Price: 101000
-    PurchaseMethod: 1
-    Icon: {fileID: 21300000, guid: 7dda7a7bbba96bb49b6fef00a83ac16a, type: 3}
-    Prefab: {fileID: 4658104854747950565, guid: 3709c37528f0d4641a03c512f377eff6, type: 3}
-    Speed: 15
-    ReturnSpeedMultiplier: 1.5
-    Damage: 5
-    SizeMultiplier: 1.5
-    Tier: 2
+    Id: 45
+    Title: Playing Card Ace
+    Description: White card panels marked with a crimson heart and a black spade
+    Price: 63000
+    Icon: {fileID: 21300000, guid: feb06f7db9e14759a6d2daeaf803fa35, type: 3}
+    Prefab: {fileID: 5722137837121583446, guid: 6c73f40814fc09f49bd0cbdf02ec1764, type: 3}
+    Speed: 6.9
+    ReturnSpeedMultiplier: 1.6
+    Damage: 2
+    SizeMultiplier: 1.1
+    Tier: 1
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
     HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
