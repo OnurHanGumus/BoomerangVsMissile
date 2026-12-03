@@ -17,7 +17,8 @@ MonoBehaviour:
     Title: Morpho Butterfly
     Description: Iridescent blue-violet wings traced in black with pearl-spotted
       tips
-    Price: 37000
+    Price: 15000
+    PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: ab2ddbb0f38b4196afcbb7456f5e36bf, type: 3}
     Prefab: {fileID: 329249228232100510, guid: 0e323c1903700b74197f7a1b58c55fa5, type: 3}
     Speed: 7.1

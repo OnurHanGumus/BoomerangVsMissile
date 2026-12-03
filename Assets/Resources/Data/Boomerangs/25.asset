@@ -16,7 +16,8 @@ MonoBehaviour:
     Id: 3
     Title: Asymmetric Hook / Scythe
     Description: Razor-edged scythe with heavy impact.
-    Price: 3400
+    Price: 38000
+    PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 071a5c9ae467488baa8d997a6d5fb2dc, type: 3}
     Prefab: {fileID: 5115873570973722597, guid: 236640d6b51281545ad2eb8a89bf4e7f, type: 3}
     Speed: 7.4

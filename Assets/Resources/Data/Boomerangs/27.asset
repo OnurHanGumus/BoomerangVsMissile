@@ -16,7 +16,8 @@ MonoBehaviour:
     Id: 4
     Title: Deep U-Arc / Omega
     Description: Infused with star-matter kinetic energy.
-    Price: 3550
+    Price: 40000
+    PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: dd6e82e68e2540aeb13d0be9da84db79, type: 3}
     Prefab: {fileID: 1748504389383352374, guid: e3bcfe65354107942a6bdca2fdd29145, type: 3}
     Speed: 9.2

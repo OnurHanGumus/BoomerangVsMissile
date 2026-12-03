@@ -16,7 +16,8 @@ MonoBehaviour:
     Id: 27
     Title: Phantom Cloak
     Description: Hooded violet cloak with ragged folds and pale spectral trim
-    Price: 27000
+    Price: 38000
+    PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: fac52ccd393c4746b512a91cb356fa57, type: 3}
     Prefab: {fileID: 5735272814237121768, guid: be640d60ee35f3e4db5b0c0132ab3d69, type: 3}
     Speed: 8.2

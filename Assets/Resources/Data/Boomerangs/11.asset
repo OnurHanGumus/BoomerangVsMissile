@@ -16,7 +16,8 @@ MonoBehaviour:
     Id: 34
     Title: Pastel Origami
     Description: Folded sky-blue and coral paper with crisp triangular creases
-    Price: 41000
+    Price: 15000
+    PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: d926f477bf7645ac820b2817577a668b, type: 3}
     Prefab: {fileID: 8111226137214228111, guid: e048312e5ba15e54d9c9df20513d4c37, type: 3}
     Speed: 7.5

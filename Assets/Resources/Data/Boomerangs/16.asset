@@ -16,7 +16,7 @@ MonoBehaviour:
     Id: 36
     Title: Shark Fin
     Description: Slate-blue shark silhouette with a white belly and etched gill slits
-    Price: 45000
+    Price: 25000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: ce5094b9f42941a8ab7a8aa9e1d09c8c, type: 3}
     Prefab: {fileID: 2614123298616875467, guid: ed3f7a76bec0a0d4db9bb9ad9610c21e, type: 3}

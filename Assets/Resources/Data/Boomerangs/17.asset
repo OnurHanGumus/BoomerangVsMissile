@@ -16,7 +16,7 @@ MonoBehaviour:
     Id: 31
     Title: Egyptian Scarab
     Description: Indigo scarab crest with swept turquoise wings and copper accents
-    Price: 35000
+    Price: 25000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: b110a0598be8431b8884551b8e9775d6, type: 3}
     Prefab: {fileID: 163159435125712299, guid: 5a868f355ce4b5241b00569b77ae722c, type: 3}

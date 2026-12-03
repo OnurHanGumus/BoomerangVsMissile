@@ -16,7 +16,8 @@ MonoBehaviour:
     Id: 29
     Title: Twin Electric Guitar
     Description: Crimson guitar wings with twin fretboards and silver pickups
-    Price: 8000
+    Price: 20000
+    PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: dbd75c6ea715422b9ceb86ddae6a4c40, type: 3}
     Prefab: {fileID: 3287805870328109119, guid: ef1cf3b7b5c71aa448f79fc60c778c0b, type: 3}
     Speed: 7.8

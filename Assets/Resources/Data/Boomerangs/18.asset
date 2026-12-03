@@ -16,7 +16,7 @@ MonoBehaviour:
     Id: 38
     Title: Bamboo Branch
     Description: Fresh green bamboo arc with knotted joints and sprouting leaves
-    Price: 49000
+    Price: 25000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: d60949bb8cca4571b7d14346ad534c10, type: 3}
     Prefab: {fileID: 4776692715619935383, guid: 8beb6abd98e213d488239d6b415f82ed, type: 3}

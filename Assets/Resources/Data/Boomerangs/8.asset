@@ -16,7 +16,7 @@ MonoBehaviour:
     Id: 65
     Title: Pink Sprinkle Donut
     Description: Golden dough ring glazed in pink and scattered with rainbow sprinkles
-    Price: 103000
+    Price: 0
     PurchaseMethod: 1
     Icon: {fileID: 21300000, guid: e856340867d109a47b2244ecc3b94fa3, type: 3}
     Prefab: {fileID: 7241083370772157509, guid: 5c640c910267a8d43970a1e416575f3b, type: 3}

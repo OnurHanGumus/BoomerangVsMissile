@@ -16,7 +16,8 @@ MonoBehaviour:
     Id: 2
     Title: Quad-Blade X-Cross
     Description: Curved blades channeling whirlwind momentum.
-    Price: 3200
+    Price: 35000
+    PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 1f641fa3641b4a9c8c84c2abb4e6c5e9, type: 3}
     Prefab: {fileID: 8326371004721621578, guid: 16639a049a1de7a49991812ad553522f, type: 3}
     Speed: 8.1
