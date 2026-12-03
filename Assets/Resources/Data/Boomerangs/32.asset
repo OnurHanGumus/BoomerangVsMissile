@@ -15,8 +15,10 @@ MonoBehaviour:
   Data:
     Id: 35
     Title: Tribal Carved Stone
-    Description: Weathered slate arc with carved motifs and rust-red bindings
+    Description: Carved slate lashed with rust-red bindings. Five damage per hit
+      from a rock somebody was told to put down.
     Price: 41000
+    PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: f2569f79af6849a689181a71df85423d, type: 3}
     Prefab: {fileID: 6474647946602099141, guid: 356e8941f8a31f94986e180a6dac4e28, type: 3}
     Speed: 9
@@ -26,5 +28,5 @@ MonoBehaviour:
     Tier: 4
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    HandLocalPosition: {x: -0.271, y: 0.098, z: -0.088}
+    HandLocalEulerAngles: {x: 274.63376, y: 200.94557, z: 156.77036}

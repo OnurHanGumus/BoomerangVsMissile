@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 8
     Title: Crescent Moon Arc
-    Description: Crystalline blade slicing with absolute zero chill.
+    Description: A copper-orange crescent with two pointed tips. An astronomer swears
+      the moon was fuller yesterday.
     Price: 41000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 0c5b8235b761423baac2ef5983f2d462, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 5
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.5, g: 0.85, b: 1, a: 1}
-    HandLocalPosition: {x: -0.276, y: 0.188, z: -0.053}
-    HandLocalEulerAngles: {x: 75.13655, y: 261.20087, z: 150.03978}
+    HandLocalPosition: {x: -0.339, y: 0.188, z: -0.053}
+    HandLocalEulerAngles: {x: 75.136566, y: 261.20087, z: 150.03978}

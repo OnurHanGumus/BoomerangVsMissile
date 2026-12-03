@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 62
     Title: Golden Chakram
-    Description: Golden ring with a silver rim and a winding turquoise inlay
+    Description: A gold ring with turquoise inlay and a silver rim. Its 6x return
+      multiplier makes it hard to give away.
     Price: 84000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 199126a14a439614a93f8c7192fa28a7, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 9
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    HandLocalPosition: {x: -0.45, y: 0.125, z: -0.18}
+    HandLocalEulerAngles: {x: 274.74237, y: 6.8835998, z: 350.86984}

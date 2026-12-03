@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 49
     Title: Amethyst Crystal Cluster
-    Description: Jagged violet and rose crystals clustered along a dark stone arc
+    Description: Pink and violet crystals jut from a dark arc. It hits for 9 damage.
+      The gift shop calls it a desk ornament.
     Price: 97000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 62e5fca0f16a4ebb9bb71ac6ca9bc0bb, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 7
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    HandLocalPosition: {x: -0.544, y: 0.054, z: -0.109}
+    HandLocalEulerAngles: {x: 287.3027, y: 188.17397, z: 176.00128}

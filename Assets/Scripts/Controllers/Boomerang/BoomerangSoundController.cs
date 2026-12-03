@@ -1,3 +1,4 @@
+using Enums;
 using Signals;
 using UnityEngine;
 
@@ -13,102 +14,133 @@ namespace Controllers
 
         #endregion
 
+        #region Private Variables
+
+        private const string CatchSoundPath = "Sounds/BoomerangCatch";
+        private const float CatchVolume = 0.35f;
+        private const float ReturnSwellDistance = 3f;
+        private const float DistantReturnVolumeMultiplier = 0.85f;
+        private const float CatchApproachPitchMultiplier = 1.12f;
+
+        private AudioSource _catchSource;
+        private BoomerangSignals _boomerangSignals;
+        private CoreGameSignals _coreGameSignals;
+        private Vector3 _throwOrigin;
+        private float _flightVolume;
+        private float _flightPitch;
+        private bool _catchPending;
+        private bool _isReturning;
+
+        #endregion
+
         #endregion
 
         private void Awake()
-        {
-            Init();
-            SubscribeEvents();
-        }
-
-        private void Init()
         {
             if (audioSource == null)
             {
                 audioSource = GetComponent<AudioSource>();
             }
 
-            DisableSound();
+            _flightVolume = audioSource.volume;
+            _flightPitch = audioSource.pitch;
+            StopFlightSound();
+
+            _catchSource = gameObject.AddComponent<AudioSource>();
+            _catchSource.playOnAwake = false;
+            _catchSource.volume = CatchVolume;
+            _catchSource.outputAudioMixerGroup = audioSource.outputAudioMixerGroup;
+            _catchSource.clip = Resources.Load<AudioClip>(CatchSoundPath);
         }
 
         #region Event Subscription
 
-        private void SubscribeEvents()
+        private void OnEnable()
         {
-            BoomerangSignals.Instance.onBoomerangThrown += OnBoomerangThrown;
-            BoomerangSignals.Instance.onBoomerangHasReturned += OnBoomerangHasReturned;
-            CoreGameSignals.Instance.onPlay += OnPlay;
-            CoreGameSignals.Instance.onLevelSuccessful += OnLevelEnded;
-            CoreGameSignals.Instance.onLevelFailed += OnLevelEnded;
-            CoreGameSignals.Instance.onRestartLevel += OnRestartLevel;
+            _boomerangSignals = BoomerangSignals.Instance;
+            _boomerangSignals.onBoomerangThrown += OnBoomerangThrown;
+            _boomerangSignals.onBoomerangReturning += OnBoomerangReturning;
+            _boomerangSignals.onBoomerangHasReturned += StopFlightSound;
+            _boomerangSignals.onPlayerTouchedBoomerang += OnPlayerTouchedBoomerang;
+
+            _coreGameSignals = CoreGameSignals.Instance;
+            _coreGameSignals.onPlay += ResetFeedback;
+            _coreGameSignals.onLevelSuccessful += ResetFeedback;
+            _coreGameSignals.onLevelFailed += ResetFeedback;
+            _coreGameSignals.onRestartLevel += ResetFeedback;
         }
 
-        private void UnsubscribeEvents()
+        private void OnDisable()
         {
-            if (BoomerangSignals.Instance != null)
-            {
-                BoomerangSignals.Instance.onBoomerangThrown -= OnBoomerangThrown;
-                BoomerangSignals.Instance.onBoomerangHasReturned -= OnBoomerangHasReturned;
-            }
+            _boomerangSignals.onBoomerangThrown -= OnBoomerangThrown;
+            _boomerangSignals.onBoomerangReturning -= OnBoomerangReturning;
+            _boomerangSignals.onBoomerangHasReturned -= StopFlightSound;
+            _boomerangSignals.onPlayerTouchedBoomerang -= OnPlayerTouchedBoomerang;
 
-            if (CoreGameSignals.Instance != null)
-            {
-                CoreGameSignals.Instance.onPlay -= OnPlay;
-                CoreGameSignals.Instance.onLevelSuccessful -= OnLevelEnded;
-                CoreGameSignals.Instance.onLevelFailed -= OnLevelEnded;
-                CoreGameSignals.Instance.onRestartLevel -= OnRestartLevel;
-            }
-        }
+            _coreGameSignals.onPlay -= ResetFeedback;
+            _coreGameSignals.onLevelSuccessful -= ResetFeedback;
+            _coreGameSignals.onLevelFailed -= ResetFeedback;
+            _coreGameSignals.onRestartLevel -= ResetFeedback;
 
-        private void OnDestroy()
-        {
-            UnsubscribeEvents();
+            ResetFeedback();
         }
 
         #endregion
 
         private void OnBoomerangThrown()
         {
-            EnableSound();
-        }
-
-        private void OnBoomerangHasReturned()
-        {
-            DisableSound();
-        }
-
-        private void OnPlay()
-        {
-            DisableSound();
-        }
-
-        private void OnLevelEnded()
-        {
-            DisableSound();
-        }
-
-        private void OnRestartLevel()
-        {
-            DisableSound();
-        }
-
-        private void EnableSound()
-        {
-            if (audioSource == null) return;
-
+            _catchPending = true;
+            _throwOrigin = transform.position;
+            StopFlightSound();
             audioSource.enabled = true;
-            if (!audioSource.isPlaying)
-            {
-                audioSource.Play();
-            }
+            audioSource.Play();
         }
 
-        private void DisableSound()
+        private void OnBoomerangReturning()
         {
-            if (audioSource == null) return;
+            _isReturning = audioSource.enabled;
+        }
 
+        private void LateUpdate()
+        {
+            if (!_isReturning)
+            {
+                return;
+            }
+
+            float distance = Vector3.Distance(transform.position, _throwOrigin);
+            float proximity = Mathf.Clamp01(1f - distance / ReturnSwellDistance);
+            audioSource.volume = _flightVolume * Mathf.SmoothStep(DistantReturnVolumeMultiplier, 1f, proximity);
+            audioSource.pitch = _flightPitch * Mathf.SmoothStep(1f, CatchApproachPitchMultiplier, proximity);
+        }
+
+        private void OnPlayerTouchedBoomerang()
+        {
+            if (!_catchPending)
+            {
+                return;
+            }
+
+            _catchPending = false;
+            StopFlightSound();
+            _catchSource.PlayOneShot(_catchSource.clip);
+            PitchSignals.Instance.onPlayPitch(PitchEnums.BoomerangCatch);
+        }
+
+        private void StopFlightSound()
+        {
+            _isReturning = false;
             audioSource.Stop();
             audioSource.enabled = false;
+            audioSource.volume = _flightVolume;
+            audioSource.pitch = _flightPitch;
+        }
+
+        private void ResetFeedback()
+        {
+            _catchPending = false;
+            StopFlightSound();
+            _catchSource.Stop();
         }
     }
 }

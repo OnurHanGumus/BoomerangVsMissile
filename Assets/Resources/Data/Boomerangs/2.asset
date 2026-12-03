@@ -15,8 +15,10 @@ MonoBehaviour:
   Data:
     Id: 26
     Title: Candy Cane
-    Description: Glossy peppermint curve with red-and-white spiral stripes
+    Description: A glossy hook in red and white peppermint stripes. The only candy
+      cane Santa asks you to throw.
     Price: 2200
+    PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 58d3ce53a03544499728e13fb20dd182, type: 3}
     Prefab: {fileID: 3374490990581000655, guid: 885ec8cb25be10b4d8e0060fe8a893c4, type: 3}
     Speed: 5.3
@@ -26,5 +28,5 @@ MonoBehaviour:
     Tier: 0
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    HandLocalPosition: {x: -0.099, y: 0.113, z: -0.049}
+    HandLocalEulerAngles: {x: 285.1669, y: 155.53177, z: 172.68079}

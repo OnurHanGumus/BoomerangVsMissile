@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 60
     Title: Storm Hammer
-    Description: Squared steel hammer with cyan runes and a leather-wrapped grip
+    Description: Cyan runes glow on a square steel hammer. Ten damage per hit. The
+      thunder is usually a beat behind.
     Price: 134000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: f242acfcbad2b6247825f168da7ad37e, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 9
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    HandLocalPosition: {x: -0.12, y: 0.152, z: -0.547}
+    HandLocalEulerAngles: {x: 286.09567, y: 284.14767, z: 84.70417}

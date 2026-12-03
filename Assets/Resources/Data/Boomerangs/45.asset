@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 11
     Title: Cyberpunk Neon Boomerang
-    Description: Hardened volcanic rock tearing through targets.
+    Description: A black wing traced in hot pink and cyan. Its 4.5x return multiplier
+      is the highest in its tier.
     Price: 55000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: a6b61211e5a94f858cfe61856f34cf0e, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 5
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.9, g: 0.2, b: 0.2, a: 1}
-    HandLocalPosition: {x: -0.262, y: 0.171, z: -0.154}
-    HandLocalEulerAngles: {x: 80.79566, y: 245.3833, z: 80.091}
+    HandLocalPosition: {x: -0.215, y: 0.171, z: -0.106}
+    HandLocalEulerAngles: {x: 80.795685, y: 245.38332, z: 80.09104}

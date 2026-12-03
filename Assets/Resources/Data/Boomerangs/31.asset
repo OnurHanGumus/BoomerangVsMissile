@@ -15,8 +15,10 @@ MonoBehaviour:
   Data:
     Id: 41
     Title: Octopus Tentacle
-    Description: Coral tentacle arc lined with violet suction cups
+    Description: A coral-pink tentacle lined with violet suction cups. Somewhere,
+      an octopus is still counting to seven.
     Price: 23000
+    PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: b3f82dfc446f4a2a9c58ed1f64d1a7f2, type: 3}
     Prefab: {fileID: 6239338949800609615, guid: 839b1a0a9b6ed4f478950fb3d3bf49b0, type: 3}
     Speed: 10
@@ -26,5 +28,5 @@ MonoBehaviour:
     Tier: 4
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    HandLocalPosition: {x: -0.29, y: 0.11, z: -0.096}
+    HandLocalEulerAngles: {x: 85.47827, y: 157.8416, z: 342.07242}

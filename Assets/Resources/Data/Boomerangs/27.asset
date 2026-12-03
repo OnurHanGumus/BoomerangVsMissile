@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 4
     Title: Deep U-Arc / Omega
-    Description: Infused with star-matter kinetic energy.
+    Description: A deep copper-colored U with red tips. If it looks like a magnet,
+      your hand must be the fridge.
     Price: 40000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: dd6e82e68e2540aeb13d0be9da84db79, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 3
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.75, g: 0.3, b: 1, a: 1}
-    HandLocalPosition: {x: -0.24, y: 0.124, z: -0.146}
-    HandLocalEulerAngles: {x: 87.57182, y: 296.99756, z: 117.9476}
+    HandLocalPosition: {x: -0.284, y: 0.124, z: -0.204}
+    HandLocalEulerAngles: {x: 87.57191, y: 296.99753, z: 117.94757}

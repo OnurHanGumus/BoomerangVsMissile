@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 51
     Title: Cyber Equalizer Audio
-    Description: Ribbed charcoal housing with a round neon equalizer display
+    Description: A neon equalizer glows in the middle of a ribbed black shell. The
+      world's least practical soundbar.
     Price: 28000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: f4682357c6be43fe9c3c1ec16d1437af, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 2
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    HandLocalPosition: {x: -0.23, y: 0.149, z: -0.061}
+    HandLocalEulerAngles: {x: 82.9933, y: 228.19923, z: 48.431034}

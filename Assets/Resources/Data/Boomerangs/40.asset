@@ -15,7 +15,7 @@ MonoBehaviour:
   Data:
     Id: 6
     Title: Stealth Batwing Faceted
-    Description: Shockwave wing with lightning return speed.
+    Description: 'A faceted charcoal wing with orange tips. The hangar crew painted those on after losing it in the dark.'
     Price: 25000
     Icon: {fileID: 21300000, guid: 900007440f914cf2bbbe73127f3841c3, type: 3}
     Prefab: {fileID: 1510903760207974566, guid: 935eb0bb97cc54d4bb7839aa592b50ca, type: 3}

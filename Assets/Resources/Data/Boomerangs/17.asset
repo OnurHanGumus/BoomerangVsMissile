@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 31
     Title: Egyptian Scarab
-    Description: Indigo scarab crest with swept turquoise wings and copper accents
+    Description: An indigo scarab spreads turquoise wings edged in copper. The tomb's
+      inventory lists it under missing.
     Price: 25000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: b110a0598be8431b8884551b8e9775d6, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 2
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    HandLocalPosition: {x: -0.343, y: 0.128, z: -0.144}
+    HandLocalEulerAngles: {x: 87.633965, y: 177.67915, z: 355.651}

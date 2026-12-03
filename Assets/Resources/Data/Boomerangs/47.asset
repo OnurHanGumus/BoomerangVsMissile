@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 13
     Title: Pirate Anchor
-    Description: Precision nanotech rotor with hyper-mobility.
+    Description: A sea-green anchor with a rope-wrapped shank. Six damage per hit.
+      The captain calls it traveling light.
     Price: 68000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 9d041c3ec2a546f2a557e9795e6b31b9, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 6
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.2, g: 0.95, b: 0.85, a: 1}
-    HandLocalPosition: {x: -0.207, y: 0.135, z: 0.013}
-    HandLocalEulerAngles: {x: 273.31793, y: 171.58533, z: 291.30835}
+    HandLocalPosition: {x: -0.266, y: 0.135, z: 0.013}
+    HandLocalEulerAngles: {x: 273.31787, y: 171.58528, z: 291.3084}

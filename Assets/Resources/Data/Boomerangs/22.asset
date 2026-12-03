@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 68
     Title: Retro Vinyl Record
-    Description: Black vinyl grooves circling an orange sunset label
+    Description: Black grooves frame an orange sunset label. Every throw ends with
+      the DJ putting the same record back on.
     Price: 109000
     PurchaseMethod: 1
     Icon: {fileID: 21300000, guid: 4fc5d1fc5629ed94591af5c9261685f1, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 3
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    HandLocalPosition: {x: -0.035, y: 0.1, z: 0.022}
+    HandLocalEulerAngles: {x: 84.82722, y: 305.65457, z: 120.94363}

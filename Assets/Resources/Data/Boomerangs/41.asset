@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 7
     Title: Halo Flying Ring / Aerobie
-    Description: Venom-coated edge cutting wide swathes.
+    Description: A purple ring with three curved spokes. It leads its tier in outbound
+      speed and looks like a flying hubcap.
     Price: 28000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 64191809c70941f8a3bad54bfa7c4335, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 5
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.4, g: 0.95, b: 0.2, a: 1}
-    HandLocalPosition: {x: -0.227, y: 0.136, z: 0.045}
-    HandLocalEulerAngles: {x: 85.07173, y: 207.13876, z: 55.991188}
+    HandLocalPosition: {x: -0.286, y: 0.136, z: 0.045}
+    HandLocalEulerAngles: {x: 85.07177, y: 207.13882, z: 55.99126}

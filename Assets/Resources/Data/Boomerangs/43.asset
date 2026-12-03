@@ -15,7 +15,7 @@ MonoBehaviour:
   Data:
     Id: 9
     Title: Viking Battleaxe Boomerang
-    Description: Phases through air with stealthy precision.
+    Description: 'Twin dark axe blades on a wrapped grip. Six damage per hit. The longship keeps one beside the oars.'
     Price: 63000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 5f365a9b756e46feadce0adbb325a5c1, type: 3}

@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 54
     Title: Aztec Jade Serpent
-    Description: Carved jade serpent wings with a turquoise and rust-red sun crest
+    Description: Carved jade wings frame a turquoise-and-red sun crest. The temple
+      keeper left a place for it to land.
     Price: 53000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 234f1cc7e50248928cf595f50c495394, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 6
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    HandLocalPosition: {x: -0.209, y: 0.116, z: 0.015}
+    HandLocalEulerAngles: {x: 78.877174, y: 167.17125, z: 347.25397}

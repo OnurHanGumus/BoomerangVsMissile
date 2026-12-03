@@ -15,8 +15,10 @@ MonoBehaviour:
   Data:
     Id: 12
     Title: Traditional Kylie Boomerang
-    Description: Supercharged plasma arc with wide impact zone.
+    Description: A brick-red kylie with striped tips. It flies faster than any other
+      starter-tier boomerang.
     Price: 4000
+    PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 644b14c7fe6a4f52b29c79309cf76734, type: 3}
     Prefab: {fileID: 2929460499409832372, guid: 68e34943f5d0dd346bbef89b410897fc, type: 3}
     Speed: 7
@@ -26,5 +28,5 @@ MonoBehaviour:
     Tier: 0
     CustomUnlockLevel: -1
     ThemeColor: {r: 1, g: 0.2, b: 0.7, a: 1}
-    HandLocalPosition: {x: -0.238, y: 0.137, z: -0.163}
-    HandLocalEulerAngles: {x: 87.03912, y: 195.50125, z: 38.983047}
+    HandLocalPosition: {x: -0.185, y: 0.137, z: -0.123}
+    HandLocalEulerAngles: {x: 87.03925, y: 195.50124, z: 38.98301}

@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 17
     Title: Steampunk Cog & Piston
-    Description: Clockwork copper machinery with curved interlocking gear teeth
+    Description: A copper crescent packed with gears and pistons. It hits for 6,
+      which is also how many screws were left over.
     Price: 38000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 4fbb5337563e421e90380602c2d2950c, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 6
     CustomUnlockLevel: -1
     ThemeColor: {r: 1, g: 0.65, b: 0.15, a: 1}
-    HandLocalPosition: {x: 0.1727, y: 0.1535, z: 0.1976}
-    HandLocalEulerAngles: {x: 84.79113, y: 74.30435, z: 179.99873}
+    HandLocalPosition: {x: -0.033, y: 0.154, z: 0.15}
+    HandLocalEulerAngles: {x: 84.79113, y: 32.16189, z: 179.99843}

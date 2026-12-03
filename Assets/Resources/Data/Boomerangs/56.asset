@@ -15,7 +15,7 @@ MonoBehaviour:
   Data:
     Id: 21
     Title: Retro Arcade Polygon
-    Description: Geometric aerofoil in electric cyan & neon violet chamfers
+    Description: 'A sharp cyan V with a pink neon edge. Some kid swears it flew out of the screen when they beat level 99.'
     Price: 47000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: fe9634893271446c88a5ef63b949ed2a, type: 3}

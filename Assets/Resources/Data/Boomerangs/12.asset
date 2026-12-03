@@ -15,8 +15,8 @@ MonoBehaviour:
   Data:
     Id: 32
     Title: Morpho Butterfly
-    Description: Iridescent blue-violet wings traced in black with pearl-spotted
-      tips
+    Description: Blue-violet wings with black veins and spotted tips. This butterfly
+      has a sudden change of plans on the way back.
     Price: 15000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: ab2ddbb0f38b4196afcbb7456f5e36bf, type: 3}
@@ -28,5 +28,5 @@ MonoBehaviour:
     Tier: 1
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    HandLocalPosition: {x: -0.217, y: 0.11, z: -0.065}
+    HandLocalEulerAngles: {x: 82.96263, y: 10.183426, z: 192.10263}

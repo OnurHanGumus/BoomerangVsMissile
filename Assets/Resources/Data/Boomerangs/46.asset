@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 70
     Title: Flying-V Electric Guitar
-    Description: Crimson V-shaped guitar with a white pickguard and a dark fretboard
+    Description: A crimson V-shaped guitar with a white pickguard. The roadie yells
+      'Heads up!' before every encore.
     Price: 113000
     PurchaseMethod: 1
     Icon: {fileID: 21300000, guid: dc589c0a9491eec4faaa204a0e66f830, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 6
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    HandLocalPosition: {x: -0.043, y: 0.127, z: 0.091}
+    HandLocalEulerAngles: {x: 278.46637, y: 142.22906, z: 223.32753}

@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 38
     Title: Bamboo Branch
-    Description: Fresh green bamboo arc with knotted joints and sprouting leaves
+    Description: A leafy green bamboo bend with knotted joints. The panda has requested
+      a recall for unrelated reasons.
     Price: 25000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: d60949bb8cca4571b7d14346ad534c10, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 2
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    HandLocalPosition: {x: -0.339, y: 0.097, z: 0.137}
+    HandLocalEulerAngles: {x: 85.85707, y: 58.38156, z: 184.04803}

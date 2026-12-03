@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 69
     Title: Mini Flying Saucer (UFO)
-    Description: Silver saucer with a glowing cyan dome and a ring of white lights
+    Description: A silver saucer with a glowing cyan dome. Top-tier throw speed,
+      1 damage. The aliens came to sightsee.
     Price: 111000
     PurchaseMethod: 1
     Icon: {fileID: 21300000, guid: 04466a1479d2e694e8aed789c7756cae, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 7
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    HandLocalPosition: {x: -0.059, y: 0.226, z: 0.009}
+    HandLocalEulerAngles: {x: 65.26772, y: 81.28496, z: 263.24557}

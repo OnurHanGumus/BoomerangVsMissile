@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 44
     Title: Cosmic Nebula Spiral
-    Description: Star-speckled indigo arc with violet nebula bands and curled tips
+    Description: A star-speckled indigo curl with violet clouds. It looks like someone
+      scooped the night sky with a spoon.
     Price: 28000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: b5990aa3c8144bed8ce30e6a90d8a75a, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 2
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    HandLocalPosition: {x: -0.267, y: 0.113, z: -0.09}
+    HandLocalEulerAngles: {x: 272.46005, y: 223.76714, z: 135.57973}

@@ -15,8 +15,10 @@ MonoBehaviour:
   Data:
     Id: 52
     Title: Cherry Blossom Branch
-    Description: Curved dark branch dotted with soft pink blossoms and buds
+    Description: Pink blossoms cling to a dark branch that hits for 2 damage. The
+      garden club has asked for it back.
     Price: 3800
+    PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 162b067984d648d4b1f7af3d30dccb29, type: 3}
     Prefab: {fileID: 7029076496806569273, guid: 735f232f2dfc18f46a5913e4478975e5, type: 3}
     Speed: 6.3
@@ -26,5 +28,5 @@ MonoBehaviour:
     Tier: 0
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    HandLocalPosition: {x: -0.122, y: 0.121, z: -0.03}
+    HandLocalEulerAngles: {x: 283.87042, y: 155.99507, z: 197.57263}

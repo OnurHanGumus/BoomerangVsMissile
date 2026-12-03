@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 25
     Title: 'Desert Scorpion Stinger '
-    Description: Sandstone terracotta chitin pincers and curved stinger
+    Description: Clay-red pincers flank a curled stinger. The desert guides always
+      check their boots after this one lands.
     Price: 80000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: ef83be793bec4a81a7a2ca985454f970, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 9
     CustomUnlockLevel: -1
     ThemeColor: {r: 1, g: 0.15, b: 0.45, a: 1}
-    HandLocalPosition: {x: -0.254, y: 0.107, z: -0.144}
-    HandLocalEulerAngles: {x: 278.70413, y: 176.30818, z: 337.48706}
+    HandLocalPosition: {x: -0.326, y: 0.107, z: -0.144}
+    HandLocalEulerAngles: {x: 278.7041, y: 176.3082, z: 337.48706}

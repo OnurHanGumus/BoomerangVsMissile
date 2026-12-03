@@ -15,8 +15,10 @@ MonoBehaviour:
   Data:
     Id: 0
     Title: Classic V-Curve
-    Description: Balanced & reliable standard model.
+    Description: The red V with white tips is the one every rookie starts with. Even
+      the veterans keep one handy.
     Price: 0
+    PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 9a7a672a902432d4182d9f3afbcdba51, type: 3}
     Prefab: {fileID: 7168731900612373821, guid: c64facde09a1cd042a41542cdb51318a, type: 3}
     Speed: 5
@@ -26,5 +28,5 @@ MonoBehaviour:
     Tier: 0
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.2, g: 0.7, b: 1, a: 1}
-    HandLocalPosition: {x: -0.26, y: 0.146, z: -0.071}
-    HandLocalEulerAngles: {x: 285.76187, y: 130.12737, z: 228.21355}
+    HandLocalPosition: {x: -0.171, y: 0.146, z: -0.071}
+    HandLocalEulerAngles: {x: 285.76184, y: 130.12738, z: 228.21353}

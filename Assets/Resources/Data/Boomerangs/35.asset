@@ -15,8 +15,10 @@ MonoBehaviour:
   Data:
     Id: 40
     Title: Samurai Katana Twin
-    Description: Twin curved steel blades joined at a crimson-wrapped guard
+    Description: Two curved steel blades hang from a crimson guard. The blade smith
+      only had to wrap one handle.
     Price: 48000
+    PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 08bd17ebfd2e4d89a0ad9dceacb620b2, type: 3}
     Prefab: {fileID: 621702231123172122, guid: f6d3f14e3082b0d4486d0194908d65bd, type: 3}
     Speed: 10.2
@@ -26,5 +28,5 @@ MonoBehaviour:
     Tier: 4
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    HandLocalPosition: {x: -0.202, y: 0.123, z: 0.007}
+    HandLocalEulerAngles: {x: 272.04355, y: 351.79514, z: 274.15564}

@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 24
     Title: Celestial Wrath
-    Description: High-tech white composite hull with solar panel wings
+    Description: A white hull with blue solar-panel wings. Its 3.5x return multiplier
+      makes for a surprisingly short orbit.
     Price: 74000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 3bcdce688ee84b5391bab5515d86fa6c, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 7
     CustomUnlockLevel: -1
     ThemeColor: {r: 1, g: 0.75, b: 0.3, a: 1}
-    HandLocalPosition: {x: -0.281, y: 0.131, z: -0.092}
-    HandLocalEulerAngles: {x: 274.25528, y: 131.52211, z: 228.10046}
+    HandLocalPosition: {x: -0.449, y: 0.131, z: -0.092}
+    HandLocalEulerAngles: {x: 274.2552, y: 131.52216, z: 228.10042}

@@ -13,6 +13,7 @@ namespace Enums
         Lose,
         ShieldBroke,
         StartHold,
-        StartConfirmed
+        StartConfirmed,
+        BoomerangCatch
     }
 }

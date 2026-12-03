@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 53
     Title: Ocean Dolphin Glider
-    Description: Streamlined ocean-blue wings with white edges and pale blue swooshes
+    Description: Ocean-blue wings with white edges, shaped like a dolphin mid-leap.
+      It looks happiest on the way back.
     Price: 28000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 885631c4ab04402b99848b875874b76b, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 2
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    HandLocalPosition: {x: -0.294, y: 0.117, z: -0.096}
+    HandLocalEulerAngles: {x: 275.0923, y: 345.83026, z: 13.116914}

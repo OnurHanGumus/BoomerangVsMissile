@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 20
     Title: Mythical Dragon Wing
-    Description: Amethyst purple leathery wing supported by crimson clawed bone ribs
+    Description: Crimson ribs frame a purple dragon wing. For a hundred years, nobody
+      dared to be the first to throw it.
     Price: 120000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: bae60c4b5d344770b56bc49373155ba6, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 9
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.15, g: 0.85, b: 0.8, a: 1}
-    HandLocalPosition: {x: -0.358, y: 0.1376, z: -0.025}
-    HandLocalEulerAngles: {x: 86.10435, y: 329.5808, z: 190.2767}
+    HandLocalPosition: {x: -0.724, y: 0.138, z: -0.025}
+    HandLocalEulerAngles: {x: 86.104385, y: 329.5808, z: 190.2767}

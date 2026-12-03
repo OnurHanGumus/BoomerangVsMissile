@@ -15,8 +15,10 @@ MonoBehaviour:
   Data:
     Id: 33
     Title: Twin Chili Peppers
-    Description: Curved scarlet peppers joined at their green stems
+    Description: Two red chilies joined at the stem. A 1.5x return multiplier gives
+      this double order a quick kick back.
     Price: 3300
+    PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 190c3a843d104ebba55c0e15a3e23ed0, type: 3}
     Prefab: {fileID: 6109797225236554728, guid: b0c4181a289c6a44eb671b67f8e1ab8e, type: 3}
     Speed: 5.8
@@ -26,5 +28,5 @@ MonoBehaviour:
     Tier: 0
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    HandLocalPosition: {x: -0.109, y: 0.103, z: -0.041}
+    HandLocalEulerAngles: {x: 282.05447, y: 204.38861, z: 157.69328}

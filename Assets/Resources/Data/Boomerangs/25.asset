@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 3
     Title: Asymmetric Hook / Scythe
-    Description: Razor-edged scythe with heavy impact.
+    Description: A lopsided purple hook with bright cyan edges. It trades a quick
+      return for 4 damage on impact.
     Price: 38000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 071a5c9ae467488baa8d997a6d5fb2dc, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 3
     CustomUnlockLevel: -1
     ThemeColor: {r: 1, g: 0.25, b: 0.35, a: 1}
-    HandLocalPosition: {x: -0.28, y: 0.124, z: -0.021}
-    HandLocalEulerAngles: {x: 80.200195, y: 182.85092, z: 34.291336}
+    HandLocalPosition: {x: -0.319, y: 0.124, z: -0.021}
+    HandLocalEulerAngles: {x: 80.20026, y: 182.8509, z: 34.291332}

@@ -15,8 +15,10 @@ MonoBehaviour:
   Data:
     Id: 28
     Title: Twin Wrench
-    Description: Twin steel spanners with orange grips joined by a hex bolt
+    Description: Two orange-gripped wrenches bolted together. Five damage per hit
+      from a mechanic who charges by the dent.
     Price: 32000
+    PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: bd4b8cab695f4436882a4b55dea2036f, type: 3}
     Prefab: {fileID: 1622512051768175718, guid: 862e052f041094243ac0e1e428817c4d, type: 3}
     Speed: 9.5
@@ -26,5 +28,5 @@ MonoBehaviour:
     Tier: 4
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    HandLocalPosition: {x: -0.169, y: 0.13, z: -0.007}
+    HandLocalEulerAngles: {x: 281.91412, y: 164.44086, z: 176.84088}

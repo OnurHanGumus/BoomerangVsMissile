@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 10
     Title: Knight Sword Boomerang
-    Description: Mythic crest delivering explosive strikes.
+    Description: Twin silver blades sweep around a red hilt. The royal smith calls
+      it a sword with both ends arguing.
     Price: 51000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 3739069eb8274c108eb562355e701543, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 5
     CustomUnlockLevel: -1
     ThemeColor: {r: 1, g: 0.85, b: 0.2, a: 1}
-    HandLocalPosition: {x: -0.0968, y: 0.1388, z: -0.1538}
-    HandLocalEulerAngles: {x: 273.78967, y: 47.112606, z: 245.43}
+    HandLocalPosition: {x: -0.097, y: 0.139, z: -0.174}
+    HandLocalEulerAngles: {x: 273.7896, y: 47.112637, z: 245.42996}

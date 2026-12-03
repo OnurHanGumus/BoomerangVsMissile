@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 27
     Title: Phantom Cloak
-    Description: Hooded violet cloak with ragged folds and pale spectral trim
+    Description: A ragged violet hood with a pale outline. The tailor swears the
+      fitting room was empty.
     Price: 38000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: fac52ccd393c4746b512a91cb356fa57, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 3
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    HandLocalPosition: {x: -0.258, y: 0.139, z: -0.17}
+    HandLocalEulerAngles: {x: 274.7295, y: 102.290855, z: 250.96046}

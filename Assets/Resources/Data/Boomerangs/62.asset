@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 23
     Title: Batarang
-    Description: Serrated midnight bat silhouette with blood-ruby medallion
+    Description: A midnight bat with a ruby-red crest and serrated wings. Ten damage
+      per hit after an unremarkable day in the attic.
     Price: 107000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: e51aa1dbc5984c2fa5acfe2ad73561cb, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 8
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.6, g: 0.85, b: 1, a: 1}
-    HandLocalPosition: {x: -0.193, y: 0.1445, z: 0.052}
-    HandLocalEulerAngles: {x: 276.21814, y: 93.3212, z: 263.43384}
+    HandLocalPosition: {x: -0.239, y: 0.144, z: 0.052}
+    HandLocalEulerAngles: {x: 276.21814, y: 93.32119, z: 263.43384}

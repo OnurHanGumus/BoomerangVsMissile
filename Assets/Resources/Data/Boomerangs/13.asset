@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 45
     Title: Playing Card Ace
-    Description: White card panels marked with a crimson heart and a black spade
+    Description: A heart on one wing and a spade on the other. Every throw is a chance
+      to play the same hand twice.
     Price: 15000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: feb06f7db9e14759a6d2daeaf803fa35, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 1
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    HandLocalPosition: {x: -0.199, y: 0.135, z: -0.058}
+    HandLocalEulerAngles: {x: 271.17603, y: 14.541292, z: 343.3827}

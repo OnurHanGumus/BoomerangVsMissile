@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 55
     Title: Fire And Ice Ring
-    Description: Crimson flame and faceted blue ice joined at a dark central ring
+    Description: Crimson flame and blue ice meet at a dark hub. It settles the thermostat
+      argument with 9 damage per hit.
     Price: 95000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: a41086feb8d245468ed380169cfd15b9, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 8
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    HandLocalPosition: {x: -0.263, y: 0.121, z: 0.071}
+    HandLocalEulerAngles: {x: 271.40485, y: 205.71971, z: 83.06587}

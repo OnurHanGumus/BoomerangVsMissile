@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 65
     Title: Pink Sprinkle Donut
-    Description: Golden dough ring glazed in pink and scattered with rainbow sprinkles
+    Description: Pink icing, rainbow sprinkles, and a hole in the middle. The baker
+      calls the trip back a doughnut run.
     Price: 0
     PurchaseMethod: 1
     Icon: {fileID: 21300000, guid: e856340867d109a47b2244ecc3b94fa3, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 1
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    HandLocalPosition: {x: -0.248, y: 0.018, z: 0.033}
+    HandLocalEulerAngles: {x: 72.99429, y: 135.36371, z: 317.46277}

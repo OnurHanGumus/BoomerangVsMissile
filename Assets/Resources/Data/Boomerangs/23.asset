@@ -15,7 +15,7 @@ MonoBehaviour:
   Data:
     Id: 1
     Title: Aero Talon
-    Description: High-speed aerodynamic interceptor.
+    Description: 'Three blue fins with orange tips. The test pilot called it a propeller and immediately threw it by mistake.'
     Price: 35000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: c5c76f5c391749589682feee5544f9f7, type: 3}

@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 63
     Title: Brass Compass Rose
-    Description: Brass compass rose with faceted points and a ruby-red center
+    Description: A brass compass rose with a ruby-red center. The needle always seems
+      to point back to your hand.
     Price: 60000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 7148885df2fd89a43968924edd0e9b55, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 8
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    HandLocalPosition: {x: -0.408, y: 0.157, z: -0.144}
+    HandLocalEulerAngles: {x: 79.80874, y: 197.54977, z: 13.272397}

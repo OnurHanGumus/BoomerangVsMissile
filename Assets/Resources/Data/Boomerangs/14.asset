@@ -15,7 +15,8 @@ MonoBehaviour:
   Data:
     Id: 29
     Title: Twin Electric Guitar
-    Description: Crimson guitar wings with twin fretboards and silver pickups
+    Description: Two red fretboards and silver pickups share one body. It hits for
+      3 damage, roughly one very rude chord.
     Price: 20000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: dbd75c6ea715422b9ceb86ddae6a4c40, type: 3}
@@ -27,5 +28,5 @@ MonoBehaviour:
     Tier: 1
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: 0.106, y: 0.425, z: -0.144}
-    HandLocalEulerAngles: {x: 19.138, y: 52.601, z: -105.943}
+    HandLocalPosition: {x: -0.19, y: 0.129, z: -0.035}
+    HandLocalEulerAngles: {x: 273.01318, y: 292.67773, z: 67.371956}
