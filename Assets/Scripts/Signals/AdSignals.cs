@@ -10,6 +10,9 @@ namespace Signals
 
         #region Public Variables
         public UnityAction<UnityAction, UnityAction> onShowRewardedAd = delegate { };
+        public UnityAction<UnityAction, UnityAction, UnityAction> onShowRewardedAdWithClose = delegate { };
+        public UnityAction onPrepareRewardedAd = delegate { };
+        public UnityAction onRewardedAdReady = delegate { };
         public Func<bool> onIsRewardedAdReady = delegate { return false; };
         public UnityAction onRewardedAdCompleted = delegate { };
         #endregion

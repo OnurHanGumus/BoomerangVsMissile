@@ -16,6 +16,9 @@ namespace Data.ValueObject
     [Serializable]
     public class LevelRewardData
     {
+        [Min(2)] public int RewardedAdMultiplier = 4;
+        [Min(2)] public int RewardedAdClearInterval = 2;
+
         public List<LevelRewardTierData> RewardTiers = new List<LevelRewardTierData>
         {
             new LevelRewardTierData { Tier = BoomerangTierEnums.Tier1, MinLevel = 0, CoinReward = 10 },

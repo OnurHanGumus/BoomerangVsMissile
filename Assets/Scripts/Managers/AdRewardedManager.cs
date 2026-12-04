@@ -29,6 +29,7 @@ namespace Managers
         private RewardedAd _rewardedAd;
         private AdRequest _adRequest;
         private UnityAction _pendingRewardCallback;
+        private UnityAction _pendingRewardedCloseCallback;
         private UnityAction _pendingFailureCallback;
         private bool _isLoading;
         private bool _isShowing;
@@ -59,6 +60,8 @@ namespace Managers
         private void SubscribeEvents()
         {
             AdSignals.Instance.onShowRewardedAd += ShowRewardedAd;
+            AdSignals.Instance.onShowRewardedAdWithClose += ShowRewardedAdWithClose;
+            AdSignals.Instance.onPrepareRewardedAd += PrepareRewardedAd;
             AdSignals.Instance.onIsRewardedAdReady += IsAdReady;
         }
 
@@ -67,6 +70,8 @@ namespace Managers
             if (AdSignals.Instance != null)
             {
                 AdSignals.Instance.onShowRewardedAd -= ShowRewardedAd;
+                AdSignals.Instance.onShowRewardedAdWithClose -= ShowRewardedAdWithClose;
+                AdSignals.Instance.onPrepareRewardedAd -= PrepareRewardedAd;
                 AdSignals.Instance.onIsRewardedAdReady -= IsAdReady;
             }
         }
@@ -106,6 +111,14 @@ namespace Managers
             RewardedAd.Load(adUnitId, _adRequest, OnAdLoaded);
         }
 
+        private void PrepareRewardedAd()
+        {
+            if (!IsAdReady())
+            {
+                RequestRewardedAd();
+            }
+        }
+
         private void OnAdLoaded(RewardedAd ad, LoadAdError error)
         {
             _isLoading = false;
@@ -118,6 +131,7 @@ namespace Managers
 
             _rewardedAd = ad;
             RegisterAdEvents(_rewardedAd);
+            AdSignals.Instance.onRewardedAdReady();
         }
 
         private void RegisterAdEvents(RewardedAd ad)
@@ -166,13 +180,16 @@ namespace Managers
 
         private void FinishAdShow()
         {
-            UnityAction failureAction = _rewardGrantedForCurrentShow ? null : _pendingFailureCallback;
+            UnityAction resultCallback = _rewardGrantedForCurrentShow
+                ? _pendingRewardedCloseCallback
+                : _pendingFailureCallback;
             _pendingRewardCallback = null;
+            _pendingRewardedCloseCallback = null;
             _pendingFailureCallback = null;
             _isShowing = false;
 
             RequestRewardedAd();
-            failureAction?.Invoke();
+            resultCallback?.Invoke();
         }
 
         private void GrantPendingReward()
@@ -194,6 +211,12 @@ namespace Managers
 
         public void ShowRewardedAd(UnityAction onRewardEarned, UnityAction onAdFailedOrSkipped)
         {
+            ShowRewardedAdWithClose(onRewardEarned, onAdFailedOrSkipped, null);
+        }
+
+        private void ShowRewardedAdWithClose(UnityAction onRewardEarned, UnityAction onAdFailedOrSkipped,
+            UnityAction onRewardedAdClosed)
+        {
             if (_isShowing)
             {
                 onAdFailedOrSkipped?.Invoke();
@@ -206,6 +229,7 @@ namespace Managers
                 _isShowing = true;
                 _rewardGrantedForCurrentShow = false;
                 _pendingRewardCallback = onRewardEarned;
+                _pendingRewardedCloseCallback = onRewardedAdClosed;
                 _pendingFailureCallback = onAdFailedOrSkipped;
                 ad.Show(reward =>
                 {
@@ -224,6 +248,7 @@ namespace Managers
                 Debug.Log("[AdRewardedManager] Editor Simulation: Rewarded ad not cached yet, granting simulated reward.");
                 NotifyRewardEarned(onRewardEarned);
                 RequestRewardedAd();
+                onRewardedAdClosed?.Invoke();
                 return;
             }
 #endif

@@ -13,6 +13,8 @@ MonoBehaviour:
   m_Name: CD_LevelReward
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_LevelReward
   Data:
+    RewardedAdMultiplier: 4
+    RewardedAdClearInterval: 2
     RewardTiers:
     - Tier: 0
       MinLevel: 0

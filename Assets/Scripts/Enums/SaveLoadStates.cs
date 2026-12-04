@@ -18,5 +18,6 @@ namespace Enums
         EnergyNextRestoreTicks,
         DailyWheelLastSpinTicks,
         MusicVolume,
+        LastRewardedClearLevel,
     }
 }

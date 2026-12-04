@@ -22,5 +22,13 @@ namespace Commands
         {
             ES3.Save(states.ToString(), newValue, fileName + ".es3");
         }
+
+        public void SaveLevelRewardBoost(int levelId, int money, string fileName)
+        {
+            using var writer = ES3Writer.Create(new ES3Settings(fileName + ".es3"));
+            writer.Write<int>(SaveLoadStates.LastRewardedClearLevel.ToString(), levelId);
+            writer.Write<int>(SaveLoadStates.Money.ToString(), money);
+            writer.Save();
+        }
     }
 }

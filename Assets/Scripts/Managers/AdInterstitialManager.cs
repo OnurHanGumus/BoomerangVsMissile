@@ -44,6 +44,7 @@ public class AdInterstitialManager : MonoBehaviour
         CoreGameSignals.Instance.onPlay += OnPlay;
         CoreGameSignals.Instance.onLevelSuccessful += OnLevelSuccessful;
         CoreGameSignals.Instance.onLevelFailed += OnLevelFailed;
+        ScoreSignals.Instance.onLevelRewardBoostClaimed += OnLevelRewardBoostClaimed;
     }
 
     private void UnsubscribeEvents()
@@ -51,6 +52,7 @@ public class AdInterstitialManager : MonoBehaviour
         CoreGameSignals.Instance.onPlay -= OnPlay;
         CoreGameSignals.Instance.onLevelSuccessful -= OnLevelSuccessful;
         CoreGameSignals.Instance.onLevelFailed -= OnLevelFailed;
+        ScoreSignals.Instance.onLevelRewardBoostClaimed -= OnLevelRewardBoostClaimed;
     }
 
     private void OnDestroy()
@@ -78,6 +80,12 @@ public class AdInterstitialManager : MonoBehaviour
 
     private void OnLevelFailed()
     {
+        _isLastLevelSuccessful = false;
+    }
+
+    private void OnLevelRewardBoostClaimed()
+    {
+        _passedLevelsCount = 0;
         _isLastLevelSuccessful = false;
     }
 

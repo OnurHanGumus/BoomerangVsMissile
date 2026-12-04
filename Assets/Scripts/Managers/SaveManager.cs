@@ -34,6 +34,7 @@ namespace Managers
         private void SubscribeEvents()
         {
             SaveSignals.Instance.onSave += OnSaveData;
+            SaveSignals.Instance.onSaveLevelRewardBoost += OnSaveLevelRewardBoost;
             SaveSignals.Instance.onSaveLong += OnSaveLong;
             SaveSignals.Instance.onChangeSoundState += OnSaveData;
             SaveSignals.Instance.onChangePitchState += OnSaveData;
@@ -52,6 +53,7 @@ namespace Managers
             if (SaveSignals.Instance != null)
             {
                 SaveSignals.Instance.onSave -= OnSaveData;
+                SaveSignals.Instance.onSaveLevelRewardBoost -= OnSaveLevelRewardBoost;
                 SaveSignals.Instance.onSaveLong -= OnSaveLong;
                 SaveSignals.Instance.onChangeSoundState -= OnSaveData;
                 SaveSignals.Instance.onChangePitchState -= OnSaveData;
@@ -81,6 +83,11 @@ namespace Managers
         private void OnSaveData(int value, SaveLoadStates saveType, SaveFiles saveFiles)
         {
             _saveGameCommand.OnSaveData(saveType, value, saveFiles.ToString());
+        }
+
+        private void OnSaveLevelRewardBoost(int levelId, int money)
+        {
+            _saveGameCommand.SaveLevelRewardBoost(levelId, money, SaveFiles.SaveFile.ToString());
         }
 
         private void OnSaveLong(long value, SaveLoadStates saveType, SaveFiles saveFiles)
