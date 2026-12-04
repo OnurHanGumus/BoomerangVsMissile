@@ -15,8 +15,8 @@ MonoBehaviour:
   Data:
     Id: 3
     Title: Asymmetric Hook / Scythe
-    Description: A lopsided purple hook with bright cyan edges. It trades a quick
-      return for 4 damage on impact.
+    Description: A lopsided purple hook with bright cyan edges. It trades a
+      leisurely return for a heavy hit.
     Price: 38000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 071a5c9ae467488baa8d997a6d5fb2dc, type: 3}

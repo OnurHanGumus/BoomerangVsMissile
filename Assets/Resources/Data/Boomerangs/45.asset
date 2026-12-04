@@ -15,7 +15,7 @@ MonoBehaviour:
   Data:
     Id: 11
     Title: Cyberpunk Neon Boomerang
-    Description: A black wing traced in hot pink and cyan. Its 5x return multiplier
+    Description: A black wing traced in hot pink and cyan. Its return multiplier
       is the highest in its tier.
     Price: 55000
     PurchaseMethod: 0

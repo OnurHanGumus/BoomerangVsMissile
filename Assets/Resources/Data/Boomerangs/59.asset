@@ -15,8 +15,8 @@ MonoBehaviour:
   Data:
     Id: 49
     Title: Amethyst Crystal Cluster
-    Description: Pink and violet crystals jut from a dark arc. It hits for 9 damage.
-      The gift shop calls it a desk ornament.
+    Description: Pink and violet crystals jut from a dark arc. A heavy hitter,
+      straight from the gift shop's desk ornament aisle.
     Price: 97000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 62e5fca0f16a4ebb9bb71ac6ca9bc0bb, type: 3}

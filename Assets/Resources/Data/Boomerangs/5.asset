@@ -15,8 +15,8 @@ MonoBehaviour:
   Data:
     Id: 33
     Title: Twin Chili Peppers
-    Description: Two red chilies joined at the stem. A 1.5x return multiplier gives
-      this double order a quick kick back.
+    Description: Two red chilies joined at the stem. This double order comes back
+      with a kick.
     Price: 3300
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 190c3a843d104ebba55c0e15a3e23ed0, type: 3}

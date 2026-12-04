@@ -15,8 +15,8 @@ MonoBehaviour:
   Data:
     Id: 23
     Title: Batarang
-    Description: A midnight bat with a ruby-red crest and serrated wings. Ten damage
-      per hit after an unremarkable day in the attic.
+    Description: A midnight bat with a ruby-red crest and serrated wings. It packs
+      a punch for something found in an attic.
     Price: 107000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: e51aa1dbc5984c2fa5acfe2ad73561cb, type: 3}

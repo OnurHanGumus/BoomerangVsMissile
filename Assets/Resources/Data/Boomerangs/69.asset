@@ -15,8 +15,8 @@ MonoBehaviour:
   Data:
     Id: 61
     Title: Hero's Star Shield
-    Description: Orange and silver rings frame a blue crest. Its 6x return multiplier
-      makes for a speedy rescue from the lost and found.
+    Description: A blue crest framed in orange and silver. It comes back too
+      quickly to end up in the lost and found.
     Price: 120000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: c0d79aa7ac029c74fbb144e754526bf6, type: 3}

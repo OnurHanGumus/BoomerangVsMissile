@@ -15,8 +15,8 @@ MonoBehaviour:
   Data:
     Id: 24
     Title: Celestial Wrath
-    Description: A white hull with blue solar-panel wings. Its 3.5x return multiplier
-      makes for a surprisingly short orbit.
+    Description: A white hull with blue solar-panel wings. A speedy return makes
+      for a surprisingly short orbit.
     Price: 74000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 3bcdce688ee84b5391bab5515d86fa6c, type: 3}

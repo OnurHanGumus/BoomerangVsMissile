@@ -15,7 +15,7 @@ MonoBehaviour:
   Data:
     Id: 19
     Title: Volcanic Magma Rock
-    Description: 'A craggy black arc veined with red lava. Ten damage per hit. The volcano wants its favorite rock back.'
+    Description: 'A craggy black arc veined with red lava. It hits hard. The volcano wants its favorite rock back.'
     Price: 112000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: f87b208ac2544b58862b24f480c1f07c, type: 3}

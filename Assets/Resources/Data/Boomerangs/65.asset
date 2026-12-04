@@ -15,8 +15,8 @@ MonoBehaviour:
   Data:
     Id: 55
     Title: Fire And Ice Ring
-    Description: Crimson flame and blue ice meet at a dark hub. It settles the thermostat
-      argument with 9 damage per hit.
+    Description: Crimson flame and blue ice meet at a dark hub. A heavy hit
+      settles the thermostat argument.
     Price: 95000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: a41086feb8d245468ed380169cfd15b9, type: 3}

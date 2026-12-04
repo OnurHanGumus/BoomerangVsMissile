@@ -15,8 +15,8 @@ MonoBehaviour:
   Data:
     Id: 17
     Title: Steampunk Cog & Piston
-    Description: A copper crescent packed with gears and pistons. It hits for 6,
-      which is also how many screws were left over.
+    Description: A copper crescent packed with gears and pistons. It hits hard for
+      something built with leftover screws.
     Price: 38000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 4fbb5337563e421e90380602c2d2950c, type: 3}
