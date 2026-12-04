@@ -15,12 +15,14 @@ MonoBehaviour:
   Data:
     Id: 6
     Title: Stealth Batwing Faceted
-    Description: 'A faceted charcoal wing with orange tips. The hangar crew painted those on after losing it in the dark.'
+    Description: A faceted charcoal wing with orange tips. The hangar crew painted
+      those on after losing it in the dark.
     Price: 25000
+    PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 900007440f914cf2bbbe73127f3841c3, type: 3}
     Prefab: {fileID: 1510903760207974566, guid: 935eb0bb97cc54d4bb7839aa592b50ca, type: 3}
-    Speed: 10.5
-    ReturnSpeedMultiplier: 1.5
+    Speed: 11.5
+    ReturnSpeedMultiplier: 1.6
     Damage: 2
     SizeMultiplier: 1.4
     Tier: 5

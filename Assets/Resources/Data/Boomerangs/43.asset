@@ -15,15 +15,16 @@ MonoBehaviour:
   Data:
     Id: 9
     Title: Viking Battleaxe Boomerang
-    Description: 'Twin dark axe blades on a wrapped grip. Six damage per hit. The longship keeps one beside the oars.'
+    Description: Twin dark axe blades on a wrapped grip. Six damage per hit. The
+      longship keeps one beside the oars.
     Price: 63000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 5f365a9b756e46feadce0adbb325a5c1, type: 3}
     Prefab: {fileID: 4019453805779702877, guid: a22ed4ce4b4e3564fb97ef30a0d975df, type: 3}
-    Speed: 10
+    Speed: 11
     ReturnSpeedMultiplier: 1.5
     Damage: 6
-    SizeMultiplier: 1.3
+    SizeMultiplier: 1.4
     Tier: 5
     CustomUnlockLevel: -1
     ThemeColor: {r: 0.6, g: 0.2, b: 0.85, a: 1}

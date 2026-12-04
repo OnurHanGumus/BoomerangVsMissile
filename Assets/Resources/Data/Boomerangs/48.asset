@@ -15,13 +15,14 @@ MonoBehaviour:
   Data:
     Id: 14
     Title: Wild West Horseshoe
-    Description: 'A riveted rust-red horseshoe with dark steel tips. The stable hands stopped betting against it.'
+    Description: A riveted rust-red horseshoe with dark steel tips. The stable hands
+      stopped betting against it.
     Price: 34000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: ee16ef809cfe49499e4ae08c2453a430, type: 3}
     Prefab: {fileID: 3689864226606390131, guid: eee496ca0b343e64e97d02940ea88b0a, type: 3}
-    Speed: 15.5
-    ReturnSpeedMultiplier: 1.4
+    Speed: 19
+    ReturnSpeedMultiplier: 1.5
     Damage: 4
     SizeMultiplier: 1.4
     Tier: 6

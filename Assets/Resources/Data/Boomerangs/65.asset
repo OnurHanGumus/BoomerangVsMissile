@@ -21,8 +21,8 @@ MonoBehaviour:
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: a41086feb8d245468ed380169cfd15b9, type: 3}
     Prefab: {fileID: 6993976719663624989, guid: e1d258c7118db42458820ad665f898ee, type: 3}
-    Speed: 20
-    ReturnSpeedMultiplier: 4
+    Speed: 21
+    ReturnSpeedMultiplier: 4.2
     Damage: 9
     SizeMultiplier: 2
     Tier: 8
