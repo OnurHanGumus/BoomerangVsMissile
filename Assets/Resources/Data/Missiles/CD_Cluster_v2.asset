@@ -16,4 +16,4 @@ MonoBehaviour:
     ClusterChildType: 8
     ClusterChildCount: 2
     ClusterChildSpacing: 0.8
-    ClusterSpawnDelay: 0.25
+    ClusterSpawnDelay: 0.4

@@ -45,6 +45,11 @@ namespace Managers
         private EnumCastCommand _enumCastCommand;
         private int _additionalClusterMissiles = 0;
         private bool _isCreatingContinue = true;
+        private readonly List<PoolEnums> _warmupPoolTypes = new List<PoolEnums>();
+        private CoreGameSignals _coreGameSignals;
+        private LevelSignals _levelSignals;
+        private MissileSignals _missileSignals;
+        private TutorialSignals _tutorialSignals;
         #endregion
 
         #endregion
@@ -73,13 +78,31 @@ namespace Managers
 
         private void SubscribeEvents()
         {
-            CoreGameSignals.Instance.onPlay += OnPlay;
-            CoreGameSignals.Instance.onLevelFailed += OnLevelFailed;
-            CoreGameSignals.Instance.onLevelSuccessful += OnLevelSuccess;
-            CoreGameSignals.Instance.onRestartLevel += OnRestartLevel;
-            MissileSignals.Instance.onMissileDestroyed += OnMissileDestroyed;
-            TutorialSignals.Instance.onTutorialSatisfied += OnTutorialSatisfied;
-            MissileSignals.Instance.onExploderMissileCreated += OnExploderMissileCreated;
+            _coreGameSignals = CoreGameSignals.Instance;
+            _levelSignals = LevelSignals.Instance;
+            _missileSignals = MissileSignals.Instance;
+            _tutorialSignals = TutorialSignals.Instance;
+
+            _coreGameSignals.onPlay += OnPlay;
+            _coreGameSignals.onLevelFailed += OnLevelFailed;
+            _coreGameSignals.onLevelSuccessful += OnLevelSuccess;
+            _coreGameSignals.onRestartLevel += OnRestartLevel;
+            _levelSignals.onLevelLoaded += OnLevelLoaded;
+            _missileSignals.onMissileDestroyed += OnMissileDestroyed;
+            _missileSignals.onExploderMissileCreated += OnExploderMissileCreated;
+            _tutorialSignals.onTutorialSatisfied += OnTutorialSatisfied;
+        }
+
+        private void OnDestroy()
+        {
+            _coreGameSignals.onPlay -= OnPlay;
+            _coreGameSignals.onLevelFailed -= OnLevelFailed;
+            _coreGameSignals.onLevelSuccessful -= OnLevelSuccess;
+            _coreGameSignals.onRestartLevel -= OnRestartLevel;
+            _levelSignals.onLevelLoaded -= OnLevelLoaded;
+            _missileSignals.onMissileDestroyed -= OnMissileDestroyed;
+            _missileSignals.onExploderMissileCreated -= OnExploderMissileCreated;
+            _tutorialSignals.onTutorialSatisfied -= OnTutorialSatisfied;
         }
 
         #endregion
@@ -304,13 +327,7 @@ namespace Managers
 
             for (int i = 0; i < typeCount; i++)
             {
-                float weight = 1f;
-                if (levelData.PercentageList != null && i < levelData.PercentageList.Count)
-                {
-                    weight = levelData.PercentageList[i];
-                }
-                if (weight < 0f) weight = 0f;
-                _totalWeight += weight;
+                _totalWeight += GetSpawnWeight(levelData, i);
                 _cumulativeWeights.Add(_totalWeight);
             }
 
@@ -320,24 +337,55 @@ namespace Managers
             }
         }
 
+        private static float GetSpawnWeight(MissileSpawnData wave, int typeIndex)
+        {
+            float weight = wave.PercentageList != null && typeIndex < wave.PercentageList.Count
+                ? wave.PercentageList[typeIndex]
+                : 1f;
+            return weight < 0f ? 0f : weight;
+        }
+
+        private int GetWaveIndex()
+        {
+            int rawLevel = _levelSignals.onGetLevelId();
+            int totalLevels = _data.MissileData.Count;
+            if (rawLevel < totalLevels)
+            {
+                return rawLevel;
+            }
+
+            return totalLevels > 1 ? 1 + ((rawLevel - 1) % (totalLevels - 1)) : 0;
+        }
+
+        private void OnLevelLoaded(int sceneLevelIndex)
+        {
+            // The scene level index wraps by environment prefab count. Spawning uses the saved level ID.
+            MissileSpawnData wave = _data.MissileData[GetWaveIndex()];
+            _warmupPoolTypes.Clear();
+
+            for (int i = 0; i < wave.MissileTypeList.Count; i++)
+            {
+                // The first entry is also the fallback when no weight is selected.
+                if (i > 0 && GetSpawnWeight(wave, i) <= 0f)
+                {
+                    continue;
+                }
+
+                PoolEnums poolType = _enumCastCommand.EnumToEnum<PoolEnums, MissileEnums>(wave.MissileTypeList[i]);
+                if (!_warmupPoolTypes.Contains(poolType))
+                {
+                    _warmupPoolTypes.Add(poolType);
+                }
+            }
+
+            PoolSignals.Instance.onPrepareWavePools(_warmupPoolTypes);
+        }
+
         private void OnPlay()
         {
             _isLevelFailed = false;
             _isLevelCompleted = false;
-            int rawLevel = LevelSignals.Instance.onGetLevelId();
-            int totalLevels = _data.MissileData != null ? _data.MissileData.Count : 0;
-            if (rawLevel < totalLevels)
-            {
-                _levelId = rawLevel;
-            }
-            else if (totalLevels > 1)
-            {
-                _levelId = 1 + ((rawLevel - 1) % (totalLevels - 1));
-            }
-            else
-            {
-                _levelId = 0;
-            }
+            _levelId = GetWaveIndex();
             SetRange();
             _isCreatingContinue = true;
             BroadcastWaveProgress();

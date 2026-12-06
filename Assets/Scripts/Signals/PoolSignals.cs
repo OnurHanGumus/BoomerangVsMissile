@@ -1,6 +1,7 @@
 using Enums;
 using Extensions;
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
 
@@ -16,6 +17,7 @@ namespace Signals
         public Func<Transform> onGetPoolTransform = delegate { return null; };
 
         public UnityAction<Transform> onSetParentAsPool = delegate { };
+        public UnityAction<IReadOnlyList<PoolEnums>> onPrepareWavePools = delegate { };
         public UnityAction<float> onAPoolObjectCreated = delegate { };
         public UnityAction onPoolInitialized = delegate { };
     }
