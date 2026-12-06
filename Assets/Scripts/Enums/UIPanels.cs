@@ -7,13 +7,9 @@ namespace Enums
     {
         StartPanel,
         LevelPanel,
-        PausePanel,
         WinPanel,
         FailPanel,
-        //MiniGamePanel,
-        HighScorePanel,
         OptionsPanel,
-        GameOverPanel,
         StorePanel,
         SourcesPanel,
         ApprovalPanel,

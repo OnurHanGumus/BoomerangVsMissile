@@ -16,9 +16,7 @@ namespace Managers
         #region Serialized Variables
 
         [SerializeField] private UIPanelActivenessController uiPanelController;
-        [SerializeField] private GameOverPanelController gameOverPanelController;
         [SerializeField] private LevelPanelController levelPanelController;
-        [SerializeField] private HighScorePanelController highScorePanelController;
         [SerializeField] private ComboPanelController comboPanelController;
         [SerializeField] private ChargeSliderController chargeSliderController;
         [SerializeField] private ApprovalPanelController approvalPanelController;
@@ -118,7 +116,6 @@ namespace Managers
                 CoreGameSignals.Instance.onRestartLevel += comboPanelController.OnRestartLevel;
                 BoomerangSignals.Instance.onCombo += comboPanelController.OnCombo;
             }
-            ScoreSignals.Instance.onHighScoreChanged += highScorePanelController.OnUpdateText;
         }
 
         private void UnsubscribeEvents()
@@ -146,11 +143,6 @@ namespace Managers
                 {
                     CoreGameSignals.Instance.onRestartLevel -= comboPanelController.OnRestartLevel;
                 }
-            }
-
-            if (ScoreSignals.Instance != null && highScorePanelController != null)
-            {
-                ScoreSignals.Instance.onHighScoreChanged -= highScorePanelController.OnUpdateText;
             }
 
             if (BoomerangSignals.Instance != null && comboPanelController != null)
@@ -279,16 +271,6 @@ namespace Managers
             UISignals.Instance.onOpenPanel?.Invoke(UIPanels.StartPanel);
         }
 
-        public void PauseButton()
-        {
-            UISignals.Instance.onOpenPanel?.Invoke(UIPanels.PausePanel);
-            Time.timeScale = 0f;
-        }
-        public void HighScoreButton()
-        {
-            UISignals.Instance.onOpenPanel?.Invoke(UIPanels.HighScorePanel);
-            UISignals.Instance.onClosePanel?.Invoke(UIPanels.StartPanel);
-        }
         public void OptionsButton()
         {
             UISignals.Instance.onOpenPanel?.Invoke(UIPanels.OptionsPanel);
