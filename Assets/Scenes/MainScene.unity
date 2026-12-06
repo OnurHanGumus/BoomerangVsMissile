@@ -1406,9 +1406,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   uiPanelController: {fileID: 97251330}
-  gameOverPanelController: {fileID: 0}
   levelPanelController: {fileID: 1589092165}
-  highScorePanelController: {fileID: 0}
   comboPanelController: {fileID: 1566692193}
   chargeSliderController: {fileID: 0}
   approvalPanelController: {fileID: 1430059239}
@@ -9159,6 +9157,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pooledSettings:
   - {fileID: 11400000, guid: 17846d0fa7cae6d4b948cbde6a349043, type: 2}
+  warmupBudgetMilliseconds: 0.75
 --- !u!1 &740077267
 GameObject:
   m_ObjectHideFlags: 0

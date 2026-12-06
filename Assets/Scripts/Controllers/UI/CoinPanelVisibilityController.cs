@@ -15,7 +15,6 @@ namespace Controllers.UI
 
         [SerializeField] private List<UIPanels> hideOnPanels = new List<UIPanels>
         {
-            UIPanels.WeeklyTaskPanel,
             UIPanels.FortuneWheelPanel
         };
         [SerializeField] private float fadeDuration = 0.18f;
@@ -68,15 +67,12 @@ namespace Controllers.UI
 
         private void OnOpenPanel(UIPanels panel)
         {
-            if (hideOnPanels.Contains(panel))
+            bool hidesCoinPanel = panel is UIPanels.OptionsPanel or UIPanels.WeeklyTaskPanel or UIPanels.LevelSelectionPanel
+                || hideOnPanels.Contains(panel);
+
+            if (hidesCoinPanel && _activeHiddenPanels.Add(panel) && _activeHiddenPanels.Count == 1)
             {
-                _activeHiddenPanels.Add(panel);
                 FadeTo(0f);
-            }
-            else if (panel == UIPanels.StartPanel || panel == UIPanels.LevelPanel || panel == UIPanels.StorePanel || panel == UIPanels.WinPanel)
-            {
-                _activeHiddenPanels.Clear();
-                FadeTo(1f);
             }
         }
 
