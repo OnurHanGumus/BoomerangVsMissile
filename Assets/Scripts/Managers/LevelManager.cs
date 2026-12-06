@@ -29,6 +29,17 @@ namespace Managers
 
         #region Private Variables
 
+        private static readonly string[] _levelPrefabPaths =
+        {
+            "Levels/1",
+            "Levels/2",
+            "Levels/3",
+            "Levels/4",
+            "Levels/5",
+            "Levels/6",
+            "Levels/7"
+        };
+
         private int _maxReachedLevelId;
         private int _currentLevelId;
         private LevelData _data;
@@ -151,11 +162,11 @@ namespace Managers
 
         private void OnInitializeLevel()
         {
-            UnityEngine.Object[] Levels = Resources.LoadAll("Levels");
-            int newLevelId = _currentLevelId % Levels.Length;
-            _currentModdedLevel = newLevelId;
-            levelLoader.InitializeLevel((GameObject)Levels[newLevelId], levelHolder.transform);
-            LevelSignals.Instance.onLevelLoaded(newLevelId);
+            int environmentIndex = _currentLevelId % _levelPrefabPaths.Length;
+            GameObject prefab = Resources.Load<GameObject>(_levelPrefabPaths[environmentIndex]);
+            _currentModdedLevel = environmentIndex;
+            levelLoader.InitializeLevel(prefab, levelHolder.transform);
+            LevelSignals.Instance.onLevelLoaded(environmentIndex);
         }
 
         private int OnGetModdedLevel()
