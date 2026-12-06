@@ -18,7 +18,7 @@ MonoBehaviour:
   - TypeData: {fileID: 11400000, guid: 99711b8903a5a9a4081a3073fc48add7, type: 2}
     Amounts: 15
   - TypeData: {fileID: 11400000, guid: b4f826c04f367524dbdd204ddfc7904a, type: 2}
-    Amounts: 10
+    Amounts: 5
   - TypeData: {fileID: 11400000, guid: 7e4a71734f739514385159a3b1c3646d, type: 2}
     Amounts: 10
   - TypeData: {fileID: 11400000, guid: fe0eb24f4b215a14c9e6d42d316e73eb, type: 2}
@@ -26,11 +26,11 @@ MonoBehaviour:
   - TypeData: {fileID: 11400000, guid: 65c4d97ecae8caa40a95df6f0ca55531, type: 2}
     Amounts: 10
   - TypeData: {fileID: 11400000, guid: 9503907ae2ed347459d01f08ed6f35f9, type: 2}
-    Amounts: 10
+    Amounts: 6
   - TypeData: {fileID: 11400000, guid: 615711badfd65c5478f7c4d85e7b7f32, type: 2}
-    Amounts: 10
+    Amounts: 3
   - TypeData: {fileID: 11400000, guid: cdd511f12a663d5499dd5888941e2115, type: 2}
-    Amounts: 10
+    Amounts: 1
   - TypeData: {fileID: 11400000, guid: 2b9dd07a820b75344a8e9c560ce2f443, type: 2}
     Amounts: 10
   - TypeData: {fileID: 11400000, guid: 8f7178a4117de994d89bf9d372418aa1, type: 2}
@@ -54,4 +54,4 @@ MonoBehaviour:
   - TypeData: {fileID: 11400000, guid: c3d7e8f9a15246ba9c8d7e6f5a4b3210, type: 2}
     Amounts: 10
   - TypeData: {fileID: 11400000, guid: 9aabbcddeaef4f0a8b9ccdeeff00e80a, type: 2}
-    Amounts: 10
+    Amounts: 2
