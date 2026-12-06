@@ -1,4 +1,6 @@
 using System.Collections.Generic;
+using Data.UnityObject;
+using DG.Tweening;
 using Enums;
 using Signals;
 using TMPro;
@@ -35,7 +37,12 @@ namespace Controllers.UI
         #endregion
 
         #region Private Variables
+        private const float SelectionPulseDelay = 0.22f;
+
         private readonly List<LevelSelectionTileUI> _tiles = new List<LevelSelectionTileUI>();
+        private CD_UI _uiSettings;
+        private LevelSelectionPageAnimator _pageAnimator;
+        private Sequence _tileMotion;
         private int _maxReachedLevelId;
         private int _currentLevelId;
         private int _currentPageIndex;
@@ -53,6 +60,8 @@ namespace Controllers.UI
         private void Init()
         {
             _totalPages = Mathf.Max(1, Mathf.CeilToInt((float)totalLevels / levelsPerPage));
+            _uiSettings = Resources.Load<CD_UI>(CD_UI.ResourcePath);
+            _pageAnimator = new LevelSelectionPageAnimator(viewportRect, _tiles);
             CreateTiles();
         }
 
@@ -63,7 +72,10 @@ namespace Controllers.UI
 
             for (int i = 0; i < tileCount; i++)
             {
-                LevelSelectionTileUI tile = Instantiate(tilePrefab, contentRect);
+                RectTransform gridSlot = new GameObject("Level Tile Slot", typeof(RectTransform)).GetComponent<RectTransform>();
+                gridSlot.SetParent(contentRect, false);
+
+                LevelSelectionTileUI tile = Instantiate(tilePrefab, gridSlot);
                 tile.Initialize(OnLevelSelected);
                 _tiles.Add(tile);
             }
@@ -73,6 +85,7 @@ namespace Controllers.UI
         private void SubscribeEvents()
         {
             UISignals.Instance.onOpenPanel += OnOpenPanel;
+            UISignals.Instance.onClosePanel += OnClosePanel;
             closeButton.onClick.AddListener(OnCloseButtonClicked);
             prevPageButton.onClick.AddListener(OnPrevPageClicked);
             nextPageButton.onClick.AddListener(OnNextPageClicked);
@@ -81,6 +94,7 @@ namespace Controllers.UI
         private void UnsubscribeEvents()
         {
             UISignals.Instance.onOpenPanel -= OnOpenPanel;
+            UISignals.Instance.onClosePanel -= OnClosePanel;
             closeButton.onClick.RemoveListener(OnCloseButtonClicked);
             prevPageButton.onClick.RemoveListener(OnPrevPageClicked);
             nextPageButton.onClick.RemoveListener(OnNextPageClicked);
@@ -88,6 +102,7 @@ namespace Controllers.UI
 
         private void OnDestroy()
         {
+            _tileMotion.Kill();
             UnsubscribeEvents();
         }
         #endregion
@@ -99,7 +114,16 @@ namespace Controllers.UI
                 return;
             }
 
+            _tileMotion.Kill(complete: true);
             RefreshAndFocusCurrentLevel();
+        }
+
+        private void OnClosePanel(UIPanels panel)
+        {
+            if (panel == UIPanels.LevelSelectionPanel)
+            {
+                _tileMotion.Kill(complete: true);
+            }
         }
 
         private void RefreshAndFocusCurrentLevel()
@@ -131,7 +155,7 @@ namespace Controllers.UI
                 int levelIndex = startLevel + i;
                 if (levelIndex < totalLevels)
                 {
-                    _tiles[i].gameObject.SetActive(true);
+                    _tiles[i].GridSlot.gameObject.SetActive(true);
                     bool isUnlocked = levelIndex <= _maxReachedLevelId;
                     bool isSelected = levelIndex == _currentLevelId;
                     bool isMaxReached = levelIndex == _maxReachedLevelId;
@@ -139,13 +163,18 @@ namespace Controllers.UI
                 }
                 else
                 {
-                    _tiles[i].gameObject.SetActive(false);
+                    _tiles[i].GridSlot.gameObject.SetActive(false);
                 }
             }
 
             if (focusCurrentLevel && _currentLevelId >= startLevel && _currentLevelId < endLevel)
             {
-                ScrollToLocalTile(_currentLevelId - startLevel);
+                int localIndex = _currentLevelId - startLevel;
+                ScrollToLocalTile(localIndex);
+                _tileMotion = _tiles[localIndex].CreateSelectionPulse()
+                    .SetDelay(SelectionPulseDelay)
+                    .SetUpdate(true)
+                    .OnKill(() => _tileMotion = null);
             }
             else
             {
@@ -158,7 +187,7 @@ namespace Controllers.UI
             Canvas.ForceUpdateCanvases();
             LayoutRebuilder.ForceRebuildLayoutImmediate(contentRect);
 
-            float tileCenterY = -_tiles[localIndex].RectTransform.anchoredPosition.y;
+            float tileCenterY = -_tiles[localIndex].GridSlot.anchoredPosition.y;
             float viewportHeight = viewportRect.rect.height;
             float contentHeight = contentRect.rect.height;
             float maxScrollY = Mathf.Max(0f, contentHeight - viewportHeight);
@@ -179,17 +208,56 @@ namespace Controllers.UI
 
         private void OnPrevPageClicked()
         {
-            AudioSignals.Instance.onPlaySound(AudioSoundEnums.Click);
-            PitchSignals.Instance.onPlayPitch(PitchEnums.Click);
-            ShowPage(_currentPageIndex - 1, false);
+            ChangePage(-1, _uiSettings.Data.LevelSelectionTransition);
         }
 
         private void OnNextPageClicked()
         {
+            ChangePage(1, _uiSettings.Data.LevelSelectionTransition);
+        }
+
+        private bool CanChangePage(int direction)
+        {
+            int targetPage = _currentPageIndex + direction;
+            return targetPage >= 0 && targetPage < _totalPages;
+        }
+
+        private void ChangePage(int direction, LevelSelectionPageTransition transition)
+        {
+            if (!CanChangePage(direction))
+            {
+                return;
+            }
+
             AudioSignals.Instance.onPlaySound(AudioSoundEnums.Click);
             PitchSignals.Instance.onPlayPitch(PitchEnums.Click);
-            ShowPage(_currentPageIndex + 1, false);
+
+            _tileMotion.Kill(complete: true);
+            ShowPage(_currentPageIndex + direction, false);
+            PlayPageTransition(direction, transition);
         }
+
+        private void PlayPageTransition(int direction, LevelSelectionPageTransition transition)
+        {
+            _tileMotion = _pageAnimator.CreateTransition(direction, transition)
+                .OnKill(() => _tileMotion = null);
+        }
+
+#if UNITY_EDITOR
+        public bool CanPreviewPageChange(int direction) => CanChangePage(direction);
+
+        public void PreviewPageChange(int direction, LevelSelectionPageTransition transition)
+        {
+            ChangePage(direction, transition);
+        }
+
+        public void ReplayPageTransition(LevelSelectionPageTransition transition)
+        {
+            _tileMotion.Kill(complete: true);
+            scrollRect.StopMovement();
+            PlayPageTransition(1, transition);
+        }
+#endif
 
         private void OnLevelSelected(int levelIndex)
         {

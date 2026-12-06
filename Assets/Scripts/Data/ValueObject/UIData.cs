@@ -1,4 +1,5 @@
 ﻿using System;
+using Enums;
 using UnityEngine;
 
 namespace Data.ValueObject
@@ -14,6 +15,7 @@ namespace Data.ValueObject
         public float PanelCloseDuration = 0.20f;
         public float PopStartScaleMultiplier = 0.85f;
         public float PopCloseScaleMultiplier = 0.92f;
+        public LevelSelectionPageTransition LevelSelectionTransition = LevelSelectionPageTransition.Glide;
 
         [Header("Interactive Units")]
         public float ButtonPressScaleMultiplier = 0.92f;

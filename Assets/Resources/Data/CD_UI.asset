@@ -19,6 +19,7 @@ MonoBehaviour:
     PanelCloseDuration: 0.2
     PopStartScaleMultiplier: 0.85
     PopCloseScaleMultiplier: 0.92
+    LevelSelectionTransition: 2
     ButtonPressScaleMultiplier: 0.92
     ButtonPressDuration: 0.08
     ButtonReleaseDuration: 0.2

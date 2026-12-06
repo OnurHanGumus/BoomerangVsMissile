@@ -6,6 +6,8 @@ namespace Data.UnityObject
     [CreateAssetMenu(fileName = "CD_UI", menuName = "Picker3D/CD_UI", order = 0)]
     public class CD_UI : ScriptableObject
     {
+        public const string ResourcePath = "Data/CD_UI";
+
         public UIData Data;
     }
 }
