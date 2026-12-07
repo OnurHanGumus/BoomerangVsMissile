@@ -5,6 +5,7 @@ using System.Reflection;
 using System.Threading.Tasks;
 using Commands;
 using Controllers;
+using Controllers.Missile;
 using Data.UnityObject;
 using Data.ValueObject;
 using Enums;
@@ -67,11 +68,6 @@ namespace Managers
             _enumCastCommand = new EnumCastCommand();
         }
 
-        private void Start()
-        {
-            isTutorial = LevelSignals.Instance.onGetLevelId() == 0;
-        }
-
         public MissileLevelData GetData() => Resources.Load<CD_MissileCreator>("Data/CD_MissileCreator").Data;
 
         #region Event Subscription
@@ -91,6 +87,8 @@ namespace Managers
             _missileSignals.onMissileDestroyed += OnMissileDestroyed;
             _missileSignals.onExploderMissileCreated += OnExploderMissileCreated;
             _tutorialSignals.onTutorialSatisfied += OnTutorialSatisfied;
+            _tutorialSignals.onTutorialActive += OnTutorialActive;
+            _tutorialSignals.onSpawnPracticeMissile += SpawnPracticeMissile;
         }
 
         private void OnDestroy()
@@ -103,6 +101,8 @@ namespace Managers
             _missileSignals.onMissileDestroyed -= OnMissileDestroyed;
             _missileSignals.onExploderMissileCreated -= OnExploderMissileCreated;
             _tutorialSignals.onTutorialSatisfied -= OnTutorialSatisfied;
+            _tutorialSignals.onTutorialActive -= OnTutorialActive;
+            _tutorialSignals.onSpawnPracticeMissile -= SpawnPracticeMissile;
         }
 
         #endregion
@@ -120,12 +120,9 @@ namespace Managers
             var typeList = _data.MissileData[_levelId].MissileTypeList;
 
             MissileEnums missileType = typeList[typeIndex];
-            if (!isTutorial)
+            if (missileType != MissileEnums.Missile_3_Exploder)
             {
-                if (missileType != MissileEnums.Missile_3_Exploder)
-                {
-                    _index++;
-                }
+                _index++;
             }
 
             PoolEnums poolType = _enumCastCommand.EnumToEnum<PoolEnums, MissileEnums>(missileType);
@@ -389,7 +386,10 @@ namespace Managers
             SetRange();
             _isCreatingContinue = true;
             BroadcastWaveProgress();
-            StartCoroutine(InstantiateMissile());
+            if (!isTutorial)
+            {
+                StartCoroutine(InstantiateMissile());
+            }
         }
 
         private void BroadcastWaveProgress()
@@ -437,16 +437,20 @@ namespace Managers
 
             if (countSatisfied)
             {
-                _isLevelCompleted = true;
+                CompleteLevel();
+            }
+        }
 
-                CoreGameSignals.Instance.onLevelSuccessful?.Invoke();
-                AudioSignals.Instance.onPlaySound(AudioSoundEnums.Win);
-                GameObject confeti = PoolSignals.Instance.onGetObject(PoolEnums.Confetti);
-                if (confeti != null)
-                {
-                    confeti.transform.position = Vector3.zero;
-                    confeti.SetActive(true);
-                }
+        private void CompleteLevel()
+        {
+            _isLevelCompleted = true;
+            CoreGameSignals.Instance.onLevelSuccessful?.Invoke();
+            AudioSignals.Instance.onPlaySound(AudioSoundEnums.Win);
+            GameObject confeti = PoolSignals.Instance.onGetObject(PoolEnums.Confetti);
+            if (confeti != null)
+            {
+                confeti.transform.position = Vector3.zero;
+                confeti.SetActive(true);
             }
         }
 
@@ -501,9 +505,25 @@ namespace Managers
             ResetSettings();
         }
 
+        private void OnTutorialActive(bool active)
+        {
+            isTutorial = active;
+        }
+
+        private GameObject SpawnPracticeMissile(Vector3 position)
+        {
+            GameObject missile = PoolSignals.Instance.onGetObjectAtPosition(PoolEnums.Missile_1_Default, position);
+            missile.SetActive(true);
+            missile.GetComponent<MissileMovementController>().SetSpeedOverride(0f);
+            return missile;
+        }
+
         private void OnTutorialSatisfied()
         {
-            isTutorial = false;
+            if (isTutorial)
+            {
+                CompleteLevel();
+            }
         }
 
         private void OnDrawGizmosSelected()

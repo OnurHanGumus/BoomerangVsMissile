@@ -21,6 +21,12 @@ namespace Managers
         private bool _isLost = false;
         private bool _isClicking = false;
         private Tween _hitStopTween;
+        private float _recallGuideSpeed = 1f;
+        private float _normalFixedDeltaTime;
+        private CoreGameSignals _coreSignals;
+        private InputSignals _inputSignals;
+        private MissileSignals _missileSignals;
+        private TutorialSignals _tutorialSignals;
         #endregion
 
         #endregion
@@ -34,6 +40,7 @@ namespace Managers
         private void Init()
         {
             _data = GetData();
+            _normalFixedDeltaTime = Time.fixedDeltaTime;
         }
 
         public TimeData GetData() => Resources.Load<CD_Time>("Data/CD_Time").Data;
@@ -42,17 +49,60 @@ namespace Managers
 
         private void SubscribeEvents()
         {
-            CoreGameSignals.Instance.onPlay += OnPlay;
-            CoreGameSignals.Instance.onLevelFailed += OnLevelFailed;
-            CoreGameSignals.Instance.onRestartLevel += OnRestartLevel;
-            MissileSignals.Instance.onMissileDestroyed += OnTriggerHitStop;
-            MissileSignals.Instance.onMissileArmorHit += () => OnTriggerHitStop(0f);
+            _coreSignals = CoreGameSignals.Instance;
+            _inputSignals = InputSignals.Instance;
+            _missileSignals = MissileSignals.Instance;
+            _tutorialSignals = TutorialSignals.Instance;
+            _coreSignals.onPlay += OnPlay;
+            _coreSignals.onLevelFailed += OnLevelFailed;
+            _coreSignals.onRestartLevel += OnRestartLevel;
+            _missileSignals.onMissileDestroyed += OnTriggerHitStop;
+            _missileSignals.onMissileArmorHit += OnArmorHit;
+            _inputSignals.onClicking += OnClicking;
+            _inputSignals.onInputReleased += OnInputReleased;
+            _inputSignals.onEnableInput += ResumeRecallGuide;
+            _tutorialSignals.onRecallGuideSpeedChanged += SetRecallGuideSpeed;
+        }
 
-            InputSignals.Instance.onClicking += OnClicking;
-            InputSignals.Instance.onInputReleased += OnInputReleased;
+        private void OnDestroy()
+        {
+            _coreSignals.onPlay -= OnPlay;
+            _coreSignals.onLevelFailed -= OnLevelFailed;
+            _coreSignals.onRestartLevel -= OnRestartLevel;
+            _missileSignals.onMissileDestroyed -= OnTriggerHitStop;
+            _missileSignals.onMissileArmorHit -= OnArmorHit;
+            _inputSignals.onClicking -= OnClicking;
+            _inputSignals.onInputReleased -= OnInputReleased;
+            _inputSignals.onEnableInput -= ResumeRecallGuide;
+            _tutorialSignals.onRecallGuideSpeedChanged -= SetRecallGuideSpeed;
+            _hitStopTween?.Kill();
+            ApplyRecallPhysicsSpeed(1f);
         }
 
         #endregion
+
+        private void OnArmorHit() => OnTriggerHitStop(0f);
+
+        private void SetRecallGuideSpeed(float speed)
+        {
+            ApplyRecallPhysicsSpeed(speed);
+            if (!_hitStopTween.IsActive() || _hitStopTween.IsComplete())
+            {
+                RestoreTimeScale();
+            }
+        }
+
+        private void ApplyRecallPhysicsSpeed(float speed)
+        {
+            _recallGuideSpeed = speed;
+            // Keep Rigidbody motion updating at its normal real-time cadence during the recall cue.
+            Time.fixedDeltaTime = _normalFixedDeltaTime * speed;
+        }
+
+        private void ResumeRecallGuide()
+        {
+            if (_recallGuideSpeed != 1f) SetRecallGuideSpeed(_recallGuideSpeed);
+        }
 
         private void OnTriggerHitStop(float strength = 0f)
         {
@@ -73,11 +123,12 @@ namespace Managers
                 return;
             }
 
-            Time.timeScale = _isClicking ? _data.ClickingTimeScale : _data.NormalTimeScale;
+            Time.timeScale = _isClicking ? _data.ClickingTimeScale : _data.NormalTimeScale * _recallGuideSpeed;
         }
 
         private void OnPlay()
         {
+            ApplyRecallPhysicsSpeed(1f);
             _isLost = false;
             _isClicking = false;
             _hitStopTween?.Kill();
@@ -87,6 +138,7 @@ namespace Managers
         private void OnLevelFailed()
         {
             _hitStopTween?.Kill();
+            ApplyRecallPhysicsSpeed(1f);
             _isLost = true;
         }
 
@@ -114,12 +166,13 @@ namespace Managers
 
             if (_hitStopTween == null || !_hitStopTween.IsActive() || _hitStopTween.IsComplete())
             {
-                Time.timeScale = _data.NormalTimeScale;
+                RestoreTimeScale();
             }
         }
 
         private void OnRestartLevel()
         {
+            ApplyRecallPhysicsSpeed(1f);
             _hitStopTween?.Kill();
             _isLost = false;
             _isClicking = false;

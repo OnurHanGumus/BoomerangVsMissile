@@ -13,7 +13,15 @@ MonoBehaviour:
   m_Name: CD_Tutorial
   m_EditorClassIdentifier: Assembly-CSharp::Data.UnityObject.CD_Tutorial
   Data:
-    TextList:
-    - "Click a missile to \n hit it. "
-    - "'Click' and 'Hold' \nto a missile to explode one more missile\n on boomerangs
-      return sequence."
+    HoldPrompt: Hold this missile.
+    WidenPrompt: Hold to widen the curve.
+    ReleasePrompt: Release to hit both.
+    RetryPrompt: Aim the curved line through the second missile.
+    ThrowPrompt: Throw at this missile.
+    RecallPrompt: Tap the play area to recall.
+    FirstMissilePosition: {x: -3.6, y: 1.5}
+    SecondMissilePosition: {x: 0.7, y: 6.4}
+    RecallMissilePosition: {x: 1.8, y: 7.5}
+    RecallCueDelay: 0.22
+    RecallGuideSpeed: 0.16
+    RecallGuideDuration: 2.5

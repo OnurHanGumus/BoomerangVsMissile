@@ -112,7 +112,6 @@ namespace Managers
         private void Start()
         {
             OnInitializeLevel();
-            TutorialSignals.Instance.onTutorialActive(_maxReachedLevelId == 0);
         }
 
         private void OnEnable()
@@ -167,6 +166,7 @@ namespace Managers
             _currentModdedLevel = environmentIndex;
             levelLoader.InitializeLevel(prefab, levelHolder.transform);
             LevelSignals.Instance.onLevelLoaded(environmentIndex);
+            TutorialSignals.Instance.onTutorialActive(_maxReachedLevelId == 0 && _currentLevelId == 0);
         }
 
         private int OnGetModdedLevel()

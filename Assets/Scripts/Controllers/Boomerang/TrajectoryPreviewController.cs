@@ -237,6 +237,7 @@ namespace Controllers.Boomerang
 
             // Dynamic color gradient based on charge level
             UpdateLineColors(progress);
+            InputSignals.Instance.onReturnPathPreviewed(lineRenderer, directSegs);
         }
 
         private void UpdateLineColors(float progress)

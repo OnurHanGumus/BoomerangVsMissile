@@ -72,7 +72,6 @@ public class ComboPanelController : MonoBehaviour
         PlayFeedback(value);
 
         ScoreSignals.Instance.onScoreIncrease?.Invoke(ScoreTypeEnums.Money, earnedMoney);
-        TutorialSignals.Instance.onTutorialSatisfied?.Invoke();
     }
 
     private int GetEarnedMoney(int value)

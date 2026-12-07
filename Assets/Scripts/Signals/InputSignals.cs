@@ -15,6 +15,7 @@ namespace Signals
         public UnityAction onInputReleased = delegate { };
         public UnityAction onClicked = delegate { };
         public UnityAction<float, Vector3, float> onChargeUpdated = delegate { };
+        public UnityAction<LineRenderer, int> onReturnPathPreviewed = delegate { };
         public UnityAction onChargeEnded = delegate { };
     }
 }

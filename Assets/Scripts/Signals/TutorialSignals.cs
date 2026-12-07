@@ -1,7 +1,7 @@
 ﻿using Enums;
 using Extensions;
 using System;
-using System.Collections.Generic;
+using UnityEngine;
 using UnityEngine.Events;
 
 namespace Signals
@@ -10,5 +10,7 @@ namespace Signals
     {
         public UnityAction<bool> onTutorialActive = delegate { };
         public UnityAction onTutorialSatisfied = delegate { };
+        public Func<Vector3, GameObject> onSpawnPracticeMissile = delegate { return null; };
+        public UnityAction<float> onRecallGuideSpeedChanged = delegate { };
     }
 }
