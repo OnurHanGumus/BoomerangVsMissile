@@ -12,6 +12,7 @@ public class LevelPanelController : MonoBehaviour
 {
     #region Self Variables
     #region Public Variables
+    internal RectTransform CoinIconTransform => coinIconTransform;
     #endregion
     #region SerializeField Variables
     [SerializeField] private TextMeshProUGUI scoreText;
@@ -23,7 +24,9 @@ public class LevelPanelController : MonoBehaviour
     private Vector3 _initialScoreTextScale;
     private float _coinRollDuration;
     private int _displayedScore;
+    private int _latestCoinBalance;
     private bool _hasInitializedScore;
+    private bool _coinBalanceUpdatesDeferred;
     private Tween _coinRollTween;
     private Tween _coinIconTween;
     private Tween _scoreTextTween;
@@ -95,48 +98,76 @@ public class LevelPanelController : MonoBehaviour
 
     public void OnScoreUpdateText(ScoreTypeEnums type, int score)
     {
-        if (type.Equals(ScoreTypeEnums.Money))
+        if (type != ScoreTypeEnums.Money)
         {
-            if (!_hasInitializedScore)
-            {
-                _displayedScore = score;
-                _hasInitializedScore = true;
-                scoreText.text = score.ToString();
-                return;
-            }
-
-            if (score == _displayedScore)
-            {
-                return;
-            }
-
-            KillCoinTweens();
-
-            _coinRollTween = DOTween.To(
-                    () => _displayedScore,
-                    value =>
-                    {
-                        _displayedScore = value;
-                        scoreText.text = value.ToString();
-                    },
-                    score,
-                    _coinRollDuration)
-                .SetEase(Ease.OutCubic)
-                .SetUpdate(true);
-            _hasCoinRollTween = true;
-
-            coinIconTransform.localScale = _initialCoinIconScale;
-            _coinIconTween = coinIconTransform
-                .DOPunchScale(_initialCoinIconScale * 0.22f, 0.28f, 6, 0.8f)
-                .SetUpdate(true);
-            _hasCoinIconTween = true;
-
-            scoreText.rectTransform.localScale = _initialScoreTextScale;
-            _scoreTextTween = scoreText.rectTransform
-                .DOPunchScale(_initialScoreTextScale * 0.10f, 0.22f, 5, 0.8f)
-                .SetUpdate(true);
-            _hasScoreTextTween = true;
+            return;
         }
+
+        _latestCoinBalance = score;
+        if (!_coinBalanceUpdatesDeferred)
+        {
+            ShowCoinBalance(score);
+        }
+    }
+
+    internal void DeferCoinBalanceUpdates()
+    {
+        _coinBalanceUpdatesDeferred = true;
+        KillCoinTweens();
+    }
+
+    internal void ResumeCoinBalanceUpdates()
+    {
+        if (!_coinBalanceUpdatesDeferred)
+        {
+            return;
+        }
+
+        _coinBalanceUpdatesDeferred = false;
+        ShowCoinBalance(_latestCoinBalance);
+    }
+
+    private void ShowCoinBalance(int score)
+    {
+        if (!_hasInitializedScore)
+        {
+            _displayedScore = score;
+            _hasInitializedScore = true;
+            scoreText.text = score.ToString();
+            return;
+        }
+
+        if (score == _displayedScore)
+        {
+            return;
+        }
+
+        KillCoinTweens();
+
+        _coinRollTween = DOTween.To(
+                () => _displayedScore,
+                value =>
+                {
+                    _displayedScore = value;
+                    scoreText.text = value.ToString();
+                },
+                score,
+                _coinRollDuration)
+            .SetEase(Ease.OutCubic)
+            .SetUpdate(true);
+        _hasCoinRollTween = true;
+
+        coinIconTransform.localScale = _initialCoinIconScale;
+        _coinIconTween = coinIconTransform
+            .DOPunchScale(_initialCoinIconScale * 0.22f, 0.28f, 6, 0.8f)
+            .SetUpdate(true);
+        _hasCoinIconTween = true;
+
+        scoreText.rectTransform.localScale = _initialScoreTextScale;
+        _scoreTextTween = scoreText.rectTransform
+            .DOPunchScale(_initialScoreTextScale * 0.10f, 0.22f, 5, 0.8f)
+            .SetUpdate(true);
+        _hasScoreTextTween = true;
     }
 
     private void KillCoinTweens()

@@ -107,6 +107,21 @@ namespace Controllers.UI
             }
         }
 
+        internal float GetPopOpenEndTime(RectTransform target)
+        {
+            foreach (PopTargetConfig config in popTargets)
+            {
+                if (config.target == target)
+                {
+                    return config.openDelay + GetTargetOpenDuration(config.openDuration);
+                }
+            }
+
+            return openFadeDuration;
+        }
+
+        private float GetTargetOpenDuration(float duration) => duration > 0f ? duration : openFadeDuration;
+
         public void AnimateOpen()
         {
             KillActiveSequence();
@@ -124,7 +139,7 @@ namespace Controllers.UI
             {
                 PopTargetConfig cfg = popTargets[i];
                 float startScale = cfg.startScaleMultiplier > 0f ? cfg.startScaleMultiplier : _uiData.PopStartScaleMultiplier;
-                float duration = cfg.openDuration > 0f ? cfg.openDuration : openFadeDuration;
+                float duration = GetTargetOpenDuration(cfg.openDuration);
 
                 cfg.target.localScale = _popInitialScales[i] * startScale;
                 _activeSequence.Insert(cfg.openDelay, cfg.target.DOScale(_popInitialScales[i], duration).SetEase(cfg.openEase));
@@ -139,7 +154,7 @@ namespace Controllers.UI
             for (int i = 0; i < slideTargets.Count; i++)
             {
                 SlideTargetConfig cfg = slideTargets[i];
-                float duration = cfg.openDuration > 0f ? cfg.openDuration : openFadeDuration;
+                float duration = GetTargetOpenDuration(cfg.openDuration);
                 Vector2 restPos = _slideInitialPositions[i];
 
                 cfg.target.anchoredPosition = restPos + cfg.enterOffset;
