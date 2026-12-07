@@ -1,3 +1,4 @@
+using DG.Tweening;
 using Enums;
 using Managers;
 using Signals;
@@ -25,6 +26,12 @@ namespace Controllers.UI
         private const string QuickTapLabel = "Keep holding to start";
         private const float QuickTapDuration = 0.25f;
         private const float HintDuration = 0.9f;
+        private const float PressScale = 0.94f;
+        private const float PressDuration = 0.08f;
+        private const float ReleaseDuration = 0.14f;
+        private const float CollapseDuration = 0.12f;
+        private const float CollapsedTrackHeight = 0.16f;
+        private const float LineHoldDuration = 0.06f;
 
         private PointerEventData _heldPointer;
         private BaseInputModule _inputModule;
@@ -32,9 +39,23 @@ namespace Controllers.UI
         private double _hintUntil;
         private string _costLabel = string.Empty;
         private UISignals _uiSignals;
+        private RectTransform _prompt;
+        private RectTransform _progressTrack;
+        private Vector3 _promptRestScale;
+        private Vector3 _trackRestScale;
+        private Tween _promptTween;
+        private Sequence _confirmationSequence;
         #endregion
 
         #endregion
+
+        private void Awake()
+        {
+            _progressTrack = (RectTransform)progressBar.transform;
+            _prompt = (RectTransform)_progressTrack.parent;
+            _promptRestScale = _prompt.localScale;
+            _trackRestScale = _progressTrack.localScale;
+        }
 
         private void Start() => RefreshCost();
 
@@ -63,11 +84,12 @@ namespace Controllers.UI
                 return;
             }
 
-            ResetHold();
+            ClearHold();
             _heldPointer = eventData;
             _inputModule = eventData.currentInputModule;
             _holdStartedAt = Time.unscaledTimeAsDouble;
             progressBar.SetActive(true);
+            AnimatePrompt(_promptRestScale * PressScale, PressDuration);
             PitchSignals.Instance.onPlayPitch(PitchEnums.StartHold);
         }
 
@@ -80,7 +102,7 @@ namespace Controllers.UI
 
             bool isQuickTap = Time.unscaledTimeAsDouble - _holdStartedAt < QuickTapDuration &&
                               eventData.pointerCurrentRaycast.gameObject == gameObject;
-            ResetHold();
+            ReleaseHold();
             if (isQuickTap)
             {
                 label.text = QuickTapLabel + _costLabel;
@@ -92,7 +114,7 @@ namespace Controllers.UI
         {
             if (_heldPointer?.pointerId == eventData.pointerId)
             {
-                ResetHold();
+                ReleaseHold();
             }
         }
 
@@ -113,7 +135,7 @@ namespace Controllers.UI
                 _heldPointer.pointerCurrentRaycast.gameObject != gameObject ||
                 !IsPointerPressed(_inputModule.input, _heldPointer.pointerId))
             {
-                ResetHold();
+                ReleaseHold();
                 return;
             }
 
@@ -124,14 +146,20 @@ namespace Controllers.UI
                 return;
             }
 
+            ConfirmHold();
+        }
+
+        private void ConfirmHold()
+        {
             _heldPointer = null;
             if (uiManager.TryPlay())
             {
+                AnimateConfirmation();
                 PitchSignals.Instance.onPlayPitch(PitchEnums.StartConfirmed);
             }
             else
             {
-                ResetHold();
+                ReleaseHold();
             }
         }
 
@@ -198,6 +226,47 @@ namespace Controllers.UI
         }
 
         private void ResetHold()
+        {
+            _promptTween.Kill();
+            _confirmationSequence.Kill();
+            RestorePrompt();
+        }
+
+        private void ReleaseHold()
+        {
+            ClearHold();
+            AnimatePrompt(_promptRestScale, ReleaseDuration);
+        }
+
+        private void AnimatePrompt(Vector3 targetScale, float duration)
+        {
+            _promptTween.Kill();
+            _promptTween = _prompt.DOScale(targetScale, duration)
+                .SetEase(Ease.OutCubic)
+                .SetUpdate(true)
+                .OnKill(() => _promptTween = null);
+        }
+
+        private void AnimateConfirmation()
+        {
+            _promptTween.Kill();
+            _confirmationSequence = DOTween.Sequence()
+                .SetUpdate(true)
+                .Append(_progressTrack.DOScaleY(_trackRestScale.y * CollapsedTrackHeight, CollapseDuration)
+                    .SetEase(Ease.OutCubic))
+                .AppendInterval(LineHoldDuration)
+                .OnComplete(RestorePrompt)
+                .OnKill(() => _confirmationSequence = null);
+        }
+
+        private void RestorePrompt()
+        {
+            ClearHold();
+            _prompt.localScale = _promptRestScale;
+            _progressTrack.localScale = _trackRestScale;
+        }
+
+        private void ClearHold()
         {
             _heldPointer = null;
             _hintUntil = 0;
