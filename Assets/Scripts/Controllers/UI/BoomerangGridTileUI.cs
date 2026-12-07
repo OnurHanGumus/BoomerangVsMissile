@@ -47,6 +47,17 @@ namespace Controllers.UI
         private Action<int> _onSelectedCallback;
         private Sequence _punchSequence;
         private Tween _entranceTween;
+        private CanvasGroup _lockCanvasGroup;
+        private Transform _borderTransform;
+        private Transform _badgeTransform;
+        private Vector3 _borderScale;
+        private Vector3 _badgeScale;
+        private Tween _borderTween;
+        private Tween _badgeTween;
+        private Tween _unlockTween;
+        private bool _isOwned;
+        private bool _isEquipped;
+        private bool _hasAvailability;
         private int _priceLabelValue;
         private PriceLabel _priceLabel;
         private bool _hasPriceLabel;
@@ -59,6 +70,11 @@ namespace Controllers.UI
 
         private void Awake()
         {
+            _lockCanvasGroup = lockOverlay.AddComponent<CanvasGroup>();
+            _borderTransform = selectedBorder.transform;
+            _badgeTransform = equippedBadge.transform;
+            _borderScale = _borderTransform.localScale;
+            _badgeScale = _badgeTransform.localScale;
             tileButton.onClick.AddListener(OnTileClicked);
         }
 
@@ -75,22 +91,48 @@ namespace Controllers.UI
                 eventSystem.SetSelectedGameObject(null);
             }
             ResetMotion();
+            ResetStateMotion();
             _data = data;
             iconImage.sprite = data.Icon;
             iconImage.preserveAspect = true;
             nameText.text = data.Title;
         }
 
-        internal void SetSelected(bool isSelected)
+        internal void SetSelected(bool isSelected, bool animate = false)
         {
+            if (selectedBorder.activeSelf == isSelected)
+            {
+                return;
+            }
+
+            _borderTween.Kill();
+            _borderTransform.localScale = _borderScale;
             selectedBorder.SetActive(isSelected);
+            if (isSelected && animate)
+            {
+                _borderTween = _borderTransform.DOPunchScale(_borderScale * 0.07f, 0.2f, 2, 0.5f)
+                    .SetUpdate(true)
+                    .OnKill(() => _borderTween = null);
+            }
         }
 
-        internal void UpdateAvailability(bool isEquipped, bool isOwned, bool isLockedByLevel, int unlockLevel)
+        internal void UpdateAvailability(bool isEquipped, bool isOwned, bool isLockedByLevel, int unlockLevel,
+            bool animateChanges)
         {
-            equippedBadge.SetActive(isEquipped);
-            // Lock overlay covers unowned as well as level-locked boomerangs.
-            lockOverlay.SetActive(!isOwned);
+            bool animate = animateChanges && _hasAvailability;
+            if (!_hasAvailability || _isOwned != isOwned)
+            {
+                UpdateLockOverlay(isOwned, animate);
+            }
+
+            if (!_hasAvailability || _isEquipped != isEquipped)
+            {
+                UpdateEquippedBadge(isEquipped, animate);
+            }
+
+            _isOwned = isOwned;
+            _isEquipped = isEquipped;
+            _hasAvailability = true;
             tileBackground.color = isLockedByLevel ? lockedTileColor : isOwned ? ownedTileColor : unownedTileColor;
 
             PriceLabel label = PriceLabel.Coins;
@@ -121,6 +163,39 @@ namespace Controllers.UI
                 PriceLabel.Owned => "OWNED",
                 _ => labelValue > 0 ? labelValue.ToString() : "FREE"
             };
+        }
+
+        private void UpdateLockOverlay(bool isOwned, bool animate)
+        {
+            _unlockTween.Kill();
+            _lockCanvasGroup.alpha = 1f;
+            if (isOwned && animate)
+            {
+                _unlockTween = _lockCanvasGroup.DOFade(0f, 0.20f)
+                    .SetEase(Ease.OutQuad)
+                    .SetUpdate(true)
+                    .OnComplete(() => lockOverlay.SetActive(false))
+                    .OnKill(() => _unlockTween = null);
+                return;
+            }
+
+            // The overlay covers every unowned boomerang, including those locked by level.
+            lockOverlay.SetActive(!isOwned);
+        }
+
+        private void UpdateEquippedBadge(bool isEquipped, bool animate)
+        {
+            _badgeTween.Kill();
+            _badgeTransform.localScale = _badgeScale;
+            equippedBadge.SetActive(isEquipped);
+            if (isEquipped && animate)
+            {
+                _badgeTransform.localScale = _badgeScale * 0.78f;
+                _badgeTween = _badgeTransform.DOScale(_badgeScale, 0.22f)
+                    .SetEase(Ease.OutBack)
+                    .SetUpdate(true)
+                    .OnKill(() => _badgeTween = null);
+            }
         }
 
         internal void PlayEntrance(int index)
@@ -156,6 +231,18 @@ namespace Controllers.UI
         private void OnDisable()
         {
             ResetMotion();
+            ResetStateMotion();
+        }
+
+        private void ResetStateMotion()
+        {
+            _borderTween.Kill();
+            _badgeTween.Kill();
+            _unlockTween.Kill();
+            _borderTransform.localScale = _borderScale;
+            _badgeTransform.localScale = _badgeScale;
+            _lockCanvasGroup.alpha = 1f;
+            _hasAvailability = false;
         }
 
         private void OnDestroy()

@@ -11,6 +11,54 @@ namespace Controllers.UI
 {
     public class BoomerangStorePanelController : MonoBehaviour
     {
+        private sealed class StatRow
+        {
+            private readonly Slider _slider;
+            private readonly TextMeshProUGUI _label;
+            private readonly float _maximum;
+            private readonly string _format;
+            private float _displayedValue;
+            private Tween _numberTween;
+
+            public StatRow(Slider slider, TextMeshProUGUI label, float maximum, string format)
+            {
+                _slider = slider;
+                _label = label;
+                _maximum = maximum;
+                _format = format;
+            }
+
+            public void Show(float value, bool animate)
+            {
+                Stop();
+                float fill = Mathf.InverseLerp(0f, _maximum, value);
+                if (!animate)
+                {
+                    _slider.value = fill;
+                    ShowNumber(value);
+                    return;
+                }
+
+                _slider.DOValue(fill, StatDuration).SetEase(Ease.OutQuad).SetUpdate(true);
+                _numberTween = DOVirtual.Float(_displayedValue, value, StatDuration, ShowNumber)
+                    .SetEase(Ease.OutQuad)
+                    .SetUpdate(true)
+                    .OnKill(() => _numberTween = null);
+            }
+
+            public void Stop()
+            {
+                _slider.DOKill();
+                _numberTween.Kill();
+            }
+
+            private void ShowNumber(float value)
+            {
+                _displayedValue = value;
+                _label.SetText(_format, value);
+            }
+        }
+
         #region Self Variables
 
         #region Serialized Variables
@@ -62,7 +110,14 @@ namespace Controllers.UI
         #endregion
 
         #region Private Variables
+        private const float StatDuration = 0.30f;
+
         private BoomerangStoreGrid _grid;
+        private BoomerangStorePreview _preview;
+        private StatRow _speedStat;
+        private StatRow _returnSpeedStat;
+        private StatRow _damageStat;
+        private StatRow _sizeStat;
         private UIPanelAnimator _panelAnimator;
         private LevelSignals _levelSignals;
         private BoomerangStoreManager _store;
@@ -77,6 +132,12 @@ namespace Controllers.UI
         private void Awake()
         {
             _grid = new BoomerangStoreGrid((RectTransform)tilesContainer, tilePrefab, OnTileClicked);
+            _preview = new BoomerangStorePreview(inspectorIcon);
+            _speedStat = new StatRow(speedSlider, speedValueText, BoomerangItemData.MaxSpeed, "{0:0.0}");
+            _returnSpeedStat = new StatRow(returnSpeedSlider, returnSpeedValueText,
+                BoomerangItemData.MaxReturnSpeedMultiplier, "{0:0.0}x");
+            _damageStat = new StatRow(damageSlider, damageValueText, BoomerangItemData.MaxDamage, "{0:0} DMG");
+            _sizeStat = new StatRow(sizeSlider, sizeValueText, BoomerangItemData.MaxSizeMultiplier, "{0:0.0}x");
             _panelAnimator = GetComponentInParent<UIPanelAnimator>();
             _levelSignals = LevelSignals.Instance;
             SubscribeEvents();
@@ -132,6 +193,8 @@ namespace Controllers.UI
         {
             UnsubscribeEvents();
             _grid.Dispose();
+            _preview.Stop();
+            StopStatTweens();
             _actionPunchSequence?.Kill();
 
             if (closeButton != null)
@@ -165,6 +228,8 @@ namespace Controllers.UI
             if (panel == UIPanels.StorePanel)
             {
                 _isOpen = false;
+                _preview.Stop();
+                StopStatTweens();
             }
         }
 
@@ -196,7 +261,9 @@ namespace Controllers.UI
             _grid.SetEquipped(id);
             if (_inspectedId == id)
             {
-                InspectBoomerang(id, false);
+                var data = _store.GetBoomerangData(id);
+                var availability = _store.GetAvailability(data, _playerLevel);
+                RefreshInspectorActionButton(data, availability.IsOwned, availability.IsUnlocked);
             }
         }
 
@@ -233,7 +300,7 @@ namespace Controllers.UI
 
         public void InspectBoomerang(int id, bool animate = true)
         {
-            if (!_isOpen)
+            if (!_isOpen || (animate && id == _inspectedId))
             {
                 return;
             }
@@ -247,18 +314,9 @@ namespace Controllers.UI
             _inspectedId = id;
             var availability = _store.GetAvailability(data, _playerLevel);
 
-            // 1. Update Weapon Visuals
-            if (inspectorIcon != null && data.Icon != null)
+            if (data.Icon != null)
             {
-                inspectorIcon.sprite = data.Icon;
-                inspectorIcon.preserveAspect = true;
-
-                if (animate)
-                {
-                    inspectorIcon.transform.DOKill();
-                    inspectorIcon.transform.localScale = Vector3.one * 0.85f;
-                    inspectorIcon.transform.DOScale(Vector3.one, 0.25f).SetEase(Ease.OutBack).SetUpdate(true);
-                }
+                _preview.Show(data.Icon, animate);
             }
 
             if (inspectorTitleText != null)
@@ -284,51 +342,25 @@ namespace Controllers.UI
                 }
             }
 
-            // 2. Animate Stat Sliders
-            float speedNormalized = Mathf.InverseLerp(0, BoomerangItemData.MaxSpeed, data.Speed);
-            float returnNormalized = Mathf.InverseLerp(0, BoomerangItemData.MaxReturnSpeedMultiplier, data.ReturnSpeedMultiplier);
-            float damageNormalized = Mathf.InverseLerp(0, BoomerangItemData.MaxDamage, data.Damage);
-            float sizeNormalized = Mathf.InverseLerp(0, BoomerangItemData.MaxSizeMultiplier, data.SizeMultiplier);
-
-            float tweenDuration = animate ? 0.3f : 0f;
-
-            if (speedSlider != null)
-            {
-                speedSlider.DOKill();
-                if (animate) speedSlider.DOValue(speedNormalized, tweenDuration).SetEase(Ease.OutQuad).SetUpdate(true);
-                else speedSlider.value = speedNormalized;
-            }
-            if (speedValueText != null) speedValueText.text = $"{data.Speed:0.0}";
-
-            if (returnSpeedSlider != null)
-            {
-                returnSpeedSlider.DOKill();
-                if (animate) returnSpeedSlider.DOValue(returnNormalized, tweenDuration).SetEase(Ease.OutQuad).SetUpdate(true);
-                else returnSpeedSlider.value = returnNormalized;
-            }
-            if (returnSpeedValueText != null) returnSpeedValueText.text = $"{data.ReturnSpeedMultiplier:0.0}x";
-
-            if (damageSlider != null)
-            {
-                damageSlider.DOKill();
-                if (animate) damageSlider.DOValue(damageNormalized, tweenDuration).SetEase(Ease.OutQuad).SetUpdate(true);
-                else damageSlider.value = damageNormalized;
-            }
-            if (damageValueText != null) damageValueText.text = $"{data.Damage} DMG";
-
-            if (sizeSlider != null)
-            {
-                sizeSlider.DOKill();
-                if (animate) sizeSlider.DOValue(sizeNormalized, tweenDuration).SetEase(Ease.OutQuad).SetUpdate(true);
-                else sizeSlider.value = sizeNormalized;
-            }
-            if (sizeValueText != null) sizeValueText.text = $"{data.SizeMultiplier:0.0}x";
-
-            // 3. Update Action Button
+            UpdateStats(data, animate);
             RefreshInspectorActionButton(data, availability.IsOwned, availability.IsUnlocked);
-
-            // 4. Update Grid Tiles State
             _grid.Select(id);
+        }
+
+        private void UpdateStats(BoomerangItemData data, bool animate)
+        {
+            _speedStat.Show(data.Speed, animate);
+            _returnSpeedStat.Show(data.ReturnSpeedMultiplier, animate);
+            _damageStat.Show(data.Damage, animate);
+            _sizeStat.Show(data.SizeMultiplier, animate);
+        }
+
+        private void StopStatTweens()
+        {
+            _speedStat.Stop();
+            _returnSpeedStat.Stop();
+            _damageStat.Stop();
+            _sizeStat.Stop();
         }
 
         private void RefreshInspectorActionButton(BoomerangItemData data, bool isOwned, bool isUnlocked)

@@ -95,7 +95,7 @@ namespace Controllers.UI
             {
                 if (tile.gameObject.activeSelf && (tile.BoomerangId == previousId || tile.BoomerangId == id))
                 {
-                    tile.SetSelected(tile.BoomerangId == id);
+                    tile.SetSelected(tile.BoomerangId == id, animate: true);
                 }
             }
         }
@@ -109,7 +109,7 @@ namespace Controllers.UI
             {
                 if (tile.gameObject.activeSelf && (tile.BoomerangId == previousId || tile.BoomerangId == id))
                 {
-                    RefreshTile(tile);
+                    RefreshTile(tile, animateChanges: true);
                 }
             }
         }
@@ -126,7 +126,7 @@ namespace Controllers.UI
             {
                 if (tile.gameObject.activeSelf && tile.BoomerangId == id)
                 {
-                    RefreshTile(tile);
+                    RefreshTile(tile, animateChanges: true);
                     return;
                 }
             }
@@ -231,13 +231,13 @@ namespace Controllers.UI
             rect.anchoredPosition = new Vector2(x, -y);
         }
 
-        private void RefreshTile(BoomerangGridTileUI tile)
+        private void RefreshTile(BoomerangGridTileUI tile, bool animateChanges = false)
         {
             var availability = _store.GetAvailability(tile.BoundItem, _playerLevel);
             int id = tile.BoomerangId;
             tile.SetSelected(id == _inspectedId);
             tile.UpdateAvailability(id == _equippedId, availability.IsOwned,
-                !availability.IsUnlocked, availability.UnlockLevel);
+                !availability.IsUnlocked, availability.UnlockLevel, animateChanges);
         }
     }
 }
