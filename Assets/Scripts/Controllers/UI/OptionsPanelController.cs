@@ -69,6 +69,7 @@ public class OptionsPanelController : MonoBehaviour
     }
     public void OpenSourcesPanel()
     {
+        AudioSignals.Instance.onPlaySound(AudioSoundEnums.Click);
         UISignals.Instance.onOpenPanel?.Invoke(UIPanels.SourcesPanel);
     }
 

@@ -12705,6 +12705,9 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 96c13a427a2e0534f81327a70b7565df, type: 3}
   - {fileID: 8300000, guid: 20739e6d713805c49ac4c7f016a31632, type: 3}
   - {fileID: 8300000, guid: d5b089ec61b83324abe511b79e14fbfc, type: 3}
+  - {fileID: 8300000, guid: d7f36ad6dfe6c3e4296f0e19bedb2618, type: 3}
+  - {fileID: 8300000, guid: 7309c4c700dc62b469a478eca2b9af04, type: 3}
+  - {fileID: 8300000, guid: be17c74f79c394540b9983c7a163327e, type: 3}
 --- !u!1 &1030065190
 GameObject:
   m_ObjectHideFlags: 0
@@ -15124,6 +15127,18 @@ MonoBehaviour:
       - m_Target: {fileID: 1454551562}
         m_TargetAssemblyTypeName: AdInterstitialManager, Assembly-CSharp
         m_MethodName: ShowAd
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1014298125}
+        m_TargetAssemblyTypeName: Managers.AudioManager, Assembly-CSharp
+        m_MethodName: ButtonClickSound
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -17928,7 +17943,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   isTest: 1
-  levelsRequiredForAd: 2
+  levelsRequiredForAd: 3
 --- !u!4 &1454551563
 Transform:
   m_ObjectHideFlags: 0
@@ -20645,6 +20660,18 @@ MonoBehaviour:
       - m_Target: {fileID: 1454551562}
         m_TargetAssemblyTypeName: AdInterstitialManager, Assembly-CSharp
         m_MethodName: ShowAd
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1014298125}
+        m_TargetAssemblyTypeName: Managers.AudioManager, Assembly-CSharp
+        m_MethodName: ButtonClickSound
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}

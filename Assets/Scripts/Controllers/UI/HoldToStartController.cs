@@ -159,6 +159,8 @@ namespace Controllers.UI
             }
             else
             {
+                AudioSignals.Instance.onPlaySound(AudioSoundEnums.Declined);
+                PitchSignals.Instance.onPlayPitch(PitchEnums.Declined);
                 ReleaseHold();
             }
         }

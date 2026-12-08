@@ -552,8 +552,7 @@ namespace Controllers.UI
             _isSpinning = false;
             _isRewardPending = true;
 
-            // Victory SFX & Haptics
-            AudioSignals.Instance.onPlaySound?.Invoke(AudioSoundEnums.Win);
+            // Victory Haptics
             PitchSignals.Instance.onPlayPitch?.Invoke(PitchEnums.Win);
 
             // Record cooldown UTC timestamp
@@ -616,7 +615,7 @@ namespace Controllers.UI
                 EnergySignals.Instance.onAddEnergy?.Invoke(prize.Amount);
             }
 
-            AudioSignals.Instance.onPlaySound?.Invoke(AudioSoundEnums.Click);
+            AudioSignals.Instance.onPlaySound(AudioSoundEnums.FortuneWheelClaim);
         }
 
         public int PickWeightedSector()

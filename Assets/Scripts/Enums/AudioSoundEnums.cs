@@ -13,5 +13,8 @@ namespace Enums
         Combo,
         Pitch,
         ShieldBroke,
+        CollectCoin,
+        FortuneWheelClaim,
+        Declined,
     }
 }

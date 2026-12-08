@@ -15,7 +15,7 @@ public class AdInterstitialManager : MonoBehaviour
 
     #region Serialized Variables
     [SerializeField] private bool isTest = true;
-    [SerializeField] private int levelsRequiredForAd = 2;
+    [SerializeField] private int levelsRequiredForAd = 3;
     #endregion
 
     #region Private Variables

@@ -14,6 +14,8 @@ namespace Enums
         ShieldBroke,
         StartHold,
         StartConfirmed,
-        BoomerangCatch
+        BoomerangCatch,
+        CollectCoin,
+        Declined
     }
 }

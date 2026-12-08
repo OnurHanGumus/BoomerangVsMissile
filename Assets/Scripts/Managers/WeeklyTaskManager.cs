@@ -547,8 +547,6 @@ namespace Managers
             SaveNow();
 
             ScoreSignals.Instance.onScoreIncrease?.Invoke(ScoreTypeEnums.Money, task.Reward);
-            AudioSignals.Instance.onPlaySound?.Invoke(AudioSoundEnums.Click);
-            PitchSignals.Instance.onPlayPitch?.Invoke(PitchEnums.Win);
 
             WeeklyTaskSignals.Instance.onTaskProgressChanged?.Invoke(index);
             WeeklyTaskSignals.Instance.onWeeklyTasksRefreshed?.Invoke();
@@ -566,8 +564,6 @@ namespace Managers
 
             int reward = OnGetGrandPrizeReward();
             ScoreSignals.Instance.onScoreIncrease?.Invoke(ScoreTypeEnums.Money, reward);
-            AudioSignals.Instance.onPlaySound?.Invoke(AudioSoundEnums.Win);
-            PitchSignals.Instance.onPlayPitch?.Invoke(PitchEnums.Win);
 
             WeeklyTaskSignals.Instance.onWeeklyTasksRefreshed?.Invoke();
         }

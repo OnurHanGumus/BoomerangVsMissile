@@ -15,6 +15,7 @@ namespace Controllers.UI
         #region Self Variables
 
         #region Public Variables
+        internal const float ProgressReplayDelay = 0.12f;
         public CanvasGroup PanelCanvasGroup => canvasGroup;
         #endregion
 
@@ -50,9 +51,17 @@ namespace Controllers.UI
 
         #region Private Variables
         private readonly List<WeeklyTaskCardUI> _cards = new List<WeeklyTaskCardUI>();
+        private List<WeeklyTaskProgressData> _displayedTasks;
+        private RectTransform _cardsViewport;
+        private WeeklyPrizeEffects _grandEffects;
+        private bool _isOpen;
+        private bool _grandClaimable;
+        private bool _grandClaimed;
+        private int _grandCompletedCount;
+        private int _grandTotalCount;
+        private float _grandDisplayedProgress;
         private float _countdownTimer = 0f;
         private Tween _grandSliderTween;
-        private bool _hasGrandSliderTween;
 
         private static readonly Color LockedButtonColor = new Color(0.84f, 0.88f, 0.92f, 0.90f);
         private static readonly Color ClaimableGrandButtonColor = new Color(1f, 1f, 1f, 1f);
@@ -70,7 +79,7 @@ namespace Controllers.UI
         private void Start()
         {
             RegisterToUIPanelController();
-            RefreshAllUI();
+            RefreshAllUI(false);
         }
 
         private void Init()
@@ -78,6 +87,11 @@ namespace Controllers.UI
             LoadDefaultAssetsIfMissing();
             EnsureProceduralLayoutIfNeeded();
             BindButtons();
+
+            ScrollRect[] scrollViews = cardsContainer.GetComponentsInParent<ScrollRect>();
+            _cardsViewport = (RectTransform)(scrollViews.Length > 0 ? scrollViews[0].transform : cardsContainer);
+            _grandEffects = new WeeklyPrizeEffects((RectTransform)grandPrizeClaimButton.transform.parent,
+                grandPrizeRewardText.rectTransform, grandPrizeClaimButtonBackground.rectTransform, coinSprite);
         }
 
         private void LoadDefaultAssetsIfMissing()
@@ -138,6 +152,7 @@ namespace Controllers.UI
             }
 
             UISignals.Instance.onOpenPanel += OnOpenPanel;
+            UISignals.Instance.onClosePanel += OnClosePanel;
         }
 
         private void UnsubscribeEvents()
@@ -150,15 +165,13 @@ namespace Controllers.UI
             }
 
             UISignals.Instance.onOpenPanel -= OnOpenPanel;
+            UISignals.Instance.onClosePanel -= OnClosePanel;
         }
 
         private void OnDestroy()
         {
-            if (_hasGrandSliderTween)
-            {
-                _grandSliderTween.Kill();
-                _hasGrandSliderTween = false;
-            }
+            _grandSliderTween.Kill();
+            _grandEffects.Stop();
             UnsubscribeEvents();
         }
         #endregion
@@ -167,23 +180,49 @@ namespace Controllers.UI
         {
             if (panel == UIPanels.WeeklyTaskPanel)
             {
-                RefreshAllUI();
+                _isOpen = true;
+                RefreshAllUI(true, replayProgress: true);
                 PlayCardsStaggerEntrance();
+            }
+        }
+
+        private void OnClosePanel(UIPanels panel)
+        {
+            if (panel != UIPanels.WeeklyTaskPanel)
+            {
+                return;
+            }
+
+            _isOpen = false;
+            _grandSliderTween.Kill();
+            ShowGrandProgress(_grandCompletedCount);
+            _grandEffects.Stop();
+            foreach (WeeklyTaskCardUI card in _cards)
+            {
+                card.FinishEffects();
             }
         }
 
         private void PlayCardsStaggerEntrance()
         {
-            for (int i = 0; i < _cards.Count; i++)
+            Canvas.ForceUpdateCanvases();
+            Rect viewport = _cardsViewport.rect;
+            float delay = 0.04f;
+            foreach (WeeklyTaskCardUI card in _cards)
             {
-                Transform cardTransform = _cards[i].transform;
-                cardTransform.DOKill();
-                cardTransform.localScale = Vector3.one * 0.90f;
-                cardTransform
-                    .DOScale(Vector3.one, 0.26f)
-                    .SetDelay(0.06f + i * 0.04f)
-                    .SetEase(Ease.OutBack)
-                    .SetUpdate(true);
+                RectTransform slot = card.LayoutSlot;
+                if (!slot.gameObject.activeInHierarchy)
+                {
+                    continue;
+                }
+
+                float bottom = _cardsViewport.InverseTransformPoint(slot.TransformPoint(slot.rect.min)).y;
+                float top = _cardsViewport.InverseTransformPoint(slot.TransformPoint(slot.rect.max)).y;
+                if (top > viewport.yMin && bottom < viewport.yMax)
+                {
+                    card.PlayEntrance(delay);
+                    delay += 0.04f;
+                }
             }
         }
 
@@ -214,6 +253,14 @@ namespace Controllers.UI
 
         public void RefreshAllUI()
         {
+            if (_isOpen)
+            {
+                RefreshAllUI(true);
+            }
+        }
+
+        private void RefreshAllUI(bool animate, bool replayProgress = false)
+        {
             if (WeeklyTaskSignals.Instance == null)
             {
                 return;
@@ -239,42 +286,18 @@ namespace Controllers.UI
                 string desc = WeeklyTaskSignals.Instance.onGetTaskDescription(i);
                 if (i < _cards.Count && _cards[i] != null)
                 {
-                    _cards[i].BindData(i, task, desc);
+                    _cards[i].BindData(i, task, desc, animate, replayProgress);
                 }
             }
 
-            UpdateGrandPrizeUI(completedCount, tasks.Count);
+            bool animateGrand = animate && ReferenceEquals(_displayedTasks, tasks);
+            _displayedTasks = tasks;
+            UpdateGrandPrizeUI(completedCount, tasks.Count, animateGrand, replayProgress);
             UpdateCountdownText();
         }
 
-        private void UpdateGrandPrizeUI(int completedCount, int totalCount)
+        private void UpdateGrandPrizeUI(int completedCount, int totalCount, bool animate, bool replayProgress)
         {
-            float normalized = totalCount > 0 ? Mathf.Clamp01((float)completedCount / totalCount) : 0f;
-            if (grandPrizeProgressSlider != null)
-            {
-                if (_hasGrandSliderTween)
-                {
-                    _grandSliderTween.Kill();
-                    _hasGrandSliderTween = false;
-                }
-
-                _grandSliderTween = grandPrizeProgressSlider
-                    .DOValue(normalized, 0.25f)
-                    .SetEase(Ease.OutQuad)
-                    .SetUpdate(true);
-                _hasGrandSliderTween = true;
-            }
-
-            if (grandPrizeProgressCountText != null)
-            {
-                grandPrizeProgressCountText.text = $"{completedCount}/{totalCount}";
-            }
-
-            if (grandPrizeProgressText != null)
-            {
-                grandPrizeProgressText.text = $"GRAND PRIZE PROGRESS: {completedCount}/{totalCount}";
-            }
-
             int grandReward = WeeklyTaskSignals.Instance != null ? WeeklyTaskSignals.Instance.onGetGrandPrizeReward() : 1500;
             if (grandPrizeRewardText != null)
             {
@@ -283,6 +306,17 @@ namespace Controllers.UI
 
             bool isClaimed = WeeklyTaskSignals.Instance != null && WeeklyTaskSignals.Instance.onIsGrandPrizeClaimed();
             bool isClaimable = WeeklyTaskSignals.Instance != null && WeeklyTaskSignals.Instance.onIsGrandPrizeClaimable();
+            bool justUnlocked = animate && isClaimable && !_grandClaimable;
+            bool justClaimed = animate && isClaimed && !_grandClaimed;
+            _grandClaimable = isClaimable;
+            _grandClaimed = isClaimed;
+
+            if (replayProgress || !animate || completedCount != _grandCompletedCount || totalCount != _grandTotalCount || justUnlocked)
+            {
+                _grandCompletedCount = completedCount;
+                _grandTotalCount = totalCount;
+                AnimateGrandProgress(animate, justUnlocked, replayProgress);
+            }
 
             if (isClaimed)
             {
@@ -312,7 +346,62 @@ namespace Controllers.UI
                     grandPrizeClaimButtonBackground.sprite = grandSlateButtonSprite;
                     grandPrizeClaimButtonBackground.color = LockedButtonColor;
                 }
-                if (grandPrizeClaimButtonText != null) grandPrizeClaimButtonText.text = $"{completedCount}/{totalCount}";
+                ShowGrandClaimProgress(Mathf.FloorToInt(_grandDisplayedProgress));
+            }
+
+            if (justClaimed)
+            {
+                _grandEffects.PlayClaimed();
+            }
+        }
+
+        private void AnimateGrandProgress(bool animate, bool revealPrize, bool replayProgress)
+        {
+            _grandSliderTween.Kill();
+            if (replayProgress)
+            {
+                ShowGrandProgress(0f);
+            }
+
+            if ((!animate && !replayProgress) || Mathf.Approximately(_grandDisplayedProgress, _grandCompletedCount))
+            {
+                ShowGrandProgress(_grandCompletedCount);
+                if (revealPrize) _grandEffects.PlayUnlocked();
+                return;
+            }
+
+            _grandSliderTween = DOVirtual.Float(_grandDisplayedProgress, _grandCompletedCount, 0.25f, ShowGrandProgress)
+                .SetEase(Ease.OutQuad)
+                .SetUpdate(true)
+                .SetDelay(replayProgress ? ProgressReplayDelay : 0f)
+                .OnComplete(() =>
+                {
+                    if (revealPrize && _grandClaimable) _grandEffects.PlayUnlocked();
+                })
+                .OnKill(() => _grandSliderTween = null);
+        }
+
+        private void ShowGrandProgress(float count)
+        {
+            _grandDisplayedProgress = count;
+            int displayedCount = Mathf.FloorToInt(count);
+            grandPrizeProgressSlider.value = _grandTotalCount > 0 ? Mathf.Clamp01(count / _grandTotalCount) : 0f;
+            if (grandPrizeProgressCountText != null)
+            {
+                grandPrizeProgressCountText.SetText("{0:0}/{1:0}", displayedCount, _grandTotalCount);
+            }
+            if (grandPrizeProgressText != null)
+            {
+                grandPrizeProgressText.SetText("GRAND PRIZE PROGRESS: {0:0}/{1:0}", displayedCount, _grandTotalCount);
+            }
+            ShowGrandClaimProgress(displayedCount);
+        }
+
+        private void ShowGrandClaimProgress(int count)
+        {
+            if (!_grandClaimable && !_grandClaimed && grandPrizeClaimButtonText != null)
+            {
+                grandPrizeClaimButtonText.SetText("{0:0}/{1:0}", count, _grandTotalCount);
             }
         }
 
@@ -330,9 +419,9 @@ namespace Controllers.UI
 
         private void OnGrandPrizeClaimClicked()
         {
-            if (grandPrizeClaimButton != null)
+            if (!_grandClaimable)
             {
-                grandPrizeClaimButton.transform.localScale = Vector3.one;
+                return;
             }
 
             WeeklyTaskSignals.Instance.onClaimGrandPrize?.Invoke();
@@ -360,7 +449,11 @@ namespace Controllers.UI
                 var existing = cardsContainer.GetComponentsInChildren<WeeklyTaskCardUI>(true);
                 if (existing != null && existing.Length > 0)
                 {
-                    _cards.AddRange(existing);
+                    foreach (WeeklyTaskCardUI card in existing)
+                    {
+                        card.InitializeLayout(dialogContainer, coinSprite);
+                        _cards.Add(card);
+                    }
                 }
             }
 
@@ -375,6 +468,7 @@ namespace Controllers.UI
                 {
                     cardInstance = CreateProceduralCard(cardsContainer, _cards.Count);
                 }
+                cardInstance.InitializeLayout(dialogContainer, coinSprite);
                 _cards.Add(cardInstance);
             }
 
@@ -382,7 +476,7 @@ namespace Controllers.UI
             {
                 if (_cards[i] != null)
                 {
-                    _cards[i].gameObject.SetActive(i < targetCount);
+                    _cards[i].LayoutSlot.gameObject.SetActive(i < targetCount);
                 }
             }
         }
@@ -527,7 +621,17 @@ namespace Controllers.UI
 
             TextMeshProUGUI descTxt = CreateTMP(cardRect, "DescriptionText", "Task Description", 25, TextAlignmentOptions.Left, Color.white);
             descTxt.rectTransform.anchorMin = new Vector2(0.03f, 0.50f);
-            descTxt.rectTransform.anchorMax = new Vector2(0.70f, 0.92f);
+            descTxt.rectTransform.anchorMax = new Vector2(0.49f, 0.92f);
+
+            var coinIcon = new GameObject(WeeklyTaskCardUI.CoinIconName, typeof(RectTransform), typeof(Image))
+                .GetComponent<Image>();
+            coinIcon.rectTransform.SetParent(cardRect, false);
+            coinIcon.rectTransform.anchorMin = new Vector2(0.54f, 0.71f);
+            coinIcon.rectTransform.anchorMax = coinIcon.rectTransform.anchorMin;
+            coinIcon.rectTransform.sizeDelta = Vector2.one * 24f;
+            coinIcon.sprite = coinSprite;
+            coinIcon.preserveAspect = true;
+            coinIcon.raycastTarget = false;
 
             TextMeshProUGUI rewardTxt = CreateTMP(cardRect, "RewardAmountText", "+100", 26, TextAlignmentOptions.Right, new Color(1f, 0.86f, 0.2f, 1f));
             rewardTxt.rectTransform.anchorMin = new Vector2(0.55f, 0.50f);

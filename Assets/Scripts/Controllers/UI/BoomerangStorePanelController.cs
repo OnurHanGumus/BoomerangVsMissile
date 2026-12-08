@@ -437,7 +437,7 @@ namespace Controllers.UI
                 var data = _store.GetBoomerangData(_inspectedId);
                 actionAccepted = data.PurchaseMethod == BoomerangPurchaseMethod.RewardedAd
                     ? _store.TryUnlockBoomerangWithAd(_inspectedId)
-                    : _store.TryBuyBoomerang(_inspectedId);
+                    : RequestCoinPurchase(data);
             }
 
             if (actionAccepted)
@@ -445,6 +445,26 @@ namespace Controllers.UI
                 AudioSignals.Instance.onPlaySound?.Invoke(AudioSoundEnums.Click);
                 PitchSignals.Instance.onPlayPitch?.Invoke(PitchEnums.Click);
             }
+        }
+
+        private bool RequestCoinPurchase(BoomerangItemData data)
+        {
+            int id = data.Id;
+            if (data.Price <= 0)
+            {
+                return _store.TryBuyBoomerang(id);
+            }
+
+            if (!_store.IsBoomerangUnlocked(id) || !_store.CanAfford(id))
+            {
+                return false;
+            }
+
+            UISignals.Instance.onOpenApprovalPanel.Invoke(
+                $"Buy {data.Title} for {data.Price} coins?",
+                () => _store.TryBuyBoomerang(id),
+                null);
+            return true;
         }
 
         private void OnCloseClicked()

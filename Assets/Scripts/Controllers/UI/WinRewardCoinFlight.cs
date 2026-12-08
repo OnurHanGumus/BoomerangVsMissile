@@ -1,4 +1,6 @@
 using DG.Tweening;
+using Enums;
+using Signals;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -50,6 +52,11 @@ namespace Controllers.UI
 
             _flightSequence = DOTween.Sequence()
                 .SetUpdate(true)
+                .InsertCallback(0f, () =>
+                {
+                    AudioSignals.Instance.onPlaySound(AudioSoundEnums.CollectCoin);
+                    PitchSignals.Instance.onPlayPitch(PitchEnums.CollectCoin);
+                })
                 .OnComplete(onLanded)
                 .OnKill(() => _flightSequence = null);
             for (int i = 0; i < _coins.Length; i++)

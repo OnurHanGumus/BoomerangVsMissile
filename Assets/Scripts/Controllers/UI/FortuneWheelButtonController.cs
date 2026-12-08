@@ -25,33 +25,13 @@ namespace Controllers.UI
 
         private void Awake()
         {
-            Init();
+            _originalScale = transform.localScale;
             SubscribeEvents();
         }
 
         private void Start()
         {
             UpdateAvailabilityVisuals();
-        }
-
-        private void Init()
-        {
-            if (button == null)
-            {
-                button = GetComponent<Button>();
-                if (button == null)
-                {
-                    button = GetComponentInChildren<Button>();
-                }
-            }
-
-            if (button != null)
-            {
-                button.onClick.RemoveListener(OnButtonClicked);
-                button.onClick.AddListener(OnButtonClicked);
-            }
-
-            _originalScale = transform.localScale;
         }
 
         #region Event Subscription

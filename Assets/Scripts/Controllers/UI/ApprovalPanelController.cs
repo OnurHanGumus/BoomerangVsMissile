@@ -148,6 +148,7 @@ namespace Controllers.UI
             _onConfirmCallback = null;
             _onCancelCallback = null;
 
+            AudioSignals.Instance.onPlaySound(AudioSoundEnums.Click);
             UISignals.Instance.onClosePanel?.Invoke(UIPanels.ApprovalPanel);
             confirmAction?.Invoke();
         }
@@ -164,6 +165,7 @@ namespace Controllers.UI
             _onConfirmCallback = null;
             _onCancelCallback = null;
 
+            AudioSignals.Instance.onPlaySound(AudioSoundEnums.Click);
             UISignals.Instance.onClosePanel?.Invoke(UIPanels.ApprovalPanel);
             cancelAction?.Invoke();
         }

@@ -223,7 +223,6 @@ namespace Managers
             if (_currentEnergy < cost)
             {
                 EnergySignals.Instance.onInsufficientEnergy?.Invoke();
-                PitchSignals.Instance.onPlayPitch?.Invoke(PitchEnums.Lose);
 
                 int currentMoney = ScoreSignals.Instance != null ? ScoreSignals.Instance.onGetMoney() : 0;
 
