@@ -17,7 +17,7 @@ MonoBehaviour:
     Title: Watermelon Slice
     Description: A juicy red crescent with black seeds and a green rind. Seed-spitting
       contests were only the beginning.
-    Price: 3200
+    Price: 7000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 63d7a6d8464748cc904b31e4daaab5b0, type: 3}
     Prefab: {fileID: 4854504472436649425, guid: 6de73dc5beeb12748acf5dd77afeec6c, type: 3}

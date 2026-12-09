@@ -17,7 +17,7 @@ MonoBehaviour:
     Title: Jester Harlequin
     Description: Purple and teal diamonds, fluffy white pom-poms, and a bigger silhouette
       than the starter. Cue the jester.
-    Price: 2400
+    Price: 5000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 0b2bedd666dd41caa37c90c229845546, type: 3}
     Prefab: {fileID: 8843577879326605083, guid: 819f3fb2e06dde34fa6f1bc931173634, type: 3}
