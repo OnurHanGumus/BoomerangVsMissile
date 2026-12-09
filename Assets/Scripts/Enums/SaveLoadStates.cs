@@ -19,5 +19,6 @@ namespace Enums
         DailyWheelLastSpinTicks,
         MusicVolume,
         LastRewardedClearLevel,
+        WinsSinceRewardOffer,
     }
 }

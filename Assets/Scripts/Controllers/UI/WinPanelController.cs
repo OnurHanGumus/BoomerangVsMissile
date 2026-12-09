@@ -223,13 +223,14 @@ namespace Controllers.UI
             }
 
             int offerTotal = ScoreSignals.Instance.onGetLevelRewardBoostTotal();
-            bool canWatchAd = offerTotal > 0 && AdSignals.Instance.onIsRewardedAdReady();
-            rewardAdButton.interactable = canWatchAd;
-            rewardAdButton.gameObject.SetActive(canWatchAd || _boostedRewardTotal > 0);
+            bool hasOffer = offerTotal > 0;
+            rewardAdButton.interactable = hasOffer;
+            rewardAdButton.gameObject.SetActive(hasOffer || _boostedRewardTotal > 0);
 
-            if (canWatchAd)
+            if (hasOffer)
             {
-                rewardAdLabel.text = $"WATCH AD  <b>x{offerTotal / _lastRewardAmount} COINS</b>";
+                string action = AdSignals.Instance.onIsRewardedAdReady() ? "WATCH AD" : "LOAD AD";
+                rewardAdLabel.text = $"{action}  <b>x{offerTotal / _lastRewardAmount} COINS</b>";
             }
             else if (_boostedRewardTotal > 0)
             {

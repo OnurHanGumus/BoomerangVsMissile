@@ -18,7 +18,4 @@ MonoBehaviour:
     EnergyCostPerStart: 1
     RegenCooldownSeconds: 600
     IsTutorialFree: 1
-    EnableCoinRefillPrompt: 1
-    CoinRefillCost: 100
-    EnableRewardedAdCoinPrompt: 1
-    RewardedAdCoinAmount: 100
+    EnableRewardedAdRefillPrompt: 1

@@ -1,7 +1,6 @@
 using System;
 using Data.UnityObject;
 using Data.ValueObject;
-using DG.Tweening;
 using Enums;
 using Signals;
 using UnityEngine;
@@ -224,18 +223,12 @@ namespace Managers
             {
                 EnergySignals.Instance.onInsufficientEnergy?.Invoke();
 
-                int currentMoney = ScoreSignals.Instance != null ? ScoreSignals.Instance.onGetMoney() : 0;
-
-                if (_data.EnableCoinRefillPrompt &&
-                    _data.CoinRefillCost > 0 &&
-                    currentMoney >= _data.CoinRefillCost)
+                if (_data.EnableRewardedAdRefillPrompt)
                 {
-                    PromptCoinRefill();
-                }
-                else if (_data.EnableRewardedAdCoinPrompt &&
-                         _data.RewardedAdCoinAmount > 0)
-                {
-                    PromptRewardedAdForCoins();
+                    UISignals.Instance.onOpenApprovalPanel(
+                        "Out of Energy!\nWatch 1 ad for +1 Energy?",
+                        ShowEnergyRefillAd,
+                        null);
                 }
 
                 return false;
@@ -256,74 +249,16 @@ namespace Managers
             return true;
         }
 
-        private void PromptCoinRefill()
+        private void ShowEnergyRefillAd()
         {
-            if (UISignals.Instance != null)
-            {
-                UISignals.Instance.onOpenApprovalPanel?.Invoke(
-                    $"Out of Energy!\nBuy +1 Energy for {_data.CoinRefillCost} Coins?",
-                    OnConfirmCoinRefill,
-                    null);
-            }
+            AdSignals.Instance.onShowRewardedAd(GrantEnergyRefill, null);
         }
 
-        private void PromptRewardedAdForCoins()
+        private void GrantEnergyRefill()
         {
-            if (UISignals.Instance != null)
-            {
-                UISignals.Instance.onOpenApprovalPanel?.Invoke(
-                    $"Out of Energy & Not Enough Coins!\nWatch an ad to get +{_data.RewardedAdCoinAmount} Coins?",
-                    OnConfirmWatchAdForCoins,
-                    null);
-            }
-        }
-
-        private void OnConfirmWatchAdForCoins()
-        {
-            AudioSignals.Instance.onPlaySound?.Invoke(AudioSoundEnums.Click);
-
-            if (AdSignals.Instance != null)
-            {
-                AdSignals.Instance.onShowRewardedAd?.Invoke(OnRewardedAdCompleted, null);
-            }
-        }
-
-        private void OnRewardedAdCompleted()
-        {
-            int rewardAmount = Mathf.Max(1, _data.RewardedAdCoinAmount);
-            if (ScoreSignals.Instance != null)
-            {
-                ScoreSignals.Instance.onScoreIncrease?.Invoke(ScoreTypeEnums.Money, rewardAmount);
-            }
-
+            OnAddEnergy(1);
             AudioSignals.Instance.onPlaySound?.Invoke(AudioSoundEnums.Win);
             PitchSignals.Instance.onPlayPitch?.Invoke(PitchEnums.Win);
-
-            Debug.Log($"[EnergyManager] Rewarded ad completed. Added {rewardAmount} Coins. Current balance: {ScoreSignals.Instance?.onGetMoney()} Coins.");
-
-            // Immediately re-open "Buy +1 Energy for 100 Coins?" prompt after ad closes
-            if (_data.EnableCoinRefillPrompt &&
-                _data.CoinRefillCost > 0 &&
-                ScoreSignals.Instance != null &&
-                ScoreSignals.Instance.onGetMoney() >= _data.CoinRefillCost)
-            {
-                DOVirtual.DelayedCall(0.12f, PromptCoinRefill, true);
-            }
-        }
-
-        private void OnConfirmCoinRefill()
-        {
-            if (ScoreSignals.Instance == null || ScoreSignals.Instance.onGetMoney() < _data.CoinRefillCost)
-            {
-                Debug.LogWarning("[EnergyManager] Cannot confirm coin refill: Insufficient money.");
-                return;
-            }
-
-            ScoreSignals.Instance.onScoreDecrease?.Invoke(ScoreTypeEnums.Money, _data.CoinRefillCost);
-            AudioSignals.Instance.onPlaySound?.Invoke(AudioSoundEnums.Click);
-
-            Debug.Log("[EnergyManager] Coin refill confirmed. Adding +1 Energy.");
-            OnAddEnergy(1);
         }
 
         private void OnAddEnergy(int amount)

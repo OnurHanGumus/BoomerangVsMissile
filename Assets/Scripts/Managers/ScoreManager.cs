@@ -38,7 +38,8 @@ namespace Managers
         private int _money;
         private int _lastLevelReward;
         private int _rewardOfferLevelId = -1;
-        private int _lastRewardedClearLevelId;
+        private int _winsSinceRewardOffer;
+        private int RewardOfferInterval => Mathf.Max(2, _levelRewardData.RewardedAdClearInterval);
         #endregion
 
         #endregion
@@ -57,8 +58,16 @@ namespace Managers
         {
             _levelRewardData = GetLevelRewardData();
             Money = SaveSignals.Instance.onGetScore(SaveLoadStates.Money, SaveFiles.SaveFile);
-            _lastRewardedClearLevelId = SaveSignals.Instance.onGetIntWithDefault(
+        }
+
+        private void Start()
+        {
+            // Older saves scheduled offers by first clears. Carry that progress into the win counter.
+            int lastClaimedLevel = SaveSignals.Instance.onGetIntWithDefault(
                 SaveLoadStates.LastRewardedClearLevel, -1, SaveFiles.SaveFile);
+            int previousWins = Mathf.Max(LevelSignals.Instance.onGetMaxReachedLevelId(), lastClaimedLevel + 1);
+            _winsSinceRewardOffer = SaveSignals.Instance.onGetIntWithDefault(
+                SaveLoadStates.WinsSinceRewardOffer, previousWins, SaveFiles.SaveFile) % RewardOfferInterval;
         }
 
         private LevelRewardData GetLevelRewardData() => Resources.Load<CD_LevelReward>("Data/CD_LevelReward").Data;
@@ -102,18 +111,16 @@ namespace Managers
         {
             int currentLevel = LevelSignals.Instance.onGetLevelId();
             _lastLevelReward = _levelRewardData.GetRewardForLevel(currentLevel);
-            int offerInterval = Mathf.Max(2, _levelRewardData.RewardedAdClearInterval);
-            bool isFirstClear = currentLevel == LevelSignals.Instance.onGetMaxReachedLevelId();
-            _rewardOfferLevelId = isFirstClear && currentLevel % offerInterval == offerInterval - 1
-                ? currentLevel
-                : -1;
+            _winsSinceRewardOffer = (_winsSinceRewardOffer + 1) % RewardOfferInterval;
+            SaveSignals.Instance.onSave(_winsSinceRewardOffer, SaveLoadStates.WinsSinceRewardOffer, SaveFiles.SaveFile);
+            _rewardOfferLevelId = _winsSinceRewardOffer == 0 ? currentLevel : -1;
             OnScoreIncrease(ScoreTypeEnums.Money, _lastLevelReward);
             ScoreSignals.Instance.onLevelRewardGranted(_lastLevelReward);
         }
 
         private int GetLevelRewardBoostTotal()
         {
-            if (_rewardOfferLevelId <= _lastRewardedClearLevelId || _lastLevelReward <= 0)
+            if (_rewardOfferLevelId < 0 || _lastLevelReward <= 0)
             {
                 return 0;
             }
@@ -133,7 +140,7 @@ namespace Managers
 
             int newBalance = Money + (total - _lastLevelReward);
             SaveSignals.Instance.onSaveLevelRewardBoost(_rewardOfferLevelId, newBalance);
-            _lastRewardedClearLevelId = _rewardOfferLevelId;
+            _rewardOfferLevelId = -1;
             Money = newBalance;
             ScoreSignals.Instance.onLevelRewardBoostClaimed();
             return total;

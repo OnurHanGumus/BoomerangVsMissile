@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using UnityEngine.Serialization;
 
 namespace Data.ValueObject
 {
@@ -20,13 +21,9 @@ namespace Data.ValueObject
         [Tooltip("If true, Level 0 (first-time tutorial) does not consume energy.")]
         public bool IsTutorialFree = true;
 
-        [Tooltip("If true, offers +1 Energy refill for coins via ApprovalPanel when at 0 energy and player can afford it.")]
-        public bool EnableCoinRefillPrompt = true;
-        public int CoinRefillCost = 100;
-
         [Header("Rewarded Ad Refill")]
-        [Tooltip("If true, offers watching a rewarded ad for coins via ApprovalPanel when at 0 energy and player cannot afford coin refill.")]
-        public bool EnableRewardedAdCoinPrompt = true;
-        public int RewardedAdCoinAmount = 100;
+        [Tooltip("Offer +1 Energy for watching one rewarded ad when the player has too little energy to start.")]
+        [FormerlySerializedAs("EnableRewardedAdCoinPrompt")]
+        public bool EnableRewardedAdRefillPrompt = true;
     }
 }
