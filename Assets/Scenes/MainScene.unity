@@ -4502,6 +4502,14 @@ MonoBehaviour:
     openEase: 27
     closeEase: 5
     shakeOnOpen: 0
+  - target: {fileID: 1804202402}
+    enterOffset: {x: 0, y: -120}
+    exitOffset: {x: 0, y: -90}
+    openDelay: 0.22
+    openDuration: 0.32
+    openEase: 27
+    closeEase: 5
+    shakeOnOpen: 0
 --- !u!1 &346249253
 GameObject:
   m_ObjectHideFlags: 0
@@ -16008,8 +16016,8 @@ RectTransform:
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 875036394}
-  - {fileID: 1282416138}
   - {fileID: 1662286824}
+  - {fileID: 1282416138}
   m_Father: {fileID: 1872312309}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
