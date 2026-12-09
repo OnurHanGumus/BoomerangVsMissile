@@ -75,6 +75,7 @@ namespace Controllers.UI
             _badgeTransform = equippedBadge.transform;
             _borderScale = _borderTransform.localScale;
             _badgeScale = _badgeTransform.localScale;
+            ButtonClickHaptics.Bind(tileButton);
             tileButton.onClick.AddListener(OnTileClicked);
         }
 

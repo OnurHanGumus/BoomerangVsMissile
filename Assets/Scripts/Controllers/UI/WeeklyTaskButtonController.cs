@@ -110,7 +110,6 @@ namespace Controllers.UI
         public void OnButtonClicked()
         {
             AudioSignals.Instance.onPlaySound?.Invoke(AudioSoundEnums.Click);
-            PitchSignals.Instance.onPlayPitch?.Invoke(PitchEnums.Click);
 
             UISignals.Instance.onOpenPanel?.Invoke(UIPanels.WeeklyTaskPanel);
             UISignals.Instance.onClosePanel?.Invoke(UIPanels.StartPanel);

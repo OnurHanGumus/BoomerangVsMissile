@@ -230,7 +230,6 @@ namespace Controllers.UI
             }
 
             AudioSignals.Instance.onPlaySound(AudioSoundEnums.Click);
-            PitchSignals.Instance.onPlayPitch(PitchEnums.Click);
 
             _tileMotion.Kill(complete: true);
             ShowPage(_currentPageIndex + direction, false);
@@ -262,7 +261,6 @@ namespace Controllers.UI
         private void OnLevelSelected(int levelIndex)
         {
             AudioSignals.Instance.onPlaySound(AudioSoundEnums.Click);
-            PitchSignals.Instance.onPlayPitch(PitchEnums.Click);
 
             LevelSignals.Instance.onPreviousLevelOpened(levelIndex);
             UISignals.Instance.onClosePanel(UIPanels.LevelSelectionPanel);
@@ -272,7 +270,6 @@ namespace Controllers.UI
         private void OnCloseButtonClicked()
         {
             AudioSignals.Instance.onPlaySound(AudioSoundEnums.Click);
-            PitchSignals.Instance.onPlayPitch(PitchEnums.Click);
 
             UISignals.Instance.onClosePanel(UIPanels.LevelSelectionPanel);
             UISignals.Instance.onOpenPanel(UIPanels.StartPanel);

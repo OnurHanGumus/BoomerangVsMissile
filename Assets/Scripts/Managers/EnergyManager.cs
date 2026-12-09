@@ -281,7 +281,6 @@ namespace Managers
         private void OnConfirmWatchAdForCoins()
         {
             AudioSignals.Instance.onPlaySound?.Invoke(AudioSoundEnums.Click);
-            PitchSignals.Instance.onPlayPitch?.Invoke(PitchEnums.Click);
 
             if (AdSignals.Instance != null)
             {
@@ -322,7 +321,6 @@ namespace Managers
 
             ScoreSignals.Instance.onScoreDecrease?.Invoke(ScoreTypeEnums.Money, _data.CoinRefillCost);
             AudioSignals.Instance.onPlaySound?.Invoke(AudioSoundEnums.Click);
-            PitchSignals.Instance.onPlayPitch?.Invoke(PitchEnums.Click);
 
             Debug.Log("[EnergyManager] Coin refill confirmed. Adding +1 Energy.");
             OnAddEnergy(1);

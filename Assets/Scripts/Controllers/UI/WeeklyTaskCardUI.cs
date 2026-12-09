@@ -74,6 +74,7 @@ namespace Controllers.UI
         {
             if (claimButton != null)
             {
+                ButtonClickHaptics.Bind(claimButton);
                 claimButton.onClick.RemoveListener(OnClaimClicked);
                 claimButton.onClick.AddListener(OnClaimClicked);
                 _claimButtonBound = true;

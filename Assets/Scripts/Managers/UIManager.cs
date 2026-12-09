@@ -2,6 +2,7 @@ using Controllers;
 using Enums;
 using Signals;
 using UnityEngine;
+using UnityEngine.UI;
 using Data.UnityObject;
 using Data.ValueObject;
 
@@ -45,6 +46,11 @@ namespace Managers
 
         private void Init()
         {
+            foreach (Button button in GetComponentsInChildren<Button>(true))
+            {
+                ButtonClickHaptics.Bind(button);
+            }
+
             _data = GetData();
             if (chargeSliderController == null)
             {

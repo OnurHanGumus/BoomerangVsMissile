@@ -40,7 +40,6 @@ namespace Controllers.UI
         public void OnButtonClicked()
         {
             AudioSignals.Instance.onPlaySound(AudioSoundEnums.Click);
-            PitchSignals.Instance.onPlayPitch(PitchEnums.Click);
 
             UISignals.Instance.onOpenPanel(UIPanels.LevelSelectionPanel);
             UISignals.Instance.onClosePanel(UIPanels.StartPanel);

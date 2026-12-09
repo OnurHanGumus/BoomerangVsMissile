@@ -65,6 +65,7 @@ namespace Controllers.UI
             rectTransform.offsetMax = Vector2.zero;
 
             _onClicked = onClicked;
+            ButtonClickHaptics.Bind(button);
             button.onClick.RemoveListener(HandleClick);
             button.onClick.AddListener(HandleClick);
         }

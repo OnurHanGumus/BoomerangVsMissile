@@ -116,12 +116,14 @@ namespace Controllers.UI
         {
             if (closeButton != null)
             {
+                ButtonClickHaptics.Bind(closeButton);
                 closeButton.onClick.RemoveListener(OnCloseButtonClicked);
                 closeButton.onClick.AddListener(OnCloseButtonClicked);
             }
 
             if (grandPrizeClaimButton != null)
             {
+                ButtonClickHaptics.Bind(grandPrizeClaimButton);
                 grandPrizeClaimButton.onClick.RemoveListener(OnGrandPrizeClaimClicked);
                 grandPrizeClaimButton.onClick.AddListener(OnGrandPrizeClaimClicked);
             }
@@ -430,7 +432,6 @@ namespace Controllers.UI
         private void OnCloseButtonClicked()
         {
             AudioSignals.Instance.onPlaySound?.Invoke(AudioSoundEnums.Click);
-            PitchSignals.Instance.onPlayPitch?.Invoke(PitchEnums.Click);
 
             UISignals.Instance.onClosePanel?.Invoke(UIPanels.WeeklyTaskPanel);
             UISignals.Instance.onOpenPanel?.Invoke(UIPanels.StartPanel);

@@ -147,13 +147,11 @@ namespace Controllers.UI
         {
             if (closeButton != null)
             {
-                closeButton.onClick.RemoveAllListeners();
                 closeButton.onClick.AddListener(OnCloseClicked);
             }
 
             if (actionButton != null)
             {
-                actionButton.onClick.RemoveAllListeners();
                 actionButton.onClick.AddListener(OnActionClicked);
             }
         }
@@ -199,12 +197,12 @@ namespace Controllers.UI
 
             if (closeButton != null)
             {
-                closeButton.onClick.RemoveAllListeners();
+                closeButton.onClick.RemoveListener(OnCloseClicked);
             }
 
             if (actionButton != null)
             {
-                actionButton.onClick.RemoveAllListeners();
+                actionButton.onClick.RemoveListener(OnActionClicked);
             }
         }
         #endregion
@@ -293,7 +291,6 @@ namespace Controllers.UI
         private void OnTileClicked(int id)
         {
             AudioSignals.Instance.onPlaySound?.Invoke(AudioSoundEnums.Click);
-            PitchSignals.Instance.onPlayPitch?.Invoke(PitchEnums.Click);
 
             InspectBoomerang(id, true);
         }
@@ -443,7 +440,6 @@ namespace Controllers.UI
             if (actionAccepted)
             {
                 AudioSignals.Instance.onPlaySound?.Invoke(AudioSoundEnums.Click);
-                PitchSignals.Instance.onPlayPitch?.Invoke(PitchEnums.Click);
             }
         }
 
@@ -470,7 +466,6 @@ namespace Controllers.UI
         private void OnCloseClicked()
         {
             AudioSignals.Instance.onPlaySound?.Invoke(AudioSoundEnums.Click);
-            PitchSignals.Instance.onPlayPitch?.Invoke(PitchEnums.Click);
 
             UISignals.Instance.onClosePanel?.Invoke(UIPanels.StorePanel);
             UISignals.Instance.onOpenPanel?.Invoke(UIPanels.StartPanel);

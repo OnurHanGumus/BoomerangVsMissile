@@ -161,12 +161,14 @@ namespace Controllers.UI
         {
             if (spinButton != null)
             {
+                ButtonClickHaptics.Bind(spinButton);
                 spinButton.onClick.RemoveListener(OnSpinButtonClicked);
                 spinButton.onClick.AddListener(OnSpinButtonClicked);
             }
 
             if (closeButton != null)
             {
+                ButtonClickHaptics.Bind(closeButton);
                 closeButton.onClick.RemoveListener(OnCloseButtonClicked);
                 closeButton.onClick.AddListener(OnCloseButtonClicked);
             }
