@@ -334,6 +334,7 @@ namespace Managers
 
             // Automatically equip purchased boomerang
             SelectBoomerang(id);
+            BoomerangSignals.Instance.onBoomerangAcquired.Invoke(id);
 
             return true;
         }
@@ -356,13 +357,13 @@ namespace Managers
 
         private void CompleteAdUnlock(int id, bool rewardEarned)
         {
-            if (rewardEarned && !IsOwned(id))
-            {
-                TryGrantOwnership(id);
-            }
-
+            bool acquired = rewardEarned && !IsOwned(id) && TryGrantOwnership(id);
             _isAdUnlockPending = false;
             BoomerangSignals.Instance.onBoomerangAdUnlockStateChanged.Invoke(id);
+            if (acquired)
+            {
+                BoomerangSignals.Instance.onBoomerangAcquired.Invoke(id);
+            }
         }
 
         private bool TryGrantOwnership(int id)

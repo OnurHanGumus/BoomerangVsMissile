@@ -124,6 +124,7 @@ namespace Managers
             _mappingLookup.TryAdd(PitchEnums.BoomerangCatch, new PitchPresetMapping(PitchEnums.BoomerangCatch, RichtapPreset.RT_CLICK, 80));
             _mappingLookup.TryAdd(PitchEnums.CollectCoin, new PitchPresetMapping(PitchEnums.CollectCoin, RichtapPreset.RT_COIN_DROP, 220));
             _mappingLookup.TryAdd(PitchEnums.Declined, new PitchPresetMapping(PitchEnums.Declined, RichtapPreset.RT_REJECT, 220));
+            _mappingLookup.TryAdd(PitchEnums.BoomerangUnlock, new PitchPresetMapping(PitchEnums.BoomerangUnlock, RichtapPreset.RT_SUCCESS, 225));
         }
 
         private void EnsureRichtapInitialized()

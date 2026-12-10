@@ -160,6 +160,7 @@ namespace Controllers.UI
         private void SubscribeEvents()
         {
             BoomerangSignals.Instance.onSelectBoomerang += OnBoomerangSelected;
+            BoomerangSignals.Instance.onBoomerangAcquired += OnBoomerangAcquired;
             BoomerangSignals.Instance.onBoomerangAdUnlockStateChanged += OnBoomerangAdUnlockStateChanged;
             _levelSignals.onLevelLoaded += OnLevelLoaded;
             UISignals.Instance.onOpenPanel += OnOpenPanel;
@@ -173,6 +174,7 @@ namespace Controllers.UI
             if (BoomerangSignals.Instance != null)
             {
                 BoomerangSignals.Instance.onSelectBoomerang -= OnBoomerangSelected;
+                BoomerangSignals.Instance.onBoomerangAcquired -= OnBoomerangAcquired;
                 BoomerangSignals.Instance.onBoomerangAdUnlockStateChanged -= OnBoomerangAdUnlockStateChanged;
             }
 
@@ -263,6 +265,27 @@ namespace Controllers.UI
                 var availability = _store.GetAvailability(data, _playerLevel);
                 RefreshInspectorActionButton(data, availability.IsOwned, availability.IsUnlocked);
             }
+        }
+
+        private void OnBoomerangAcquired(int id)
+        {
+            if (!_isOpen)
+            {
+                return;
+            }
+
+            if (_inspectedId != id)
+            {
+                InspectBoomerang(id, false);
+            }
+
+            _preview.Celebrate(PlayUnlockFeedback);
+        }
+
+        private static void PlayUnlockFeedback()
+        {
+            AudioSignals.Instance.onPlaySound(AudioSoundEnums.BoomerangUnlock);
+            PitchSignals.Instance.onPlayPitch(PitchEnums.BoomerangUnlock);
         }
 
         private void OnMoneyChanged(ScoreTypeEnums type, int amount)

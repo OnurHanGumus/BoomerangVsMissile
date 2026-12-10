@@ -17,6 +17,7 @@ namespace Signals
         public UnityAction<int> onSelectBoomerang = delegate { }; 
         public UnityAction<float, float, float, float> onSetChargedArc = delegate { }; 
         public UnityAction onBoomerangStatsChanged = delegate { };
+        public UnityAction<int> onBoomerangAcquired = delegate { };
         public UnityAction<int> onBoomerangAdUnlockStateChanged = delegate { };
         public UnityAction onEmergencyRecall = delegate { };
         public UnityAction onPlayerTouchedBoomerang = delegate { };

@@ -16,6 +16,7 @@ namespace Enums
         StartConfirmed,
         BoomerangCatch,
         CollectCoin,
-        Declined
+        Declined,
+        BoomerangUnlock
     }
 }

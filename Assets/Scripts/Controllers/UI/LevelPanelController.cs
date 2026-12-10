@@ -23,6 +23,7 @@ public class LevelPanelController : MonoBehaviour
     private Vector3 _initialCoinIconScale;
     private Vector3 _initialScoreTextScale;
     private float _coinRollDuration;
+    private const float SpendTickInterval = 0.09f;
     private int _displayedScore;
     private int _latestCoinBalance;
     private bool _hasInitializedScore;
@@ -139,15 +140,24 @@ public class LevelPanelController : MonoBehaviour
 
         if (score == _displayedScore)
         {
+            KillCoinTweens();
             return;
         }
 
         KillCoinTweens();
 
+        float nextTickTime = Time.unscaledTime;
+        float tickPitch = 1.1f;
         _coinRollTween = DOTween.To(
                 () => _displayedScore,
                 value =>
                 {
+                    if (value < _displayedScore && Time.unscaledTime >= nextTickTime)
+                    {
+                        AudioSignals.Instance.onPlaySoundWithPitch(AudioSoundEnums.CoinSpendTick, tickPitch);
+                        nextTickTime = Time.unscaledTime + SpendTickInterval;
+                        tickPitch = Mathf.Max(0.8f, tickPitch - 0.1f);
+                    }
                     _displayedScore = value;
                     scoreText.text = value.ToString();
                 },

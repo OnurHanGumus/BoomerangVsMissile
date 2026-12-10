@@ -16,5 +16,7 @@ namespace Enums
         CollectCoin,
         FortuneWheelClaim,
         Declined,
+        BoomerangUnlock,
+        CoinSpendTick,
     }
 }
