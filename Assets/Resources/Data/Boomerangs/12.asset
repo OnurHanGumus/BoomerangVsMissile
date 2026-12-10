@@ -17,7 +17,7 @@ MonoBehaviour:
     Title: Morpho Butterfly
     Description: Blue-violet wings with black veins and spotted tips. This butterfly
       has a sudden change of plans on the way back.
-    Price: 15000
+    Price: 20000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: ab2ddbb0f38b4196afcbb7456f5e36bf, type: 3}
     Prefab: {fileID: 329249228232100510, guid: 0e323c1903700b74197f7a1b58c55fa5, type: 3}

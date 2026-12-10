@@ -17,7 +17,7 @@ MonoBehaviour:
     Title: Toy Brick Boomerang
     Description: Blue studs, a red stripe, and white brick cuffs. Built by someone
       banned from the living room carpet.
-    Price: 13000
+    Price: 14000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 5f291b63dd734ddbb8272e57167f7f0e, type: 3}
     Prefab: {fileID: 3721344381205274871, guid: 9409cf19b6133ad47b55dbcbf39b57cd, type: 3}
