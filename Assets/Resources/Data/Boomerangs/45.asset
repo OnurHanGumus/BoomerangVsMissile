@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 11
     Title: Cyberpunk Neon Boomerang
-    Description: A black wing traced in hot pink and cyan. Its return multiplier
-      is the highest in its tier.
+    Description: It comes back so fast it gets two speeding tickets on the same street.
     Price: 55000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: a6b61211e5a94f858cfe61856f34cf0e, type: 3}

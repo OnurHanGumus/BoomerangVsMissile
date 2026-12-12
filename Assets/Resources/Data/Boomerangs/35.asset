@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 40
     Title: Samurai Katana Twin
-    Description: Two curved steel blades hang from a crimson guard. The blade smith
-      only had to wrap one handle.
+    Description: The master spent a lifetime perfecting the throw. His apprentice is still working on the catch.
     Price: 48000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 08bd17ebfd2e4d89a0ad9dceacb620b2, type: 3}

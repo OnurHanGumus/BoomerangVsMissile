@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 57
     Title: Obsidian Horned Gargoyle
-    Description: Charcoal wings, curled horns, and crimson seams. The cathedral has
-      one conspicuously empty ledge.
+    Description: The cathedral has one conspicuously empty ledge.
     Price: 58000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 3131e9d47b184c6ba9063f47187de961, type: 3}

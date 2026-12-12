@@ -15,9 +15,8 @@ MonoBehaviour:
   Data:
     Id: 51
     Title: Cyber Equalizer Audio
-    Description: A neon equalizer glows in the middle of a ribbed black shell. The
-      world's least practical soundbar.
-    Price: 28000
+    Description: Drop the beat. Catch it on the way back.
+    Price: 60000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: f4682357c6be43fe9c3c1ec16d1437af, type: 3}
     Prefab: {fileID: 7350487170202982118, guid: 99f180ef7a14e154998f327087217d19, type: 3}

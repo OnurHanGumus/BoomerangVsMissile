@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 15
     Title: Zombie Toxic Bone
-    Description: A pale fossil wrapped in dark bandages and green sludge. The museum
-      has moved it to the lost and found.
+    Description: The dog buried it three times. It keeps digging itself up.
     Price: 58000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: ce16c1d8d6d2456b8acd5933292800b0, type: 3}

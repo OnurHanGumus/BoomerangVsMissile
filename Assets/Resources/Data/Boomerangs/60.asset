@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 63
     Title: Brass Compass Rose
-    Description: A brass compass rose with a ruby-red center. The needle always seems
-      to point back to your hand.
+    Description: The needle always seems to point back to your hand.
     Price: 60000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 7148885df2fd89a43968924edd0e9b55, type: 3}

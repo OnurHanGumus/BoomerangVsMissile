@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 67
     Title: Cast-Iron Frying Pan
-    Description: A cast-iron skillet with a loop handle. It hits hard, and
-      breakfast is served with a clang.
+    Description: Breakfast is served with a side of dents.
     Price: 107000
     PurchaseMethod: 1
     Icon: {fileID: 21300000, guid: 049cda43ac3c151479671991a552caa8, type: 3}

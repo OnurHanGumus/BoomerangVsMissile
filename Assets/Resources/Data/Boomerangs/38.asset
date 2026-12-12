@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 50
     Title: Crab Pincer Claws
-    Description: Twin orange pincers peek out from a blue-green shell. That heavy
-      hit is one heck of a pinch.
+    Description: The crab calls it a little pinch. The missiles disagree.
     Price: 49000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 001e715d787440df8374af356f20fb76, type: 3}

@@ -15,9 +15,9 @@ MonoBehaviour:
   Data:
     Id: 53
     Title: Ocean Dolphin Glider
-    Description: Ocean-blue wings with white edges, shaped like a dolphin mid-leap.
-      It looks happiest on the way back.
-    Price: 28000
+    Description: It learned the trick in an afternoon. Now it expects a fish after
+      every catch.
+    Price: 60000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 885631c4ab04402b99848b875874b76b, type: 3}
     Prefab: {fileID: 4911948275064293748, guid: eb6ee5bb5454d0342a1f9d9e9e8b6300, type: 3}

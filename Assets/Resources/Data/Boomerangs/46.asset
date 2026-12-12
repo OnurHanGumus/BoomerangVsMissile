@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 70
     Title: Flying-V Electric Guitar
-    Description: A crimson V-shaped guitar with a white pickguard. The roadie yells
-      'Heads up!' before every encore.
+    Description: The roadie yells 'Heads up!' before every encore.
     Price: 113000
     PurchaseMethod: 1
     Icon: {fileID: 21300000, guid: dc589c0a9491eec4faaa204a0e66f830, type: 3}

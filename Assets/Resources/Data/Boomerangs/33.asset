@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 42
     Title: Tribal Feather Wing
-    Description: Ivory and russet feathers fan out from a turquoise clasp. The quickest
-      outbound throw in its tier.
+    Description: The wind challenged it to a race. The wind wants a rematch.
     Price: 18000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 38945872e63f42e4a59fe2d625b0bf81, type: 3}

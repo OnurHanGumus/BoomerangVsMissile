@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 8
     Title: Crescent Moon Arc
-    Description: A copper-orange crescent with two pointed tips. An astronomer swears
-      the moon was fuller yesterday.
+    Description: An astronomer swears the moon was fuller yesterday.
     Price: 41000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 0c5b8235b761423baac2ef5983f2d462, type: 3}

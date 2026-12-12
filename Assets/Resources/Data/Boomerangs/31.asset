@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 41
     Title: Octopus Tentacle
-    Description: A coral-pink tentacle lined with violet suction cups. Somewhere,
-      an octopus is still counting to seven.
+    Description: Somewhere, an octopus is still counting to seven.
     Price: 23000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: b3f82dfc446f4a2a9c58ed1f64d1a7f2, type: 3}

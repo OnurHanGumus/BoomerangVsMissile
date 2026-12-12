@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 56
     Title: Sci-Fi Rocket Thruster
-    Description: A white rocket shell with red stripes and twin nozzles. Stand by
-      for a speedy landing.
+    Description: Mission control barely has time to cheer before it's back on the launchpad.
     Price: 58000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 42570e06b8b94373bcae2d60e3ef56a1, type: 3}

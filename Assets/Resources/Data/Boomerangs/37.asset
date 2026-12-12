@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 46
     Title: Pirate Ship Wheel
-    Description: A wooden ship's wheel with a green brace. The captain threw it once.
-      The crew still sails in circles.
+    Description: The captain threw it once. The crew still sails in circles.
     Price: 26000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 451dccfcf6784d3cb54f5ea73c67e408, type: 3}

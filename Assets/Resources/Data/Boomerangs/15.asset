@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 64
     Title: Pepperoni Pizza
-    Description: Pepperoni, olives, and basil on a golden crust. A light hit with
-      extra toppings.
+    Description: The delivery guy is still trying to figure out why every order comes back.
     Price: 101000
     PurchaseMethod: 1
     Icon: {fileID: 21300000, guid: 7dda7a7bbba96bb49b6fef00a83ac16a, type: 3}

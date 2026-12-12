@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 68
     Title: Retro Vinyl Record
-    Description: Black grooves frame an orange sunset label. Every throw ends with
-      the DJ putting the same record back on.
+    Description: Every throw ends with the DJ putting the same record back on.
     Price: 109000
     PurchaseMethod: 1
     Icon: {fileID: 21300000, guid: 4fc5d1fc5629ed94591af5c9261685f1, type: 3}

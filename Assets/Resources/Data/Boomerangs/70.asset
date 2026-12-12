@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 60
     Title: Storm Hammer
-    Description: Cyan runes glow on a square steel hammer. It hits hard enough to
-      make the thunder sound late.
+    Description: It hits hard enough to make the thunder sound late.
     Price: 120000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: f242acfcbad2b6247825f168da7ad37e, type: 3}

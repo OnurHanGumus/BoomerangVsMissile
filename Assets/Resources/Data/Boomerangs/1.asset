@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 66
     Title: Golden Banana
-    Description: A speckled golden banana with the produce sticker still on. Finally,
-      a snack that comes back.
+    Description: Finally, a snack that comes back.
     Price: 0
     PurchaseMethod: 1
     Icon: {fileID: 21300000, guid: b0c40dbbaf3153742afc61d88810fc21, type: 3}

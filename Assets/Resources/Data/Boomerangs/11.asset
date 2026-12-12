@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 34
     Title: Pastel Origami
-    Description: Crisp folds turn sky-blue and coral paper into wings. Its first
-      test flight was right over the teacher's desk.
+    Description: Its first test flight was right over the teacher's desk.
     Price: 20000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: d926f477bf7645ac820b2817577a668b, type: 3}

@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 52
     Title: Cherry Blossom Branch
-    Description: Pink blossoms cling to a dark branch that packs a punch. The garden
-      club has asked for it back.
+    Description: The garden club has asked for it back.
     Price: 13000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 162b067984d648d4b1f7af3d30dccb29, type: 3}

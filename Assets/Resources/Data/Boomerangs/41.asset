@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 7
     Title: Halo Flying Ring / Aerobie
-    Description: A purple ring with three curved spokes. It leads its tier in outbound
-      speed and looks like a flying hubcap.
+    Description: It flew past so fast that the whole highlight reel is just the crowd going 'Whoa!'
     Price: 28000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 64191809c70941f8a3bad54bfa7c4335, type: 3}

@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 5
     Title: 'S-Wave Reverse Curve '
-    Description: A bright cyan S with dark stripes. It's quick out of the hand and
-      hits hard.
+    Description: It's quick out of the hand and hits hard.
     Price: 45000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 27707400164c429dba0d41c6cd7ba42c, type: 3}

@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 9
     Title: Viking Battleaxe Boomerang
-    Description: Twin dark axe blades on a wrapped grip. It hits hard enough to
-      earn a place beside the longship's oars.
+    Description: The crew could hear it hit from the other side of the fjord.
     Price: 63000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 5f365a9b756e46feadce0adbb325a5c1, type: 3}

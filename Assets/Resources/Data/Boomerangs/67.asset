@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 20
     Title: Mythical Dragon Wing
-    Description: Crimson ribs frame a purple dragon wing. For a hundred years, nobody
-      dared to be the first to throw it.
+    Description: For a hundred years, nobody dared to throw it. Then the dragon woke up.
     Price: 120000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: bae60c4b5d344770b56bc49373155ba6, type: 3}

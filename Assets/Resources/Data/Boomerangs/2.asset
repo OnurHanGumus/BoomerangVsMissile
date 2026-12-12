@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 26
     Title: Candy Cane
-    Description: A glossy hook in red and white peppermint stripes. The only candy
-      cane Santa asks you to throw.
+    Description: The only candy cane Santa asks you to throw.
     Price: 3500
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 58d3ce53a03544499728e13fb20dd182, type: 3}

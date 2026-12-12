@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 35
     Title: Tribal Carved Stone
-    Description: Carved slate lashed with rust-red bindings. It hits like a rock
-      somebody was told to put down.
+    Description: It hits like a rock somebody was told to put down.
     Price: 41000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: f2569f79af6849a689181a71df85423d, type: 3}

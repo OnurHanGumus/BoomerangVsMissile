@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 48
     Title: Twin Horn Tusk
-    Description: Two pale tusks sweep down from a red collar. The mammoth would like
-      a word about the loan agreement.
+    Description: The mammoth would like a word about the loan agreement.
     Price: 35000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 092717d678a74f5e95446b251f32c354, type: 3}

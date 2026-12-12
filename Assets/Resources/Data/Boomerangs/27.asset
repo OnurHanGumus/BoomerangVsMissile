@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 4
     Title: Deep U-Arc / Omega
-    Description: A deep copper-colored U with red tips. If it looks like a magnet,
-      your hand must be the fridge.
+    Description: The inventor named it Omega and retired. By lunch he was back at his workbench.
     Price: 40000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: dd6e82e68e2540aeb13d0be9da84db79, type: 3}

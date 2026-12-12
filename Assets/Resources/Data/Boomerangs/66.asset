@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 62
     Title: Golden Chakram
-    Description: A gold ring with turquoise inlay and a silver rim. Its speedy
-      return makes it hard to give away.
+    Description: It comes back so fast that giving it away takes real effort.
     Price: 84000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 199126a14a439614a93f8c7192fa28a7, type: 3}

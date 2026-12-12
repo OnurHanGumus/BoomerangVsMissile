@@ -15,8 +15,7 @@ MonoBehaviour:
   Data:
     Id: 54
     Title: Aztec Jade Serpent
-    Description: Carved jade wings frame a turquoise-and-red sun crest. The temple
-      keeper left a place for it to land.
+    Description: Every sunset, the temple keeper leaves a window open for its return.
     Price: 58000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 234f1cc7e50248928cf595f50c495394, type: 3}
