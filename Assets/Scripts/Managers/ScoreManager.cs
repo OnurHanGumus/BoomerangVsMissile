@@ -33,7 +33,7 @@ namespace Managers
         #endregion
 
         #region Private Variables
-        private ScoreData _data;
+        private ThrowBonusController _throwBonuses;
         private LevelRewardData _levelRewardData;
         private int _money;
         private int _lastLevelReward;
@@ -57,6 +57,8 @@ namespace Managers
         private void Init()
         {
             _levelRewardData = GetLevelRewardData();
+            _throwBonuses = new ThrowBonusController(Resources.Load<CD_Money>("Data/CD_Money").Data,
+                GameObject.FindWithTag("SafeArea").GetComponent<Collider>());
             Money = SaveSignals.Instance.onGetScore(SaveLoadStates.Money, SaveFiles.SaveFile);
         }
 
@@ -76,6 +78,11 @@ namespace Managers
 
         private void SubscribeEvents()
         {
+            BoomerangSignals.Instance.onBoomerangThrown += _throwBonuses.BeginThrow;
+            BoomerangSignals.Instance.onBoomerangHasReturned += GrantThrowBonuses;
+            MissileSignals.Instance.onRecallHit += _throwBonuses.OnRecallHit;
+            MissileSignals.Instance.onPlayerMissileKill += _throwBonuses.OnPlayerMissileKill;
+            CoreGameSignals.Instance.onLevelFailed += GrantThrowBonuses;
             ScoreSignals.Instance.onScoreIncrease += OnScoreIncrease;
             ScoreSignals.Instance.onScoreDecrease += OnScoreDecrease;
             ScoreSignals.Instance.onGetMoney += OnGetMoney;
@@ -89,6 +96,11 @@ namespace Managers
 
         private void UnsubscribeEvents()
         {
+            BoomerangSignals.Instance.onBoomerangThrown -= _throwBonuses.BeginThrow;
+            BoomerangSignals.Instance.onBoomerangHasReturned -= GrantThrowBonuses;
+            MissileSignals.Instance.onRecallHit -= _throwBonuses.OnRecallHit;
+            MissileSignals.Instance.onPlayerMissileKill -= _throwBonuses.OnPlayerMissileKill;
+            CoreGameSignals.Instance.onLevelFailed -= GrantThrowBonuses;
             ScoreSignals.Instance.onScoreIncrease -= OnScoreIncrease;
             ScoreSignals.Instance.onScoreDecrease -= OnScoreDecrease;
             ScoreSignals.Instance.onGetMoney -= OnGetMoney;
@@ -107,8 +119,23 @@ namespace Managers
 
         #endregion
 
+        private void GrantThrowBonuses() => GrantThrowBonuses(showFeedback: true);
+
+        private void GrantThrowBonuses(bool showFeedback)
+        {
+            ThrowBonusData bonus = _throwBonuses.FinishThrow();
+            if (bonus.TotalCoins <= 0) return;
+
+            OnScoreIncrease(ScoreTypeEnums.Money, bonus.TotalCoins);
+            if (showFeedback)
+            {
+                ScoreSignals.Instance.onThrowBonusGranted(bonus);
+            }
+        }
+
         private void OnLevelSuccessful()
         {
+            GrantThrowBonuses();
             int currentLevel = LevelSignals.Instance.onGetLevelId();
             _lastLevelReward = _levelRewardData.GetRewardForLevel(currentLevel);
             _winsSinceRewardOffer = (_winsSinceRewardOffer + 1) % RewardOfferInterval;
@@ -175,6 +202,7 @@ namespace Managers
 
         private void OnRestartLevel()
         {
+            GrantThrowBonuses(showFeedback: false);
             _lastLevelReward = 0;
             _rewardOfferLevelId = -1;
         }

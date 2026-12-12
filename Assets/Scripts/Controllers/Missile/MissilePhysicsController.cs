@@ -13,6 +13,7 @@ namespace Controllers
     {
         #region Self Variables
         public int CurrentHealth = 1;
+        public Collider HitCollider => _selfCollider;
         public UnityAction OnHitted = delegate { };
 
         #region Serialized Variables
@@ -113,7 +114,7 @@ namespace Controllers
         private void ApplyBoomerangHit(Collider boomerangCollider)
         {
             var boomerangManager = boomerangCollider.GetComponentInParent<BoomerangManager>();
-            if (boomerangManager != null && !boomerangManager.IsThrown)
+            if (!boomerangManager.IsThrown)
             {
                 return;
             }
@@ -123,17 +124,20 @@ namespace Controllers
                 return;
             }
 
-            bool isFullyCharged = boomerangManager != null && boomerangManager.IsFullyCharged;
-            int baseDamage = boomerangManager != null ? boomerangManager.EffectiveDamage : 1;
+            bool isFullyCharged = boomerangManager.IsFullyCharged;
+            int baseDamage = boomerangManager.EffectiveDamage;
             MissileHitContext hitContext = new MissileHitContext
             {
                 Damage = isFullyCharged ? baseDamage * 2 : baseDamage,
                 IsFullyCharged = isFullyCharged
             };
 
+            MissileHitSource source = boomerangManager.IsEmergencyRecalling
+                ? MissileHitSource.ManualRecall
+                : MissileHitSource.Boomerang;
             _lastDamageTime = Time.time;
             BoomerangSignals.Instance.onBoomerangNextTarget?.Invoke();
-            ProcessAcceptedHit(hitContext);
+            ProcessAcceptedHit(hitContext, source);
         }
 
         private Vector3 GetTouchPointOnSelf(Vector3 boomerangCenter)
@@ -245,7 +249,7 @@ namespace Controllers
             return true;
         }
 
-        private void ProcessAcceptedHit(MissileHitContext ctx)
+        private void ProcessAcceptedHit(MissileHitContext ctx, MissileHitSource source = MissileHitSource.Other)
         {
             if (manager != null && !manager.FilterHit(ref ctx))
             {
@@ -253,9 +257,14 @@ namespace Controllers
             }
 
             CurrentHealth -= ctx.Damage;
+            if (source == MissileHitSource.ManualRecall && ctx.Damage > 0)
+            {
+                MissileSignals.Instance.onRecallHit(_selfCollider);
+            }
+
             if (CurrentHealth <= 0)
             {
-                manager.Explode();
+                manager.ExplodeFromHit(source);
             }
             else
             {

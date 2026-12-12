@@ -11,6 +11,8 @@ namespace Signals
     {
         public UnityAction<float> onMissileDestroyed = delegate { };
         public UnityAction<MissileEnums> onMissileKilled = delegate { };
+        public UnityAction<Collider> onRecallHit = delegate { };
+        public UnityAction<Collider, MissileHitSource> onPlayerMissileKill = delegate { };
         public UnityAction onExploderMissileDestroyed = delegate { };
         public UnityAction onMissileArmorHit = delegate { };
         public UnityAction<int> onClusterSplit = delegate { };

@@ -22,6 +22,7 @@ namespace Managers
         public PoolEnums ParticleType;
         public MissileEnums MissileType => missileType;
         public bool IsDead => _isDead || !gameObject.activeInHierarchy;
+        public bool WasDestroyedByPlayer { get; private set; }
         public MissileData MissileData => _missileData;
         public MissileHitContext LastHitContext => _lastHitContext;
 
@@ -64,6 +65,7 @@ namespace Managers
         private void OnEnable()
         {
             _isDead = false;
+            WasDestroyedByPlayer = false;
             _lastHitContext = default;
             if (physicsController != null)
             {
@@ -186,11 +188,22 @@ namespace Managers
 
         public void Explode(bool isLevelEnd = false)
         {
+            ExplodeFromHit(MissileHitSource.Other, isLevelEnd);
+        }
+
+        internal void ExplodeFromHit(MissileHitSource source, bool isLevelEnd = false)
+        {
             if (_isDead || !gameObject.activeInHierarchy)
             {
                 return;
             }
             _isDead = true;
+            WasDestroyedByPlayer = source != MissileHitSource.Other;
+            if (WasDestroyedByPlayer)
+            {
+                // Capture live bounds before disabling colliders or completing the wave.
+                MissileSignals.Instance.onPlayerMissileKill(physicsController.HitCollider, source);
+            }
             EnableColliders(false);
 
             float shakeStrength = _missileData != null ? _missileData.ShakeStrength : 0.25f;

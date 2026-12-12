@@ -205,27 +205,19 @@ namespace Controllers.Missile.Abilities
                 }
             }
 
-            // Pass 1: Explode missiles whose blast contact point is unshielded (including any Aegis in blast range)
-            foreach (var kvp in affectedMissiles)
+            // The second pass catches missiles uncovered by an Aegis destroyed in the first.
+            MissileHitSource source = _manager.WasDestroyedByPlayer ? MissileHitSource.Exploder : MissileHitSource.Other;
+            for (int pass = 0; pass < 2; pass++)
             {
-                MissileManager missile = kvp.Key;
-                Vector3 contactPoint = kvp.Value;
-                if (missile != null && missile.gameObject.activeInHierarchy && !missile.IsDead &&
-                    !AegisMissileAbility.IsPointShielded(contactPoint, missile.transform))
+                foreach (var kvp in affectedMissiles)
                 {
-                    missile.Explode();
-                }
-            }
+                    MissileManager missile = kvp.Key;
+                    if (missile.IsDead || AegisMissileAbility.IsPointShielded(kvp.Value, missile.transform))
+                    {
+                        continue;
+                    }
 
-            // Pass 2: Explode any missiles whose covering Aegis was destroyed in Pass 1
-            foreach (var kvp in affectedMissiles)
-            {
-                MissileManager missile = kvp.Key;
-                Vector3 contactPoint = kvp.Value;
-                if (missile != null && missile.gameObject.activeInHierarchy && !missile.IsDead &&
-                    !AegisMissileAbility.IsPointShielded(contactPoint, missile.transform))
-                {
-                    missile.Explode();
+                    missile.ExplodeFromHit(source);
                 }
             }
 

@@ -31,6 +31,7 @@ namespace Managers
         #region Private Variables
         private const int StartEnergyCost = 1;
         private UIData _data;
+        private ThrowBonusFeedback _throwBonusFeedback;
         private bool _isStorePanelOpened = false;
         private bool _isGameActive = false;
 
@@ -52,6 +53,8 @@ namespace Managers
             }
 
             _data = GetData();
+            _throwBonusFeedback = Instantiate(Resources.Load<ThrowBonusFeedback>(ThrowBonusFeedback.ResourcePath),
+                levelPanelController.transform.parent, false);
             if (chargeSliderController == null)
             {
                 chargeSliderController = FindFirstObjectByType<ChargeSliderController>();
@@ -107,6 +110,8 @@ namespace Managers
 
         private void SubscribeEvents()
         {
+            ScoreSignals.Instance.onThrowBonusGranted += _throwBonusFeedback.Show;
+            CoreGameSignals.Instance.onRestartLevel += _throwBonusFeedback.Hide;
             UISignals.Instance.onOpenPanel += OnOpenPanel;
             UISignals.Instance.onClosePanel += OnClosePanel;
             UISignals.Instance.onSetChangedText += levelPanelController.OnScoreUpdateText;
@@ -126,6 +131,8 @@ namespace Managers
 
         private void UnsubscribeEvents()
         {
+            ScoreSignals.Instance.onThrowBonusGranted -= _throwBonusFeedback.Show;
+            CoreGameSignals.Instance.onRestartLevel -= _throwBonusFeedback.Hide;
             if (UISignals.Instance != null)
             {
                 UISignals.Instance.onOpenPanel -= OnOpenPanel;
@@ -176,6 +183,7 @@ namespace Managers
 
         private void OnPlay()
         {
+            _throwBonusFeedback.SetResultsVisible(false);
             _isGameActive = true;
             UISignals.Instance.onClosePanel?.Invoke(UIPanels.StartPanel);
             UISignals.Instance.onOpenPanel?.Invoke(UIPanels.LevelPanel);
@@ -183,6 +191,7 @@ namespace Managers
 
         private void OnLevelFailed()
         {
+            _throwBonusFeedback.SetResultsVisible(true);
             _isGameActive = false;
             UISignals.Instance.onClosePanel?.Invoke(UIPanels.ApprovalPanel);
             UISignals.Instance.onClosePanel?.Invoke(UIPanels.LevelPanel);
@@ -192,6 +201,7 @@ namespace Managers
 
         private void OnLevelSuccessful()
         {
+            _throwBonusFeedback.SetResultsVisible(true);
             _isGameActive = false;
             UISignals.Instance.onClosePanel?.Invoke(UIPanels.ApprovalPanel);
             UISignals.Instance.onClosePanel?.Invoke(UIPanels.LevelPanel);

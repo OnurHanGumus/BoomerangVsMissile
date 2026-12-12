@@ -14,3 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Data:
     GainMoneyList: 19000000320000007d000000fa000000f4010000e8030000d0070000c4090000
+    ExploderCoins: 100
+    ReturnHitCoins: 100
+    CloseCallCoins: 25
+    CloseCallDistance: 1
