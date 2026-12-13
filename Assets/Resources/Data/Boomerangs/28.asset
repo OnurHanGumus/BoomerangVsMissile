@@ -16,7 +16,7 @@ MonoBehaviour:
     Id: 5
     Title: 'S-Wave Reverse Curve '
     Description: It's quick out of the hand and hits hard.
-    Price: 45000
+    Price: 75000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 27707400164c429dba0d41c6cd7ba42c, type: 3}
     Prefab: {fileID: 6001639602246309680, guid: 02583930e0fd5c84db03df7d1dc82878, type: 3}

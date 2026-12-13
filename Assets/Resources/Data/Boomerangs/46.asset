@@ -27,5 +27,5 @@ MonoBehaviour:
     Tier: 6
     CustomUnlockLevel: -1
     ThemeColor: {r: 0, g: 1, b: 1, a: 1}
-    HandLocalPosition: {x: -0.043, y: 0.127, z: 0.091}
-    HandLocalEulerAngles: {x: 278.46637, y: 142.22906, z: 223.32753}
+    HandLocalPosition: {x: -0.043, y: 0.09, z: -0.005}
+    HandLocalEulerAngles: {x: 80.175934, y: 141.26865, z: 317.8377}
