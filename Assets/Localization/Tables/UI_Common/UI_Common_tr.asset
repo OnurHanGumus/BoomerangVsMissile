@@ -1,0 +1,355 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_Common_tr
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: tr
+  m_SharedData: {fileID: 11400000, guid: 1175993c976c9354b904fe8655a9d07c, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2372206557720477809
+  m_TableData:
+  - m_Id: 1004077056
+    m_Localized: Evet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1050214400
+    m_Localized: "Hay\u0131r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1058603008
+    m_Localized: Emin misin?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1058603009
+    m_Localized: "\xC7\u0131k\u0131\u015F"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1058603010
+    m_Localized: "En Y\xFCksek Skor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1058603011
+    m_Localized: Seviye {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477809
+  - m_Id: 1066991616
+    m_Localized: "Ba\u015Flamak i\xE7in bas\u0131l\u0131 tut"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1066991617
+    m_Localized: "Bas\u0131l\u0131 tutmaya devam et"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1066991618
+    m_Localized: '{0} enerji'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477809
+  - m_Id: 1071185920
+    m_Localized: "\xDCcretsiz ba\u015Flang\u0131\xE7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185921
+    m_Localized: AYARLAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185922
+    m_Localized: "Titre\u015Fim"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185923
+    m_Localized: "M\xFCzik"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185924
+    m_Localized: Dil
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185925
+    m_Localized: "D\u0130L"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185926
+    m_Localized: Kaynaklar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185927
+    m_Localized: KAYNAKLAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185928
+    m_Localized: 'KAYNAKLAR:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185929
+    m_Localized: Bumerang 1 3D Modeli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185930
+    m_Localized: Bumerang 2 3D Modeli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185931
+    m_Localized: "F\xFCzeler"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185932
+    m_Localized: "Par\xE7ac\u0131k Efektleri"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185933
+    m_Localized: Sesler
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185934
+    m_Localized: Karakter 3D Modeli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185935
+    m_Localized: KAZANDIN!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185936
+    m_Localized: "Seviye\nTamamland\u0131!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185937
+    m_Localized: Devam Et
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185938
+    m_Localized: "REKLAM \u0130ZLE"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185939
+    m_Localized: "REKLAM Y\xDCKLE"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185940
+    m_Localized: '{0}  <b>x{1} ALTIN</b>'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477809
+  - m_Id: 1071185941
+    m_Localized: <b>x{0} BONUS ALINDI</b>
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477809
+  - m_Id: 1071185942
+    m_Localized: "Toplam {0} alt\u0131n kazanmak i\xE7in reklam izle?"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477809
+  - m_Id: 1071185943
+    m_Localized: "Reklam \u0130zle"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185944
+    m_Localized: "Hay\u0131r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185945
+    m_Localized: "Seviye\nBa\u015Far\u0131s\u0131z!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185946
+    m_Localized: Tekrar Dene
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185947
+    m_Localized: "Enerji Bitti!\n+1 Enerji i\xE7in 1 reklam izle?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185948
+    m_Localized: "SEV\u0130YE SE\xC7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185949
+    m_Localized: "A\xC7IK: {0} / {1}"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477809
+  - m_Id: 1071185950
+    m_Localized: "G\xDCNL\xDCK \u015EANS \xC7ARKI"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185951
+    m_Localized: "\xDCCRETS\u0130Z \xC7EV\u0130R"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185952
+    m_Localized: "D\xD6N\xDCYOR..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185953
+    m_Localized: AL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185954
+    m_Localized: "SONRAK\u0130 {0}"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477809
+  - m_Id: 1071185955
+    m_Localized: "Alt\u0131n ve Can kazanmak i\xE7in \xE7evir!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185956
+    m_Localized: "{0} Alt\u0131n kazand\u0131n!"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477809
+  - m_Id: 1071185957
+    m_Localized: "+{0} Can kazand\u0131n!"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477809
+  - m_Id: 1071185958
+    m_Localized: HIZ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185959
+    m_Localized: "D\xD6N\xDC\u015E HIZI"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185960
+    m_Localized: HASAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185961
+    m_Localized: "TARAMA YARI\xC7API"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185962
+    m_Localized: '{0:0} HSR'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477809
+  - m_Id: 1071185963
+    m_Localized: KADEME {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477809
+  - m_Id: 1071185964
+    m_Localized: "KADEME {0}  \u2022  <color=#FF6666>K\u0130L\u0130TL\u0130 (SV {1})</color>"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477809
+  - m_Id: 1071185965
+    m_Localized: "SE\xC7\u0130L\u0130"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185966
+    m_Localized: "KU\u015EAN"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185967
+    m_Localized: "K\u0130L\u0130TL\u0130"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185968
+    m_Localized: "Reklam a\xE7\u0131l\u0131yor..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185969
+    m_Localized: "A\xE7mak i\xE7in 1 reklam izle"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185970
+    m_Localized: SATIN AL  {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477809
+  - m_Id: 1071185971
+    m_Localized: "\xDCCRETS\u0130Z AL"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185972
+    m_Localized: "{0} \xFCr\xFCn\xFCn\xFC {1} alt\u0131na al?"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477809
+  - m_Id: 1071185973
+    m_Localized: SV {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477809
+  - m_Id: 1071185974
+    m_Localized: 1 REKLAM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185975
+    m_Localized: ALINDI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185976
+    m_Localized: "\xDCCRETS\u0130Z"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185977
+    m_Localized: "HAFTALIK G\xD6REVLER"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185978
+    m_Localized: "YEN\u0130LENME: {0}g {1:D2}s {2:D2}d"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477809
+  - m_Id: 1071185979
+    m_Localized: "B\xDCY\xDCK \xD6D\xDCL \u0130LERLEMES\u0130: {0:0}/{1:0}"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477809
+  - m_Id: 1071185980
+    m_Localized: ALINDI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185981
+    m_Localized: "\xD6D\xDCL\xDC AL"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185982
+    m_Localized: AL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185983
+    m_Localized: ALINDI
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2372206557720477809
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 
+        m_SharedEntries:
+        - id: 1058603011
+        - id: 1066991618
+        - id: 1071185940
+        - id: 1071185941
+        - id: 1071185942
+        - id: 1071185949
+        - id: 1071185954
+        - id: 1071185956
+        - id: 1071185957
+        - id: 1071185962
+        - id: 1071185963
+        - id: 1071185964
+        - id: 1071185970
+        - id: 1071185972
+        - id: 1071185973
+        - id: 1071185978
+        - id: 1071185979

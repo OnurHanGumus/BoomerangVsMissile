@@ -1,4 +1,5 @@
 using DG.Tweening;
+using Localization;
 using Signals;
 using TMPro;
 using UnityEngine;
@@ -120,22 +121,14 @@ namespace Controllers.UI
             rect.localScale = Vector3.one;
 
             TextMeshProUGUI tmp = timerObj.GetComponent<TextMeshProUGUI>();
-            if (energyCountText != null)
+            tmp.font = L10n.GetCurrentFont();
+            LocalizedFontAsset localizedFont = timerObj.AddComponent<LocalizedFontAsset>();
+            localizedFont.AssetReference = new UnityEngine.Localization.LocalizedTmpFont
             {
-                if (energyCountText.font != null)
-                {
-                    tmp.font = energyCountText.font;
-                }
-                if (energyCountText.fontSharedMaterial != null)
-                {
-                    tmp.fontSharedMaterial = energyCountText.fontSharedMaterial;
-                }
-                tmp.color = energyCountText.color;
-            }
-            else
-            {
-                tmp.color = new Color(0.314f, 0.729f, 0.980f, 1f);
-            }
+                TableReference = LocalizationTables.UIFonts,
+                TableEntryReference = LocalizationTables.PrimaryFontKey
+            };
+            tmp.color = energyCountText.color;
             tmp.fontSize = 54f;
             tmp.fontStyle = FontStyles.Bold;
             tmp.alignment = TextAlignmentOptions.Center;

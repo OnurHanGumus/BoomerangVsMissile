@@ -161,6 +161,7 @@ GameObject:
   - component: {fileID: 7249615259435154703}
   - component: {fileID: 695091469960329033}
   - component: {fileID: 7185427614519297892}
+  - component: {fileID: 1983772270304205072}
   m_Layer: 0
   m_Name: RewardAmountText
   m_TagString: Untagged
@@ -286,6 +287,26 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &1983772270304205072
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 496212414180822713}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e1d97dc977c9b240b5980d0e18edfb6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Controllers.UI.LocalizedFontAsset
+  m_LocalizedAssetReference:
+    m_TableReference:
+      m_TableCollectionName: UI_Fonts
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key: PrimaryFont
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
 --- !u!1 &643187531601297562
 GameObject:
   m_ObjectHideFlags: 0
@@ -297,6 +318,7 @@ GameObject:
   - component: {fileID: 2810191655422746304}
   - component: {fileID: 886625142167074653}
   - component: {fileID: 6852364657904448292}
+  - component: {fileID: 8803014340759461408}
   m_Layer: 0
   m_Name: ProgressCountText
   m_TagString: Untagged
@@ -422,6 +444,26 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &8803014340759461408
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 643187531601297562}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e1d97dc977c9b240b5980d0e18edfb6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Controllers.UI.LocalizedFontAsset
+  m_LocalizedAssetReference:
+    m_TableReference:
+      m_TableCollectionName: UI_Fonts
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key: PrimaryFont
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
 --- !u!1 &774362689050076831
 GameObject:
   m_ObjectHideFlags: 0
@@ -630,6 +672,7 @@ GameObject:
   - component: {fileID: 2161300016222761680}
   - component: {fileID: 4404006254108124259}
   - component: {fileID: 2517976384476305106}
+  - component: {fileID: 8360490032812578765}
   m_Layer: 0
   m_Name: DescriptionText
   m_TagString: Untagged
@@ -755,6 +798,26 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &8360490032812578765
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3246840805883360844}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e1d97dc977c9b240b5980d0e18edfb6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Controllers.UI.LocalizedFontAsset
+  m_LocalizedAssetReference:
+    m_TableReference:
+      m_TableCollectionName: UI_Fonts
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key: PrimaryFont
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
 --- !u!1 &3610930235196752056
 GameObject:
   m_ObjectHideFlags: 0
@@ -841,6 +904,7 @@ GameObject:
   - component: {fileID: 6128121618810606980}
   - component: {fileID: 4568223331932928210}
   - component: {fileID: 3798649877956625879}
+  - component: {fileID: 5334803491564348337}
   m_Layer: 0
   m_Name: ClaimButtonText
   m_TagString: Untagged
@@ -966,6 +1030,26 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &5334803491564348337
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3957988302550825566}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e1d97dc977c9b240b5980d0e18edfb6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Controllers.UI.LocalizedFontAsset
+  m_LocalizedAssetReference:
+    m_TableReference:
+      m_TableCollectionName: UI_Fonts
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key: PrimaryFont
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
 --- !u!1 &4223778163107242317
 GameObject:
   m_ObjectHideFlags: 0

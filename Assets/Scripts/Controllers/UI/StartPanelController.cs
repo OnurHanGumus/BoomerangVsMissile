@@ -1,7 +1,9 @@
 using Enums;
+using Localization;
 using Signals;
 using TMPro;
 using UnityEngine;
+using UnityEngine.Localization;
 
 namespace Controllers.UI
 {
@@ -19,7 +21,9 @@ namespace Controllers.UI
 
         [Header("Level Formatting")]
         [Tooltip("Format string for level text, where {0} is the level number.")]
+#pragma warning disable CS0414
         [SerializeField] private string levelFormat = "Level {0}";
+#pragma warning restore CS0414
 
         [Tooltip("If true, treats internal index 0 as Level 1 (human-friendly 1-based indexing).")]
         [SerializeField] private bool useOneBasedLevel = true;
@@ -30,6 +34,7 @@ namespace Controllers.UI
 
         #region Private Variables
         private int _lastDisplayedLevel = -1;
+        private LocalizationSignals _localizationSignals;
         #endregion
 
         #endregion
@@ -80,20 +85,7 @@ namespace Controllers.UI
             rect.localScale = Vector3.one;
 
             TextMeshProUGUI tmp = levelObj.GetComponent<TextMeshProUGUI>();
-
-            // Inherit font & material from start button text if available
-            TextMeshProUGUI siblingTMP = GetComponentInChildren<TextMeshProUGUI>(true);
-            if (siblingTMP != null)
-            {
-                if (siblingTMP.font != null)
-                {
-                    tmp.font = siblingTMP.font;
-                }
-                if (siblingTMP.fontSharedMaterial != null)
-                {
-                    tmp.fontSharedMaterial = siblingTMP.fontSharedMaterial;
-                }
-            }
+            tmp.font = L10n.GetCurrentFont();
 
             tmp.fontSize = 46f;
             tmp.fontStyle = FontStyles.Bold;
@@ -120,6 +112,9 @@ namespace Controllers.UI
                 CoreGameSignals.Instance.onNextLevel += OnNextLevel;
                 CoreGameSignals.Instance.onRestartLevel += OnRestartLevel;
             }
+
+            _localizationSignals = LocalizationSignals.Instance;
+            _localizationSignals.onLocaleChanged += OnLocaleChanged;
         }
 
         private void UnsubscribeEvents()
@@ -134,6 +129,8 @@ namespace Controllers.UI
                 CoreGameSignals.Instance.onNextLevel -= OnNextLevel;
                 CoreGameSignals.Instance.onRestartLevel -= OnRestartLevel;
             }
+
+            _localizationSignals.onLocaleChanged -= OnLocaleChanged;
         }
 
         private void OnDestroy()
@@ -160,6 +157,12 @@ namespace Controllers.UI
             UpdateLevelDisplay();
         }
 
+        private void OnLocaleChanged(Locale locale)
+        {
+            levelText.font = L10n.GetCurrentFont();
+            UpdateLevelDisplay();
+        }
+
         public void UpdateLevelDisplay()
         {
             int currentLevelId = GetCurrentLevelId();
@@ -169,10 +172,11 @@ namespace Controllers.UI
 
             if (levelText != null)
             {
-                string text = string.Format(levelFormat, displayLevel);
+                levelText.font = L10n.GetCurrentFont();
+                string text = L10n.UI("start.level", displayLevel);
                 if (toUpper)
                 {
-                    text = text.ToUpperInvariant();
+                    text = L10n.ToUpper(text);
                 }
                 levelText.text = text;
             }

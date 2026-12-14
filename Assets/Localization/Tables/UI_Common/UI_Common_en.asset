@@ -1,0 +1,361 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_Common_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 1175993c976c9354b904fe8655a9d07c, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2372206557720477814
+  m_TableData:
+  - m_Id: 1004077056
+    m_Localized: Yes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1050214400
+    m_Localized: No
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1058603008
+    m_Localized: Are you sure?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1058603009
+    m_Localized: Exit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1058603010
+    m_Localized: High Score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1058603011
+    m_Localized: Level {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477814
+  - m_Id: 1066991616
+    m_Localized: Hold to start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1066991617
+    m_Localized: Keep holding to start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1066991618
+    m_Localized: '{0} energy'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477814
+  - m_Id: 1071185920
+    m_Localized: Free start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185921
+    m_Localized: OPTIONS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185922
+    m_Localized: Pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185923
+    m_Localized: Music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185924
+    m_Localized: Language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185925
+    m_Localized: LANGUAGE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185926
+    m_Localized: Sources
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185927
+    m_Localized: SOURCES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185928
+    m_Localized: 'SOURCES:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185929
+    m_Localized: Boomerang 1 3D Model
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185930
+    m_Localized: Boomerang 2 3D Model
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185931
+    m_Localized: Missiles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185932
+    m_Localized: Particles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185933
+    m_Localized: Sounds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185934
+    m_Localized: Stickman 3D Model
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185935
+    m_Localized: WIN!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185936
+    m_Localized: 'Level
+
+      Completed!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185937
+    m_Localized: Continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185938
+    m_Localized: WATCH AD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185939
+    m_Localized: LOAD AD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185940
+    m_Localized: '{0}  <b>x{1} COINS</b>'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477814
+  - m_Id: 1071185941
+    m_Localized: <b>x{0} BONUS CLAIMED</b>
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477814
+  - m_Id: 1071185942
+    m_Localized: Watch an ad to earn {0} coins total?
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477814
+  - m_Id: 1071185943
+    m_Localized: Watch Ad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185944
+    m_Localized: No Thanks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185945
+    m_Localized: 'Level
+
+      Failed!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185946
+    m_Localized: Try Again
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185947
+    m_Localized: 'Out of Energy!
+
+      Watch 1 ad for +1 Energy?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185948
+    m_Localized: SELECT LEVEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185949
+    m_Localized: 'UNLOCKED: {0} / {1}'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477814
+  - m_Id: 1071185950
+    m_Localized: DAILY FORTUNE WHEEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185951
+    m_Localized: FREE SPIN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185952
+    m_Localized: SPINNING...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185953
+    m_Localized: CLAIM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185954
+    m_Localized: NEXT IN {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477814
+  - m_Id: 1071185955
+    m_Localized: Spin to win Coins & Lives!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185956
+    m_Localized: You won {0} Coins!
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477814
+  - m_Id: 1071185957
+    m_Localized: You won +{0} Life!
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477814
+  - m_Id: 1071185958
+    m_Localized: SPEED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185959
+    m_Localized: RETURN SPEED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185960
+    m_Localized: DAMAGE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185961
+    m_Localized: SWEEP RADIUS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185962
+    m_Localized: '{0:0} DMG'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477814
+  - m_Id: 1071185963
+    m_Localized: TIER {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477814
+  - m_Id: 1071185964
+    m_Localized: "TIER {0}  \u2022  <color=#FF6666>LOCKED (LV {1})</color>"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477814
+  - m_Id: 1071185965
+    m_Localized: EQUIPPED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185966
+    m_Localized: EQUIP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185967
+    m_Localized: LOCKED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185968
+    m_Localized: Opening ad...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185969
+    m_Localized: Watch 1 ad to unlock
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185970
+    m_Localized: BUY  {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477814
+  - m_Id: 1071185971
+    m_Localized: CLAIM FREE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185972
+    m_Localized: Buy {0} for {1} coins?
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477814
+  - m_Id: 1071185973
+    m_Localized: LV {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477814
+  - m_Id: 1071185974
+    m_Localized: 1 AD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185975
+    m_Localized: OWNED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185976
+    m_Localized: FREE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185977
+    m_Localized: WEEKLY TASKS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185978
+    m_Localized: 'RESETS IN: {0}d {1:D2}h {2:D2}m'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477814
+  - m_Id: 1071185979
+    m_Localized: 'GRAND PRIZE PROGRESS: {0:0}/{1:0}'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477814
+  - m_Id: 1071185980
+    m_Localized: CLAIMED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185981
+    m_Localized: CLAIM PRIZE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185982
+    m_Localized: CLAIM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185983
+    m_Localized: TAKEN
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2372206557720477814
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 
+        m_SharedEntries:
+        - id: 1058603011
+        - id: 1066991618
+        - id: 1071185940
+        - id: 1071185941
+        - id: 1071185942
+        - id: 1071185949
+        - id: 1071185954
+        - id: 1071185956
+        - id: 1071185957
+        - id: 1071185962
+        - id: 1071185963
+        - id: 1071185964
+        - id: 1071185970
+        - id: 1071185972
+        - id: 1071185973
+        - id: 1071185978
+        - id: 1071185979

@@ -2,9 +2,11 @@ using System.Collections.Generic;
 using Data.UnityObject;
 using DG.Tweening;
 using Enums;
+using Localization;
 using Signals;
 using TMPro;
 using UnityEngine;
+using UnityEngine.Localization;
 using UnityEngine.UI;
 
 namespace Controllers.UI
@@ -47,6 +49,7 @@ namespace Controllers.UI
         private int _currentLevelId;
         private int _currentPageIndex;
         private int _totalPages;
+        private LocalizationSignals _localizationSignals;
         #endregion
 
         #endregion
@@ -84,8 +87,10 @@ namespace Controllers.UI
         #region Event Subscription
         private void SubscribeEvents()
         {
+            _localizationSignals = LocalizationSignals.Instance;
             UISignals.Instance.onOpenPanel += OnOpenPanel;
             UISignals.Instance.onClosePanel += OnClosePanel;
+            _localizationSignals.onLocaleChanged += OnLocaleChanged;
             closeButton.onClick.AddListener(OnCloseButtonClicked);
             prevPageButton.onClick.AddListener(OnPrevPageClicked);
             nextPageButton.onClick.AddListener(OnNextPageClicked);
@@ -95,6 +100,7 @@ namespace Controllers.UI
         {
             UISignals.Instance.onOpenPanel -= OnOpenPanel;
             UISignals.Instance.onClosePanel -= OnClosePanel;
+            _localizationSignals.onLocaleChanged -= OnLocaleChanged;
             closeButton.onClick.RemoveListener(OnCloseButtonClicked);
             prevPageButton.onClick.RemoveListener(OnPrevPageClicked);
             nextPageButton.onClick.RemoveListener(OnNextPageClicked);
@@ -126,13 +132,19 @@ namespace Controllers.UI
             }
         }
 
+        private void OnLocaleChanged(Locale locale)
+        {
+            int unlockedDisplayCount = Mathf.Clamp(_maxReachedLevelId + 1, 1, totalLevels);
+            progressSubtitleText.text = L10n.UI("level_select.unlocked", unlockedDisplayCount, totalLevels);
+        }
+
         private void RefreshAndFocusCurrentLevel()
         {
             _maxReachedLevelId = LevelSignals.Instance.onGetMaxReachedLevelId();
             _currentLevelId = LevelSignals.Instance.onGetLevelId();
 
             int unlockedDisplayCount = Mathf.Clamp(_maxReachedLevelId + 1, 1, totalLevels);
-            progressSubtitleText.text = $"UNLOCKED: {unlockedDisplayCount} / {totalLevels}";
+            progressSubtitleText.text = L10n.UI("level_select.unlocked", unlockedDisplayCount, totalLevels);
 
             int clampedLevel = Mathf.Clamp(_currentLevelId, 0, totalLevels - 1);
             int targetPage = clampedLevel / levelsPerPage;

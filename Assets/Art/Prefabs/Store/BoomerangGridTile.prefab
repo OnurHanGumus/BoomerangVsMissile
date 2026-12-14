@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 3981975407991358467}
   - component: {fileID: 3137763348811551472}
   - component: {fileID: 164453424137979730}
+  - component: {fileID: 8748382477844794342}
   m_Layer: 0
   m_Name: NameText
   m_TagString: Untagged
@@ -136,6 +137,26 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &8748382477844794342
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 427249081558243349}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e1d97dc977c9b240b5980d0e18edfb6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Controllers.UI.LocalizedFontAsset
+  m_LocalizedAssetReference:
+    m_TableReference:
+      m_TableCollectionName: UI_Fonts
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key: PrimaryFont
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
 --- !u!1 &1163087112418362479
 GameObject:
   m_ObjectHideFlags: 0
@@ -223,6 +244,7 @@ GameObject:
   - component: {fileID: 2758448004601004428}
   - component: {fileID: 3641778561110931230}
   - component: {fileID: 8374102981015620064}
+  - component: {fileID: 12576213100311395}
   m_Layer: 0
   m_Name: PriceText
   m_TagString: Untagged
@@ -348,6 +370,26 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &12576213100311395
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2517127862636947617}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e1d97dc977c9b240b5980d0e18edfb6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Controllers.UI.LocalizedFontAsset
+  m_LocalizedAssetReference:
+    m_TableReference:
+      m_TableCollectionName: UI_Fonts
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key: PrimaryFont
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
 --- !u!1 &3084532916293623249
 GameObject:
   m_ObjectHideFlags: 0
@@ -661,6 +703,8 @@ GameObject:
   - component: {fileID: 9186543828881528837}
   - component: {fileID: 8621318216435229767}
   - component: {fileID: 7824293346971475647}
+  - component: {fileID: 1011276377105643031}
+  - component: {fileID: 8182720115290691259}
   m_Layer: 0
   m_Name: BadgeText
   m_TagString: Untagged
@@ -786,6 +830,66 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &1011276377105643031
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6003515305422641382}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e1d97dc977c9b240b5980d0e18edfb6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Controllers.UI.LocalizedFontAsset
+  m_LocalizedAssetReference:
+    m_TableReference:
+      m_TableCollectionName: UI_Fonts
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key: PrimaryFont
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+--- !u!114 &8182720115290691259
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6003515305422641382}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Components.LocalizeStringEvent
+  m_StringReference:
+    m_TableReference:
+      m_TableCollectionName: UI_Common
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key: store.equipped
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  m_FormatArguments: []
+  m_UpdateString:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 7824293346971475647}
+        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
+        m_MethodName: set_text
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 1
+  references:
+    version: 2
+    RefIds: []
 --- !u!1 &6223591576765649657
 GameObject:
   m_ObjectHideFlags: 0

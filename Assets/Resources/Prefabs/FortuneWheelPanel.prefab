@@ -57,6 +57,7 @@ GameObject:
   - component: {fileID: 5026453013359739437}
   - component: {fileID: 3827318140685829445}
   - component: {fileID: 6924282799220471297}
+  - component: {fileID: 4256067760377649517}
   m_Layer: 0
   m_Name: ResultText
   m_TagString: Untagged
@@ -182,6 +183,26 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &4256067760377649517
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1007584972017617799}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e1d97dc977c9b240b5980d0e18edfb6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Controllers.UI.LocalizedFontAsset
+  m_LocalizedAssetReference:
+    m_TableReference:
+      m_TableCollectionName: UI_Fonts
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key: PrimaryFont
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
 --- !u!1 &2615488721169234435
 GameObject:
   m_ObjectHideFlags: 0
@@ -542,6 +563,7 @@ GameObject:
   - component: {fileID: 190956903698911108}
   - component: {fileID: 5448096420123283337}
   - component: {fileID: 2180661453724104106}
+  - component: {fileID: 7400935259981719801}
   m_Layer: 0
   m_Name: SpinButtonText
   m_TagString: Untagged
@@ -667,6 +689,26 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &7400935259981719801
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3951386891843523015}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e1d97dc977c9b240b5980d0e18edfb6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Controllers.UI.LocalizedFontAsset
+  m_LocalizedAssetReference:
+    m_TableReference:
+      m_TableCollectionName: UI_Fonts
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key: PrimaryFont
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
 --- !u!1 &4515689147083972167
 GameObject:
   m_ObjectHideFlags: 0
@@ -745,11 +787,15 @@ MonoBehaviour:
   blueSliceTextColor: {r: 1, g: 1, b: 1, a: 1}
   whiteSliceTextColor: {r: 0.43529412, g: 0.75686276, b: 0.972549, a: 1}
   spinButton: {fileID: 8054382245947382838}
+  spinButtonImage: {fileID: 0}
   spinButtonText: {fileID: 2180661453724104106}
   closeButton: {fileID: 485727247764279000}
   resultText: {fileID: 6924282799220471297}
   titleText: {fileID: 1208094948579232431}
   subtitleText: {fileID: 0}
+  spinAvailableSprite: {fileID: 0}
+  spinActiveSprite: {fileID: 0}
+  spinCooldownSprite: {fileID: 0}
   fortuneWheelConfig: {fileID: 11400000, guid: 23bbd3ce7a5796641be241d8c61a1c6d, type: 2}
 --- !u!1 &4931351313153618604
 GameObject:
@@ -801,6 +847,8 @@ GameObject:
   - component: {fileID: 7312838604605807783}
   - component: {fileID: 7423645203931721996}
   - component: {fileID: 1208094948579232431}
+  - component: {fileID: 4908172902738080417}
+  - component: {fileID: 7562510361401325488}
   m_Layer: 0
   m_Name: TitleText
   m_TagString: Untagged
@@ -926,6 +974,66 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &4908172902738080417
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7279965921771599465}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e1d97dc977c9b240b5980d0e18edfb6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Controllers.UI.LocalizedFontAsset
+  m_LocalizedAssetReference:
+    m_TableReference:
+      m_TableCollectionName: UI_Fonts
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key: PrimaryFont
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+--- !u!114 &7562510361401325488
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7279965921771599465}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Components.LocalizeStringEvent
+  m_StringReference:
+    m_TableReference:
+      m_TableCollectionName: UI_Common
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key: wheel.title
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  m_FormatArguments: []
+  m_UpdateString:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1208094948579232431}
+        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
+        m_MethodName: set_text
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 1
+  references:
+    version: 2
+    RefIds: []
 --- !u!1 &7614833061742841606
 GameObject:
   m_ObjectHideFlags: 0

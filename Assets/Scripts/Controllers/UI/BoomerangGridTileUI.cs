@@ -2,6 +2,7 @@ using System;
 using Data.ValueObject;
 using DG.Tweening;
 using Enums;
+using Localization;
 using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
@@ -93,10 +94,11 @@ namespace Controllers.UI
             }
             ResetMotion();
             ResetStateMotion();
+            _hasPriceLabel = false;
             _data = data;
             iconImage.sprite = data.Icon;
             iconImage.preserveAspect = true;
-            nameText.text = data.Title;
+            nameText.text = L10n.BoomerangTitle(data.Id);
         }
 
         internal void SetSelected(bool isSelected, bool animate = false)
@@ -159,10 +161,10 @@ namespace Controllers.UI
             _priceLabelValue = labelValue;
             priceText.text = label switch
             {
-                PriceLabel.Level => $"LV {labelValue}",
-                PriceLabel.RewardedAd => "1 AD",
-                PriceLabel.Owned => "OWNED",
-                _ => labelValue > 0 ? labelValue.ToString() : "FREE"
+                PriceLabel.Level => L10n.UI("store.tile.level", labelValue),
+                PriceLabel.RewardedAd => L10n.UI("store.tile.ad"),
+                PriceLabel.Owned => L10n.UI("store.tile.owned"),
+                _ => labelValue > 0 ? labelValue.ToString() : L10n.UI("store.tile.free")
             };
         }
 

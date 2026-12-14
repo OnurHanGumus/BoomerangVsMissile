@@ -1,0 +1,644 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Store_Boomerangs_tr
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: tr
+  m_SharedData: {fileID: 11400000, guid: e94f9895c1b287a4d8eaa9ba090d69ca, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 463011840
+    m_Localized: Klasik V-Kavis
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566272
+    m_Localized: "Her \xE7ayla\u011F\u0131n ilk g\xF6z a\u011Fr\u0131s\u0131; ustalar
+      bile elinin alt\u0131nda bir tane bulundurur."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566273
+    m_Localized: "Alt\u0131n Muz"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566274
+    m_Localized: "Att\u0131k\xE7a eline geri gelen tek at\u0131\u015Ft\u0131rmal\u0131k!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566275
+    m_Localized: "Baston \u015Eeker"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566276
+    m_Localized: "Yemek i\xE7in de\u011Fil, f\u0131rlatmak i\xE7in yap\u0131lm\u0131\u015F
+      tek y\u0131lba\u015F\u0131 \u015Fekeri."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566277
+    m_Localized: "Soytar\u0131 Bumerang\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566278
+    m_Localized: "F\u0131rlat\u0131rken kral g\xFCld\xFC, geri d\xF6nerken soytar\u0131
+      g\xFCld\xFC."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760576
+    m_Localized: Karpuz Dilimi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760577
+    m_Localized: "Yaz ak\u015Famlar\u0131n\u0131n en serin, en sulu silah\u0131."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760578
+    m_Localized: "\xC7ifte Ac\u0131 Biber"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760579
+    m_Localized: "\u0130ki kat ac\u0131; giderken yak\u0131yor, d\xF6nerken bir daha
+      yak\u0131yor!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760580
+    m_Localized: "Kiraz \xC7i\xE7e\u011Fi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760581
+    m_Localized: "Bahardan kopma narin bir dal; bah\xE7e sakinleri h\xE2l\xE2 geri
+      istiyor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760582
+    m_Localized: "Kadim Avc\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760583
+    m_Localized: "Ba\u015Flang\u0131\xE7 seviyesinin en seri, en k\u0131vrak at\u0131\u015Flar\u0131ndan
+      biri."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760584
+    m_Localized: Pembe Donut
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760585
+    m_Localized: "Tatl\u0131 krizine birebir; f\u0131r\u0131ndan \xE7\u0131k\u0131p
+      d\xF6n\xFCp dola\u015F\u0131p eline geliyor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760586
+    m_Localized: "Yap\u0131 Blo\u011Fu"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760587
+    m_Localized: "Gece karanl\u0131kta \xFCzerine basman\u0131n ac\u0131s\u0131n\u0131
+      iyi bilen biri tasarlad\u0131."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760588
+    m_Localized: Siber Voksel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760589
+    m_Localized: "Bir yerlerde eski bir atari makinesinin birka\xE7 pikseli eksik."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760590
+    m_Localized: "Ka\u011F\u0131t Origami"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760591
+    m_Localized: "\u0130lk u\xE7u\u015Funu derste \xF6\u011Fretmenin masas\u0131n\u0131n
+      \xFCst\xFCnden yapt\u0131."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760592
+    m_Localized: Mavi Kelebek
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760593
+    m_Localized: "Tek bir at\u0131\u015Fta kanat \xE7\u0131rpan reng\xE2renk bir
+      r\xFCzg\xE2r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760594
+    m_Localized: "Koz As\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760595
+    m_Localized: "Ayn\u0131 kozu hem giderken hem d\xF6nerken oynama \u015Fans\u0131."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760596
+    m_Localized: "\xC7ifte Elektro"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760597
+    m_Localized: "Hoparl\xF6r\xFC patlatan sert bir rock solosu gibi iniyor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760598
+    m_Localized: Pepperoni Pizza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760599
+    m_Localized: "Kurye h\xE2l\xE2 bu sipari\u015Fin neden hep eline geri d\xF6nd\xFC\u011F\xFCn\xFC
+      \xE7\xF6zemedi."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760600
+    m_Localized: "K\xF6pekbal\u0131\u011F\u0131 Y\xFCzgeci"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760601
+    m_Localized: "Cankurtaran d\xFCd\xFC\u011F\xFC \xE7al\u0131p sahili yine bo\u015Faltt\u0131."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760602
+    m_Localized: "Firavun B\xF6ce\u011Fi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760603
+    m_Localized: "Son \xF6d\xFCn\xE7 alan ki\u015Fi hiyeroglifle 'yar\u0131n getiririm'
+      diye not b\u0131rakm\u0131\u015F."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760604
+    m_Localized: "Bambu Dal\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760605
+    m_Localized: "Panda hi\xE7 ilgisi yokmu\u015F gibi yap\u0131p acilen geri istiyor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760606
+    m_Localized: Kozmik Nebula
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760607
+    m_Localized: "Gece g\xF6\u011F\xFCne savruldu\u011Funda y\u0131ld\u0131zlar bile
+      bir anl\u0131\u011F\u0131na pe\u015Finden d\xF6nd\xFC."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760608
+    m_Localized: Siber Ekolayzer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760609
+    m_Localized: Ritmi sal, nakaratta havada yakala!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760610
+    m_Localized: Okyanus Yunusu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760611
+    m_Localized: "Numaray\u0131 bir g\xFCnde kapt\u0131, \u015Fimdi her yakalay\u0131\u015Fta
+      bal\u0131k bekliyor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760612
+    m_Localized: Retro Plak
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760613
+    m_Localized: "Her at\u0131\u015Fta DJ ba\u015Fa sar\u0131p ayn\u0131 pla\u011F\u0131
+      yeniden \xE7al\u0131yor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760614
+    m_Localized: "Aero Pen\xE7e"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760615
+    m_Localized: "Test pilotu u\xE7u\u015Funa bay\u0131ld\u0131 ama art\u0131k u\xE7a\u011F\u0131na
+      geri takmak istiyor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760616
+    m_Localized: "D\xF6rt B\u0131\xE7akl\u0131 X"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760617
+    m_Localized: "G\xF6z a\xE7\u0131p kapayana kadar hedefi vurup eline d\xF6n\xFCyor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760618
+    m_Localized: "Kavisli T\u0131rpan"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760619
+    m_Localized: "Vurdu mu ses getirir, d\xF6n\xFC\u015Fte de hi\xE7 acele etmez."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760620
+    m_Localized: Hayalet Pelerin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760621
+    m_Localized: "Terzi kabinin bombo\u015F oldu\u011Funa yemin ediyor ama pelerin
+      ortada yok!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760622
+    m_Localized: "Omega Yay\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760623
+    m_Localized: "Mucidi 'bundan iyisi olmaz' deyip emekli oldu, \xF6\u011Flene kalmadan
+      at\xF6lyeye geri d\xF6nd\xFC."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760624
+    m_Localized: S-Dalga
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760625
+    m_Localized: "Elden fi\u015Fek gibi \xE7\u0131kar, hedefe a\u011F\u0131r oturur."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760626
+    m_Localized: "Katlan\u0131r Makas"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760627
+    m_Localized: "Makasla ko\u015Fmay\u0131n dediler, u\xE7urmay\u0131n diyen olmad\u0131!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760628
+    m_Localized: "\xC7ifte Anahtar"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760629
+    m_Localized: "Sanayiden \xE7\u0131kma; her darbede kaporta masraf\u0131 yaz\u0131yor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760630
+    m_Localized: Ahtapot Kolu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760631
+    m_Localized: "Derinlerde bir ahtapot h\xE2l\xE2 kollar\u0131n\u0131 say\u0131p
+      eksik \xE7\u0131kar\u0131yor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760632
+    m_Localized: Oyma Kaya
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760633
+    m_Localized: "'B\u0131rak \u015Funu elinden!' diye ba\u011F\u0131r\u0131lan o
+      a\u011F\u0131r ta\u015F tam olarak bu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760634
+    m_Localized: "T\xFCy Kanat"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760635
+    m_Localized: "R\xFCzg\xE2rla yar\u0131\u015Fa girdi, \u015Fimdi r\xFCzg\xE2r
+      r\xF6van\u015F istiyor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760636
+    m_Localized: Daire Testere
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760637
+    m_Localized: "Marangoz hafta sonu i\xE7in \xF6d\xFCn\xE7 verdi, at\xF6lyesi h\xE2l\xE2
+      yar\u0131m bekliyor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760638
+    m_Localized: "\xC7ifte Katana"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760639
+    m_Localized: "Usta at\u0131\u015F\u0131n\u0131 \xF6m\xFCr boyu \xE7al\u0131\u015Ft\u0131;
+      \xE7\u0131ra\u011F\u0131 h\xE2l\xE2 yakalamay\u0131 \xE7\xF6z\xFCyor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760640
+    m_Localized: "\xC7ifte Fildi\u015Fi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760641
+    m_Localized: "Buzul \xE7a\u011F\u0131ndan kalma; mamut h\xE2l\xE2 hesab\u0131n\u0131
+      soruyor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760642
+    m_Localized: "Korsan D\xFCmeni"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760643
+    m_Localized: "Kaptan bir kere f\u0131rlatt\u0131, tayfa o g\xFCnd\xFCr daire
+      \xE7izip duruyor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954880
+    m_Localized: "Yenge\xE7 K\u0131skac\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954881
+    m_Localized: "Yenge\xE7 'ufak bir \xE7imdik' diyor ama f\xFCzeler pek kat\u0131lm\u0131yor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954882
+    m_Localized: "D\xF6k\xFCm Tava"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954883
+    m_Localized: "S\u0131cak kahvalt\u0131 yan\u0131nda bolca kaporta hasar\u0131!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954884
+    m_Localized: Hayalet Kanat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954885
+    m_Localized: "Gizlilik testinde kimse g\xF6remedi; hangardakiler h\xE2l\xE2 ar\u0131yor
+      ama testten tam puan ald\u0131."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954886
+    m_Localized: Halo Halka
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954887
+    m_Localized: "O kadar h\u0131zl\u0131 ge\xE7ti ki trib\xFCnler sadece \u015Fa\u015Fk\u0131n
+      \u015Fa\u015Fk\u0131n arkas\u0131ndan bakakald\u0131."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954888
+    m_Localized: "Hilal Yay\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954889
+    m_Localized: "G\xF6ky\xFCz\xFCne bakanlar d\xFCn ay\u0131n daha b\xFCy\xFCk oldu\u011Funa
+      yemin ediyor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954890
+    m_Localized: "Viking Baltas\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954891
+    m_Localized: "Vurdu\u011Fu an yank\u0131s\u0131 ta \xF6b\xFCr k\u0131y\u0131da
+      duyuluyor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954892
+    m_Localized: "\u015E\xF6valye K\u0131l\u0131c\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954893
+    m_Localized: "\u0130ki ucu da keskin; hangisinin \xF6nce vuraca\u011F\u0131na
+      bir t\xFCrl\xFC karar veremiyorlar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954894
+    m_Localized: Neon Siber
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954895
+    m_Localized: "Giderken de d\xF6nerken de radara yakalan\u0131yor; ayn\u0131 sokakta
+      \xE7ift h\u0131z cezas\u0131!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954896
+    m_Localized: Flying-V Gitar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954897
+    m_Localized: "Sahne ekibi her final \xF6ncesi 'Kafalar\u0131 e\u011Fin!' diye
+      ba\u011F\u0131r\u0131yor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954898
+    m_Localized: "Korsan \xC7\u0131pas\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954899
+    m_Localized: "Kaptan bir kere denize savurdu, o g\xFCn bug\xFCnd\xFCr gemi yerinde
+      durmuyor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954900
+    m_Localized: "\u015Eansl\u0131 Nal"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954901
+    m_Localized: "Vah\u015Fi Bat\u0131'da art\u0131k kimse bu nala kar\u015F\u0131
+      bahse girmiyor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954902
+    m_Localized: "Zombi Kemi\u011Fi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954903
+    m_Localized: "K\xF6pek \xFC\xE7 kez bah\xE7eye g\xF6md\xFC, \xFC\xE7\xFCnde de
+      topra\u011F\u0131 kaz\u0131p geri \xE7\u0131kt\u0131."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954904
+    m_Localized: Ninja Kunai
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954905
+    m_Localized: "F\u0131rlatmas\u0131 kolay, as\u0131l ustal\u0131k bu h\u0131zla
+      d\xF6neni havada yakalamak."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954906
+    m_Localized: "\xC7ark ve Piston"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954907
+    m_Localized: "At\xF6lyeden artan di\u015Flilerle yap\u0131ld\u0131 ama darbesi
+      fabrika \xE7\u0131k\u0131\u015F\u0131!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954908
+    m_Localized: "Aztek Ye\u015Fim Y\u0131lan\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954909
+    m_Localized: "Her g\xFCn bat\u0131m\u0131nda tap\u0131na\u011F\u0131n penceresi
+      onun d\xF6n\xFC\u015F\xFC i\xE7in aral\u0131k b\u0131rak\u0131l\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954910
+    m_Localized: "Roket \u0130ticisi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954911
+    m_Localized: Kontrol merkezi sevinmeye kalmadan rampaya geri iniyor.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954912
+    m_Localized: Obsidyen Gargoyl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954913
+    m_Localized: "Eski katedralin \xE7at\u0131s\u0131nda art\u0131k g\xF6ze batan
+      bo\u015F bir k\xF6\u015Fe var."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954914
+    m_Localized: Mini UFO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954915
+    m_Localized: "H\u0131zl\u0131 gider, hafif dokunur; uzayl\u0131lar sadece gezmeye
+      u\u011Fram\u0131\u015F."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954916
+    m_Localized: Retro Poligon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954917
+    m_Localized: "99. b\xF6l\xFCm\xFC ge\xE7ince atari ekran\u0131ndan f\u0131rlay\u0131p
+      \xE7\u0131kt\u0131\u011F\u0131 s\xF6yleniyor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954918
+    m_Localized: "Zehirli Kurba\u011Fa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954919
+    m_Localized: "Teraryuma ikinci kilidi takt\u0131rd\u0131, yine de yerinde durmuyor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954920
+    m_Localized: "G\xF6klerin Gazab\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954921
+    m_Localized: "Y\u0131ld\u0131z gibi kayar, \u015Fa\u015F\u0131rt\u0131c\u0131
+      derecede k\u0131sa bir y\xF6r\xFCngede eline d\xF6ner."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954922
+    m_Localized: Ametist Kristali
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954923
+    m_Localized: "Masa s\xFCs\xFC diye sat\u0131ld\u0131 ama masa bir hafta bile
+      dayanamad\u0131."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954924
+    m_Localized: "Pirin\xE7 Pusula"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954925
+    m_Localized: "\u0130bresi kuzeyi de\u011Fil, her seferinde senin elini g\xF6steriyor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954926
+    m_Localized: Biyonik Omurga
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954927
+    m_Localized: "Robot bir kez dik durmaya kalkt\u0131, ertesi g\xFCn omurgas\u0131
+      gitti."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954928
+    m_Localized: Batarang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954929
+    m_Localized: "Karanl\u0131k bir \xE7at\u0131 kat\u0131ndan \xE7\u0131kma ama
+      tek darbede i\u015F bitiriyor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954930
+    m_Localized: "Magma Kayas\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954931
+    m_Localized: "Yanarda\u011F\u0131n g\xF6zdesi; h\xE2l\xE2 duman\u0131 \xFCzerinde
+      t\xFCt\xFCyor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954932
+    m_Localized: "Buzul Par\xE7as\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954933
+    m_Localized: "Koca buzuldan kopar\u0131lm\u0131\u015F, de\u011Fdi\u011Fi yeri
+      buz kesen keskin bir par\xE7a."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954934
+    m_Localized: "Ate\u015F ve Buz"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954935
+    m_Localized: "'Oda s\u0131cak m\u0131 so\u011Fuk mu?' kavgas\u0131 sonunda bumeranga
+      d\xF6n\xFC\u015Ft\xFC."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954936
+    m_Localized: "Alt\u0131n \xC7akram"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954937
+    m_Localized: "O kadar h\u0131zl\u0131 d\xF6n\xFCyor ki elden \xE7\u0131karmak
+      bile maharet ister."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954938
+    m_Localized: "Ejder Kanad\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954939
+    m_Localized: "Y\xFCzy\u0131l boyunca kimse elini s\xFCrmeye cesaret edemedi;
+      sonra ejderha uyand\u0131."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954940
+    m_Localized: "\xC7\xF6l Akrebi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954941
+    m_Localized: "Yere indi\u011Finde \xE7\xF6l rehberleri bile \xF6nce botlar\u0131n\u0131
+      kontrol eder."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954942
+    m_Localized: "Y\u0131ld\u0131z Kalkan\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954943
+    m_Localized: "Kay\u0131p e\u015Fya dolab\u0131na d\xFC\u015Fmeye f\u0131rsat
+      b\u0131rakmadan eline d\xF6ner."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954944
+    m_Localized: "F\u0131rt\u0131na \xC7ekici"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954945
+    m_Localized: "\xD6yle bir iniyor ki g\xF6k g\xFCr\xFClt\xFCs\xFC bile arkas\u0131ndan
+      yeti\u015Femiyor."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

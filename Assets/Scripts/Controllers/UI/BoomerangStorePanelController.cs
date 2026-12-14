@@ -1,6 +1,7 @@
 using Data.ValueObject;
 using DG.Tweening;
 using Enums;
+using Localization;
 using Managers;
 using Signals;
 using TMPro;
@@ -17,15 +18,17 @@ namespace Controllers.UI
             private readonly TextMeshProUGUI _label;
             private readonly float _maximum;
             private readonly string _format;
+            private readonly bool _isLocalizedKey;
             private float _displayedValue;
             private Tween _numberTween;
 
-            public StatRow(Slider slider, TextMeshProUGUI label, float maximum, string format)
+            public StatRow(Slider slider, TextMeshProUGUI label, float maximum, string format, bool isLocalizedKey = false)
             {
                 _slider = slider;
                 _label = label;
                 _maximum = maximum;
                 _format = format;
+                _isLocalizedKey = isLocalizedKey;
             }
 
             public void Show(float value, bool animate)
@@ -55,6 +58,12 @@ namespace Controllers.UI
             private void ShowNumber(float value)
             {
                 _displayedValue = value;
+                if (_isLocalizedKey)
+                {
+                    _label.text = L10n.UI(_format, value);
+                    return;
+                }
+
                 _label.SetText(_format, value);
             }
         }
@@ -136,7 +145,7 @@ namespace Controllers.UI
             _speedStat = new StatRow(speedSlider, speedValueText, BoomerangItemData.MaxSpeed, "{0:0.0}");
             _returnSpeedStat = new StatRow(returnSpeedSlider, returnSpeedValueText,
                 BoomerangItemData.MaxReturnSpeedMultiplier, "{0:0.0}x");
-            _damageStat = new StatRow(damageSlider, damageValueText, BoomerangItemData.MaxDamage, "{0:0} DMG");
+            _damageStat = new StatRow(damageSlider, damageValueText, BoomerangItemData.MaxDamage, "store.stat.damage_value", true);
             _sizeStat = new StatRow(sizeSlider, sizeValueText, BoomerangItemData.MaxSizeMultiplier, "{0:0.0}x");
             _panelAnimator = GetComponentInParent<UIPanelAnimator>();
             _levelSignals = LevelSignals.Instance;
@@ -341,12 +350,12 @@ namespace Controllers.UI
 
             if (inspectorTitleText != null)
             {
-                inspectorTitleText.text = data.Title;
+                inspectorTitleText.text = L10n.BoomerangTitle(data.Id);
             }
 
             if (inspectorDescText != null)
             {
-                inspectorDescText.text = data.Description;
+                inspectorDescText.text = L10n.BoomerangDescription(data.Id);
             }
 
             if (inspectorTierText != null)
@@ -354,11 +363,11 @@ namespace Controllers.UI
                 int tierNumber = (int)data.Tier + 1;
                 if (!availability.IsUnlocked)
                 {
-                    inspectorTierText.text = $"TIER {tierNumber}  •  <color=#FF6666>LOCKED (LV {availability.UnlockLevel})</color>";
+                    inspectorTierText.text = L10n.UI("store.tier_locked", tierNumber, availability.UnlockLevel);
                 }
                 else
                 {
-                    inspectorTierText.text = $"TIER {tierNumber}";
+                    inspectorTierText.text = L10n.UI("store.tier", tierNumber);
                 }
             }
 
@@ -388,23 +397,23 @@ namespace Controllers.UI
             if (isOwned)
             {
                 bool isEquipped = _store.IsEquipped(data.Id);
-                SetActionButton(isEquipped ? "EQUIPPED" : "EQUIP", isEquipped ? slateRibbonSprite : equipRibbonSprite,
+                SetActionButton(isEquipped ? L10n.UI("store.equipped") : L10n.UI("store.equip"), isEquipped ? slateRibbonSprite : equipRibbonSprite,
                     isEquipped ? equippedColor : equipColor, !isEquipped);
             }
             else if (!isUnlocked)
             {
-                SetActionButton("LOCKED", lockedRibbonSprite, lockedColor, false);
+                SetActionButton(L10n.UI("store.locked"), lockedRibbonSprite, lockedColor, false);
             }
             else if (data.PurchaseMethod == BoomerangPurchaseMethod.RewardedAd)
             {
                 bool isPending = _store.IsAdUnlockPending;
-                SetActionButton(isPending ? "Opening ad..." : "Watch 1 ad to unlock",
+                SetActionButton(isPending ? L10n.UI("store.opening_ad") : L10n.UI("store.watch_ad_unlock"),
                     isPending ? slateRibbonSprite : buyRibbonSprite, isPending ? disabledColor : buyColor, !isPending);
             }
             else
             {
                 bool canAfford = _store.CanAfford(data.Id);
-                SetActionButton(data.Price > 0 ? $"BUY  {data.Price}" : "CLAIM FREE",
+                SetActionButton(data.Price > 0 ? L10n.UI("store.buy", data.Price) : L10n.UI("store.claim_free"),
                     canAfford ? buyRibbonSprite : slateRibbonSprite, canAfford ? buyColor : disabledColor, canAfford);
             }
         }
@@ -480,7 +489,7 @@ namespace Controllers.UI
             }
 
             UISignals.Instance.onOpenApprovalPanel.Invoke(
-                $"Buy {data.Title} for {data.Price} coins?",
+                L10n.UI("store.buy_confirm", L10n.BoomerangTitle(data.Id), data.Price),
                 () => _store.TryBuyBoomerang(id),
                 null);
             return true;

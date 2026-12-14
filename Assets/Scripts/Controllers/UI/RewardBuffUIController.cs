@@ -3,9 +3,11 @@ using System.Collections.Generic;
 using Data.ValueObject;
 using DG.Tweening;
 using Enums;
+using Localization;
 using Signals;
 using TMPro;
 using UnityEngine;
+using UnityEngine.Localization;
 using UnityEngine.UI;
 
 namespace Controllers.UI
@@ -56,6 +58,7 @@ namespace Controllers.UI
             new Dictionary<BoomerangStatEnums, BuffPillItem>(3);
 
         private bool _isSubscribed;
+        private LocalizationSignals _localizationSignals;
         #endregion
 
         #endregion
@@ -97,27 +100,21 @@ namespace Controllers.UI
 
         private void ResolveSharedFont()
         {
-            if (transform.parent != null)
+            _sharedFont = L10n.GetCurrentFont();
+        }
+
+        private void OnLocaleChanged(Locale locale)
+        {
+            _sharedFont = L10n.GetCurrentFont();
+            for (int i = 0; i < _popupPool.Count; i++)
             {
-                TextMeshProUGUI siblingTmp = transform.parent.GetComponentInChildren<TextMeshProUGUI>(true);
-                if (siblingTmp != null && siblingTmp.font != null)
-                {
-                    _sharedFont = siblingTmp.font;
-                    return;
-                }
+                _popupPool[i].Label.font = _sharedFont;
             }
 
-            if (_rootCanvas != null)
+            foreach (KeyValuePair<BoomerangStatEnums, BuffPillItem> kvp in _pills)
             {
-                TextMeshProUGUI canvasTmp = _rootCanvas.GetComponentInChildren<TextMeshProUGUI>(true);
-                if (canvasTmp != null && canvasTmp.font != null)
-                {
-                    _sharedFont = canvasTmp.font;
-                    return;
-                }
+                kvp.Value.Label.font = _sharedFont;
             }
-
-            _sharedFont = TMP_Settings.defaultFontAsset;
         }
 
         private void BuildPillsRow()
@@ -331,6 +328,9 @@ namespace Controllers.UI
                 CoreGameSignals.Instance.onReset += ClearAllVisuals;
             }
 
+            _localizationSignals = LocalizationSignals.Instance;
+            _localizationSignals.onLocaleChanged += OnLocaleChanged;
+
             _isSubscribed = true;
         }
 
@@ -354,6 +354,8 @@ namespace Controllers.UI
                 CoreGameSignals.Instance.onRestartLevel -= ClearAllVisuals;
                 CoreGameSignals.Instance.onReset -= ClearAllVisuals;
             }
+
+            _localizationSignals.onLocaleChanged -= OnLocaleChanged;
 
             _isSubscribed = false;
         }
@@ -546,13 +548,13 @@ namespace Controllers.UI
             switch (stat)
             {
                 case BoomerangStatEnums.Damage:
-                    return "DOUBLE DAMAGE!";
+                    return L10n.Gameplay("buff.popup.damage");
                 case BoomerangStatEnums.Size:
-                    return "GIANT BLADE!";
+                    return L10n.Gameplay("buff.popup.size");
                 case BoomerangStatEnums.HyperSpeed:
-                    return "HYPER SPEED!";
+                    return L10n.Gameplay("buff.popup.hyperspeed");
                 default:
-                    return "POWER UP!";
+                    return L10n.Gameplay("buff.popup.default");
             }
         }
 
@@ -563,13 +565,13 @@ namespace Controllers.UI
             {
                 case BoomerangStatEnums.Damage:
                     int dmgMult = 1 + stacks;
-                    return $"DMG x{dmgMult}  {seconds:0.0}s";
+                    return L10n.Gameplay("buff.pill.damage", dmgMult, seconds);
                 case BoomerangStatEnums.Size:
-                    return $"GIANT{stackSuffix}  {seconds:0.0}s";
+                    return L10n.Gameplay("buff.pill.size", stackSuffix, seconds);
                 case BoomerangStatEnums.HyperSpeed:
-                    return $"SPEED{stackSuffix}  {seconds:0.0}s";
+                    return L10n.Gameplay("buff.pill.hyperspeed", stackSuffix, seconds);
                 default:
-                    return $"BUFF  {seconds:0.0}s";
+                    return L10n.Gameplay("buff.pill.default", seconds);
             }
         }
     }

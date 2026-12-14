@@ -1,7 +1,9 @@
 using DG.Tweening;
+using Localization;
 using Signals;
 using TMPro;
 using UnityEngine;
+using UnityEngine.Localization;
 using UnityEngine.UI;
 
 namespace Controllers.UI
@@ -31,6 +33,7 @@ namespace Controllers.UI
         private bool _hasFillTween;
         private bool _hasPunchTween;
         private int _lastDestroyed = -1;
+        private LocalizationSignals _localizationSignals;
         #endregion
 
         #endregion
@@ -53,10 +56,12 @@ namespace Controllers.UI
         #region Event Subscription
         private void SubscribeEvents()
         {
+            _localizationSignals = LocalizationSignals.Instance;
             MissileSignals.Instance.onWaveProgressChanged += OnWaveProgressChanged;
             CoreGameSignals.Instance.onPlay += OnPlay;
             CoreGameSignals.Instance.onLevelInitialize += OnLevelInitialize;
             CoreGameSignals.Instance.onRestartLevel += OnRestartLevel;
+            _localizationSignals.onLocaleChanged += OnLocaleChanged;
         }
 
         private void UnsubscribeEvents()
@@ -65,6 +70,12 @@ namespace Controllers.UI
             CoreGameSignals.Instance.onPlay -= OnPlay;
             CoreGameSignals.Instance.onLevelInitialize -= OnLevelInitialize;
             CoreGameSignals.Instance.onRestartLevel -= OnRestartLevel;
+            _localizationSignals.onLocaleChanged -= OnLocaleChanged;
+        }
+
+        private void OnLocaleChanged(Locale locale)
+        {
+            RefreshLevelLabel();
         }
 
         private void OnDestroy()
@@ -96,7 +107,7 @@ namespace Controllers.UI
         private void RefreshLevelLabel()
         {
             int levelId = LevelSignals.Instance.onGetLevelId();
-            levelLabelText.text = $"LVL {levelId + 1}";
+            levelLabelText.text = L10n.Gameplay("wave.level", levelId + 1);
         }
 
         private void OnWaveProgressChanged(int destroyedCount, int totalCount)

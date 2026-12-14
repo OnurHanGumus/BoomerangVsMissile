@@ -1,5 +1,6 @@
 using Data.ValueObject;
 using DG.Tweening;
+using Localization;
 using Signals;
 using TMPro;
 using UnityEngine;
@@ -228,7 +229,7 @@ namespace Controllers.UI
             claimButton.interactable = _claimable;
             claimButtonBackground.sprite = _claimable ? claimableButtonSprite : slateButtonSprite;
             claimButtonBackground.color = _claimed ? ClaimedButtonColor : _claimable ? ClaimableButtonColor : LockedButtonColor;
-            claimButtonText.text = _claimed ? "TAKEN" : "CLAIM";
+            claimButtonText.text = _claimed ? L10n.UI("weekly.card_taken") : L10n.UI("weekly.card_claim");
 
             if (celebrate)
             {

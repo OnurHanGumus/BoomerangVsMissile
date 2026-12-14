@@ -20,5 +20,6 @@ namespace Enums
         MusicVolume,
         LastRewardedClearLevel,
         WinsSinceRewardOffer,
+        Language,
     }
 }

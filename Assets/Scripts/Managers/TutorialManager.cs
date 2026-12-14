@@ -4,6 +4,7 @@ using Controllers;
 using Controllers.UI;
 using Data.UnityObject;
 using Data.ValueObject;
+using Localization;
 using Signals;
 using TMPro;
 using UnityEngine;
@@ -115,13 +116,13 @@ namespace Managers
             {
                 _comboColliders[0] = SpawnTarget(_data.FirstMissilePosition);
                 _comboColliders[1] = SpawnTarget(_data.SecondMissilePosition);
-                tutorialText.text = retry ? _data.RetryPrompt : _data.HoldPrompt;
+                tutorialText.text = retry ? L10n.Gameplay("tutorial.retry") : L10n.Gameplay("tutorial.hold");
                 ShowTarget(_comboColliders[0].bounds);
             }
             else
             {
                 Collider target = SpawnTarget(_data.RecallMissilePosition);
-                tutorialText.text = _data.ThrowPrompt;
+                tutorialText.text = L10n.Gameplay("tutorial.throw");
                 ShowTarget(target.bounds);
             }
         }
@@ -153,7 +154,7 @@ namespace Managers
             int other = _comboColliders[0].bounds.SqrDistance(aim) < _comboColliders[1].bounds.SqrDistance(aim) ? 1 : 0;
             Bounds bounds = _comboColliders[other].bounds;
             bool aligned = CrossesTarget(line, returnStart, bounds);
-            tutorialText.text = aligned ? _data.ReleasePrompt : _data.WidenPrompt;
+            tutorialText.text = aligned ? L10n.Gameplay("tutorial.release") : L10n.Gameplay("tutorial.widen");
             if (aligned && _outlinedTarget != other)
             {
                 ShowTarget(bounds);
@@ -193,7 +194,7 @@ namespace Managers
             yield return new WaitForSeconds(_data.RecallCueDelay);
             _guideSlowed = true;
             _tutorial.onRecallGuideSpeedChanged(_data.RecallGuideSpeed);
-            tutorialText.text = _data.RecallPrompt;
+            tutorialText.text = L10n.Gameplay("tutorial.recall");
             Vector2 tap = _camera.ViewportToScreenPoint(new Vector3(0.72f, 0.44f));
             _ring.Show(tap, _camera.pixelHeight * 0.055f, false);
             yield return new WaitForSeconds(_data.RecallGuideDuration * _data.RecallGuideSpeed);

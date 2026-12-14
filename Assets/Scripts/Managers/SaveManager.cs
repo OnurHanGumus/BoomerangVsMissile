@@ -39,12 +39,15 @@ namespace Managers
             SaveSignals.Instance.onChangeSoundState += OnSaveData;
             SaveSignals.Instance.onChangePitchState += OnSaveData;
             SaveSignals.Instance.onChangeMusicVolume += OnSaveFloat;
+            SaveSignals.Instance.onChangeLanguage += OnSaveString;
             SaveSignals.Instance.onGetScore += OnGetData;
             SaveSignals.Instance.onGetIntWithDefault += OnGetIntWithDefault;
             SaveSignals.Instance.onGetLong += OnGetLong;
             SaveSignals.Instance.onGetSoundState += OnGetData;
             SaveSignals.Instance.onGetPitchState += OnGetData;
             SaveSignals.Instance.onGetMusicVolume += OnGetMusicVolume;
+            SaveSignals.Instance.onGetLanguage += OnGetString;
+            SaveSignals.Instance.onHasSavedKey += OnHasSavedKey;
             SaveSignals.Instance.onBuyItem += OnSaveList;
         }
 
@@ -58,12 +61,15 @@ namespace Managers
                 SaveSignals.Instance.onChangeSoundState -= OnSaveData;
                 SaveSignals.Instance.onChangePitchState -= OnSaveData;
                 SaveSignals.Instance.onChangeMusicVolume -= OnSaveFloat;
+                SaveSignals.Instance.onChangeLanguage -= OnSaveString;
                 SaveSignals.Instance.onGetScore -= OnGetData;
                 SaveSignals.Instance.onGetIntWithDefault -= OnGetIntWithDefault;
                 SaveSignals.Instance.onGetLong -= OnGetLong;
                 SaveSignals.Instance.onGetSoundState -= OnGetData;
                 SaveSignals.Instance.onGetPitchState -= OnGetData;
                 SaveSignals.Instance.onGetMusicVolume -= OnGetMusicVolume;
+                SaveSignals.Instance.onGetLanguage -= OnGetString;
+                SaveSignals.Instance.onHasSavedKey -= OnHasSavedKey;
                 SaveSignals.Instance.onBuyItem -= OnSaveList;
             }
         }
@@ -100,6 +106,11 @@ namespace Managers
             _saveGameCommand.OnSaveFloat(saveType, value, saveFiles.ToString());
         }
 
+        private void OnSaveString(string value, SaveLoadStates saveType, SaveFiles saveFiles)
+        {
+            _saveGameCommand.OnSaveString(saveType, value, saveFiles.ToString());
+        }
+
         private int OnGetData(SaveLoadStates state, SaveFiles file)
         {
             return _loadGameCommand.OnLoadGameData(state, file.ToString());
@@ -118,6 +129,16 @@ namespace Managers
         private float OnGetMusicVolume(SaveLoadStates state, SaveFiles file)
         {
             return _loadGameCommand.OnLoadFloat(state, 0.2f, file.ToString());
+        }
+
+        private string OnGetString(SaveLoadStates state, SaveFiles file)
+        {
+            return _loadGameCommand.OnLoadString(state, string.Empty, file.ToString());
+        }
+
+        private bool OnHasSavedKey(SaveLoadStates state, SaveFiles file)
+        {
+            return _loadGameCommand.HasKey(state, file.ToString());
         }
 
         private void OnSaveList(List<int> newList, SaveLoadStates saveType, SaveFiles saveFiles)

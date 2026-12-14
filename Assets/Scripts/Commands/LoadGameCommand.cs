@@ -40,5 +40,13 @@ namespace Commands
         {
             return ES3.Load<float>(saveLoadStates.ToString(), fileName + ".es3", defaultValue);
         }
+        public string OnLoadString(SaveLoadStates saveLoadStates, string defaultValue = "", string fileName = "SaveFile")
+        {
+            return ES3.Load<string>(saveLoadStates.ToString(), fileName + ".es3", defaultValue);
+        }
+        public bool HasKey(SaveLoadStates saveLoadStates, string fileName = "SaveFile")
+        {
+            return ES3.KeyExists(saveLoadStates.ToString(), fileName + ".es3");
+        }
     }
 }

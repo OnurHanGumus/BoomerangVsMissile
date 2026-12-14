@@ -16,6 +16,7 @@ namespace Signals
         public UnityAction<int, SaveLoadStates, SaveFiles> onChangeSoundState = delegate { };
         public UnityAction<int, SaveLoadStates, SaveFiles> onChangePitchState = delegate { };
         public UnityAction<float, SaveLoadStates, SaveFiles> onChangeMusicVolume = delegate { };
+        public UnityAction<string, SaveLoadStates, SaveFiles> onChangeLanguage = delegate { };
         public UnityAction<List<int>, SaveLoadStates, SaveFiles> onBuyItem = delegate { };
         public UnityAction<List<int>> onInitializeBoughtItems = delegate { };
 
@@ -25,6 +26,8 @@ namespace Signals
         public Func<SaveLoadStates, SaveFiles, int> onGetSoundState = delegate { return 1; };
         public Func<SaveLoadStates, SaveFiles, int> onGetPitchState = delegate { return 1; };
         public Func<SaveLoadStates, SaveFiles, float> onGetMusicVolume = delegate { return 0.2f; };
+        public Func<SaveLoadStates, SaveFiles, string> onGetLanguage = delegate { return string.Empty; };
+        public Func<SaveLoadStates, SaveFiles, bool> onHasSavedKey = delegate { return false; };
         //public Func<SaveLoadStates, SaveFiles, List<int>> onGetItem = delegate { return null; };
 
 

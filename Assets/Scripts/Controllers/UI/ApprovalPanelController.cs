@@ -1,5 +1,6 @@
 using DG.Tweening;
 using Enums;
+using Localization;
 using Signals;
 using TMPro;
 using UnityEngine;
@@ -28,9 +29,11 @@ namespace Controllers.UI
         [SerializeField] private TextMeshProUGUI noButtonText;
 
         [Header("Default Texts")]
+#pragma warning disable CS0414
         [SerializeField] private string defaultMessage = "Are you sure?";
         [SerializeField] private string defaultYesText = "Yes";
         [SerializeField] private string defaultNoText = "No";
+#pragma warning restore CS0414
         #endregion
 
         #region Private Variables
@@ -104,7 +107,7 @@ namespace Controllers.UI
 
         private void OnOpenApprovalPanel(string message, UnityAction onConfirm, UnityAction onCancel)
         {
-            OpenApprovalPanel(message, onConfirm, onCancel, defaultYesText, defaultNoText);
+            OpenApprovalPanel(message, onConfirm, onCancel, L10n.UI("common.yes"), L10n.UI("common.no"));
         }
 
         public void OpenApprovalPanel(
@@ -120,17 +123,17 @@ namespace Controllers.UI
 
             if (messageText != null)
             {
-                messageText.text = string.IsNullOrEmpty(message) ? defaultMessage : message;
+                messageText.text = string.IsNullOrEmpty(message) ? L10n.UI("common.are_you_sure") : message;
             }
 
             if (yesButtonText != null)
             {
-                yesButtonText.text = string.IsNullOrEmpty(yesLabel) ? defaultYesText : yesLabel;
+                yesButtonText.text = string.IsNullOrEmpty(yesLabel) ? L10n.UI("common.yes") : yesLabel;
             }
 
             if (noButtonText != null)
             {
-                noButtonText.text = string.IsNullOrEmpty(noLabel) ? defaultNoText : noLabel;
+                noButtonText.text = string.IsNullOrEmpty(noLabel) ? L10n.UI("common.no") : noLabel;
             }
 
             UISignals.Instance.onOpenPanel?.Invoke(UIPanels.ApprovalPanel);

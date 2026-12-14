@@ -22,6 +22,10 @@ namespace Commands
         {
             ES3.Save(states.ToString(), newValue, fileName + ".es3");
         }
+        public void OnSaveString(SaveLoadStates states, string newValue, string fileName = "SaveFile")
+        {
+            ES3.Save(states.ToString(), newValue, fileName + ".es3");
+        }
 
         public void SaveLevelRewardBoost(int levelId, int money, string fileName)
         {

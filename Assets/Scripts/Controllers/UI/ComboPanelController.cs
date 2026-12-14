@@ -2,6 +2,7 @@ using Data.UnityObject;
 using Data.ValueObject;
 using DG.Tweening;
 using Enums;
+using Localization;
 using Signals;
 using System;
 using TMPro;
@@ -90,9 +91,9 @@ public class ComboPanelController : MonoBehaviour
         if (_commentsData != null && _commentsData.CommentsList != null && _commentsData.CommentsList.Count > 0)
         {
             int index = Mathf.Clamp(value, 0, _commentsData.CommentsList.Count - 1);
-            return _commentsData.CommentsList[index];
+            return L10n.ComboComment(index);
         }
-        return _comboPanelData != null ? _comboPanelData.DefaultComment : "COMBO!";
+        return L10n.Gameplay("combo.default");
     }
 
     private void UpdateDisplayText(string comment, int earnedMoney, int value)
@@ -105,8 +106,9 @@ public class ComboPanelController : MonoBehaviour
 
         string hexColor = _comboPanelData != null ? _comboPanelData.MoneyColorHex : "#FFFFFFFF";
         int sizePercent = _comboPanelData != null ? _comboPanelData.MoneyTextSizePercent : 70;
+        string moneyLine = L10n.Gameplay("combo.money_line", earnedMoney);
 
-        commentTxt.text = $"<b>{comment.ToUpper()}</b>\n<size={sizePercent}%><color={hexColor}>+{earnedMoney} Money</color></size>";
+        commentTxt.text = $"<b>{L10n.ToUpper(comment)}</b>\n<size={sizePercent}%><color={hexColor}>{moneyLine}</color></size>";
         commentTxt.ForceMeshUpdate();
     }
 

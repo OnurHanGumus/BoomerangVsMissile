@@ -1,0 +1,596 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Store_Boomerangs Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: Store_Boomerangs
+  m_TableCollectionNameGuidString: e94f9895c1b287a4d8eaa9ba090d69ca
+  m_Entries:
+  - m_Id: 463011840
+    m_Key: boomerang.0.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566272
+    m_Key: boomerang.0.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566273
+    m_Key: boomerang.66.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566274
+    m_Key: boomerang.66.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566275
+    m_Key: boomerang.26.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566276
+    m_Key: boomerang.26.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566277
+    m_Key: boomerang.58.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566278
+    m_Key: boomerang.58.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760576
+    m_Key: boomerang.30.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760577
+    m_Key: boomerang.30.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760578
+    m_Key: boomerang.33.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760579
+    m_Key: boomerang.33.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760580
+    m_Key: boomerang.52.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760581
+    m_Key: boomerang.52.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760582
+    m_Key: boomerang.12.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760583
+    m_Key: boomerang.12.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760584
+    m_Key: boomerang.65.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760585
+    m_Key: boomerang.65.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760586
+    m_Key: boomerang.43.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760587
+    m_Key: boomerang.43.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760588
+    m_Key: boomerang.39.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760589
+    m_Key: boomerang.39.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760590
+    m_Key: boomerang.34.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760591
+    m_Key: boomerang.34.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760592
+    m_Key: boomerang.32.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760593
+    m_Key: boomerang.32.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760594
+    m_Key: boomerang.45.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760595
+    m_Key: boomerang.45.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760596
+    m_Key: boomerang.29.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760597
+    m_Key: boomerang.29.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760598
+    m_Key: boomerang.64.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760599
+    m_Key: boomerang.64.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760600
+    m_Key: boomerang.36.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760601
+    m_Key: boomerang.36.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760602
+    m_Key: boomerang.31.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760603
+    m_Key: boomerang.31.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760604
+    m_Key: boomerang.38.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760605
+    m_Key: boomerang.38.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760606
+    m_Key: boomerang.44.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760607
+    m_Key: boomerang.44.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760608
+    m_Key: boomerang.51.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760609
+    m_Key: boomerang.51.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760610
+    m_Key: boomerang.53.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760611
+    m_Key: boomerang.53.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760612
+    m_Key: boomerang.68.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760613
+    m_Key: boomerang.68.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760614
+    m_Key: boomerang.1.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760615
+    m_Key: boomerang.1.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760616
+    m_Key: boomerang.2.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760617
+    m_Key: boomerang.2.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760618
+    m_Key: boomerang.3.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760619
+    m_Key: boomerang.3.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760620
+    m_Key: boomerang.27.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760621
+    m_Key: boomerang.27.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760622
+    m_Key: boomerang.4.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760623
+    m_Key: boomerang.4.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760624
+    m_Key: boomerang.5.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760625
+    m_Key: boomerang.5.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760626
+    m_Key: boomerang.37.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760627
+    m_Key: boomerang.37.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760628
+    m_Key: boomerang.28.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760629
+    m_Key: boomerang.28.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760630
+    m_Key: boomerang.41.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760631
+    m_Key: boomerang.41.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760632
+    m_Key: boomerang.35.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760633
+    m_Key: boomerang.35.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760634
+    m_Key: boomerang.42.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760635
+    m_Key: boomerang.42.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760636
+    m_Key: boomerang.47.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760637
+    m_Key: boomerang.47.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760638
+    m_Key: boomerang.40.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760639
+    m_Key: boomerang.40.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760640
+    m_Key: boomerang.48.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760641
+    m_Key: boomerang.48.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760642
+    m_Key: boomerang.46.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760643
+    m_Key: boomerang.46.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954880
+    m_Key: boomerang.50.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954881
+    m_Key: boomerang.50.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954882
+    m_Key: boomerang.67.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954883
+    m_Key: boomerang.67.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954884
+    m_Key: boomerang.6.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954885
+    m_Key: boomerang.6.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954886
+    m_Key: boomerang.7.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954887
+    m_Key: boomerang.7.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954888
+    m_Key: boomerang.8.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954889
+    m_Key: boomerang.8.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954890
+    m_Key: boomerang.9.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954891
+    m_Key: boomerang.9.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954892
+    m_Key: boomerang.10.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954893
+    m_Key: boomerang.10.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954894
+    m_Key: boomerang.11.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954895
+    m_Key: boomerang.11.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954896
+    m_Key: boomerang.70.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954897
+    m_Key: boomerang.70.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954898
+    m_Key: boomerang.13.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954899
+    m_Key: boomerang.13.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954900
+    m_Key: boomerang.14.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954901
+    m_Key: boomerang.14.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954902
+    m_Key: boomerang.15.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954903
+    m_Key: boomerang.15.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954904
+    m_Key: boomerang.16.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954905
+    m_Key: boomerang.16.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954906
+    m_Key: boomerang.17.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954907
+    m_Key: boomerang.17.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954908
+    m_Key: boomerang.54.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954909
+    m_Key: boomerang.54.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954910
+    m_Key: boomerang.56.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954911
+    m_Key: boomerang.56.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954912
+    m_Key: boomerang.57.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954913
+    m_Key: boomerang.57.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954914
+    m_Key: boomerang.69.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954915
+    m_Key: boomerang.69.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954916
+    m_Key: boomerang.21.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954917
+    m_Key: boomerang.21.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954918
+    m_Key: boomerang.22.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954919
+    m_Key: boomerang.22.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954920
+    m_Key: boomerang.24.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954921
+    m_Key: boomerang.24.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954922
+    m_Key: boomerang.49.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954923
+    m_Key: boomerang.49.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954924
+    m_Key: boomerang.63.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954925
+    m_Key: boomerang.63.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954926
+    m_Key: boomerang.59.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954927
+    m_Key: boomerang.59.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954928
+    m_Key: boomerang.23.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954929
+    m_Key: boomerang.23.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954930
+    m_Key: boomerang.19.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954931
+    m_Key: boomerang.19.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954932
+    m_Key: boomerang.18.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954933
+    m_Key: boomerang.18.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954934
+    m_Key: boomerang.55.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954935
+    m_Key: boomerang.55.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954936
+    m_Key: boomerang.62.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954937
+    m_Key: boomerang.62.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954938
+    m_Key: boomerang.20.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954939
+    m_Key: boomerang.20.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954940
+    m_Key: boomerang.25.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954941
+    m_Key: boomerang.25.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954942
+    m_Key: boomerang.61.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954943
+    m_Key: boomerang.61.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954944
+    m_Key: boomerang.60.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954945
+    m_Key: boomerang.60.desc
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 2372206557720477815
+  references:
+    version: 2
+    RefIds:
+    - rid: 2372206557720477815
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1797237788252

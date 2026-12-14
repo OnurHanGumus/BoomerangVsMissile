@@ -3,9 +3,11 @@ using System.Collections.Generic;
 using Data.ValueObject;
 using DG.Tweening;
 using Enums;
+using Localization;
 using Signals;
 using TMPro;
 using UnityEngine;
+using UnityEngine.Localization;
 using UnityEngine.UI;
 
 namespace Controllers.UI
@@ -62,6 +64,7 @@ namespace Controllers.UI
         private float _grandDisplayedProgress;
         private float _countdownTimer = 0f;
         private Tween _grandSliderTween;
+        private LocalizationSignals _localizationSignals;
 
         private static readonly Color LockedButtonColor = new Color(0.84f, 0.88f, 0.92f, 0.90f);
         private static readonly Color ClaimableGrandButtonColor = new Color(1f, 1f, 1f, 1f);
@@ -103,7 +106,7 @@ namespace Controllers.UI
 
             if (fontAsset == null)
             {
-                fontAsset = Resources.Load<TMP_FontAsset>("Art/Orbitron/Orbitron-VariableFont_wght SDF");
+                fontAsset = L10n.GetCurrentFont();
             }
 
             if (cardPrefab == null)
@@ -153,8 +156,10 @@ namespace Controllers.UI
                 WeeklyTaskSignals.Instance.onTaskCompleted += OnTaskCompleted;
             }
 
+            _localizationSignals = LocalizationSignals.Instance;
             UISignals.Instance.onOpenPanel += OnOpenPanel;
             UISignals.Instance.onClosePanel += OnClosePanel;
+            _localizationSignals.onLocaleChanged += OnLocaleChanged;
         }
 
         private void UnsubscribeEvents()
@@ -168,6 +173,12 @@ namespace Controllers.UI
 
             UISignals.Instance.onOpenPanel -= OnOpenPanel;
             UISignals.Instance.onClosePanel -= OnClosePanel;
+            _localizationSignals.onLocaleChanged -= OnLocaleChanged;
+        }
+
+        private void OnLocaleChanged(Locale locale)
+        {
+            RefreshAllUI(false);
         }
 
         private void OnDestroy()
@@ -328,7 +339,7 @@ namespace Controllers.UI
                     grandPrizeClaimButtonBackground.sprite = grandSlateButtonSprite;
                     grandPrizeClaimButtonBackground.color = ClaimedButtonColor;
                 }
-                if (grandPrizeClaimButtonText != null) grandPrizeClaimButtonText.text = "CLAIMED";
+                if (grandPrizeClaimButtonText != null) grandPrizeClaimButtonText.text = L10n.UI("weekly.grand_claimed");
             }
             else if (isClaimable)
             {
@@ -338,7 +349,7 @@ namespace Controllers.UI
                     grandPrizeClaimButtonBackground.sprite = grandClaimableButtonSprite;
                     grandPrizeClaimButtonBackground.color = ClaimableGrandButtonColor;
                 }
-                if (grandPrizeClaimButtonText != null) grandPrizeClaimButtonText.text = "CLAIM PRIZE";
+                if (grandPrizeClaimButtonText != null) grandPrizeClaimButtonText.text = L10n.UI("weekly.grand_claim");
             }
             else
             {
@@ -394,7 +405,7 @@ namespace Controllers.UI
             }
             if (grandPrizeProgressText != null)
             {
-                grandPrizeProgressText.SetText("GRAND PRIZE PROGRESS: {0:0}/{1:0}", displayedCount, _grandTotalCount);
+                grandPrizeProgressText.text = L10n.UI("weekly.grand_progress", displayedCount, _grandTotalCount);
             }
             ShowGrandClaimProgress(displayedCount);
         }
@@ -416,7 +427,7 @@ namespace Controllers.UI
 
             long remainingSeconds = WeeklyTaskSignals.Instance.onGetRemainingSeconds();
             TimeSpan span = TimeSpan.FromSeconds(Mathf.Max(0, remainingSeconds));
-            countdownText.text = $"RESETS IN: {span.Days}d {span.Hours:D2}h {span.Minutes:D2}m";
+            countdownText.text = L10n.UI("weekly.resets_in", span.Days, span.Hours, span.Minutes);
         }
 
         private void OnGrandPrizeClaimClicked()
@@ -736,10 +747,13 @@ namespace Controllers.UI
             rt.offsetMax = Vector2.zero;
 
             TextMeshProUGUI tmp = go.GetComponent<TextMeshProUGUI>();
-            if (fontAsset != null)
+            tmp.font = L10n.GetCurrentFont();
+            LocalizedFontAsset localizedFont = go.AddComponent<LocalizedFontAsset>();
+            localizedFont.AssetReference = new UnityEngine.Localization.LocalizedTmpFont
             {
-                tmp.font = fontAsset;
-            }
+                TableReference = LocalizationTables.UIFonts,
+                TableEntryReference = LocalizationTables.PrimaryFontKey
+            };
             tmp.text = text;
             tmp.fontSize = fontSize;
             tmp.alignment = align;

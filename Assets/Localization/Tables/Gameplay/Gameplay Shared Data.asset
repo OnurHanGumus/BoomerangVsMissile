@@ -1,0 +1,140 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Gameplay Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: Gameplay
+  m_TableCollectionNameGuidString: d4482eec1479bad47abdcdc3944f2819
+  m_Entries:
+  - m_Id: 425263104
+    m_Key: wave.level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817536
+    m_Key: tutorial.hold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817537
+    m_Key: tutorial.widen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817538
+    m_Key: tutorial.release
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817539
+    m_Key: tutorial.retry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817540
+    m_Key: tutorial.throw
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817541
+    m_Key: tutorial.recall
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817542
+    m_Key: combo.default
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817543
+    m_Key: combo.money_line
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817544
+    m_Key: combo.comment.0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817545
+    m_Key: combo.comment.1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817546
+    m_Key: combo.comment.2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817547
+    m_Key: combo.comment.3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817548
+    m_Key: combo.comment.4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817549
+    m_Key: combo.comment.5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817550
+    m_Key: combo.comment.6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817551
+    m_Key: combo.comment.7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817552
+    m_Key: bonus.exploder
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817553
+    m_Key: bonus.return_hit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817554
+    m_Key: bonus.close_call
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817555
+    m_Key: buff.popup.damage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817556
+    m_Key: buff.popup.size
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817557
+    m_Key: buff.popup.hyperspeed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817558
+    m_Key: buff.popup.default
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817559
+    m_Key: buff.pill.damage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817560
+    m_Key: buff.pill.size
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817561
+    m_Key: buff.pill.hyperspeed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817562
+    m_Key: buff.pill.default
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 2372206557720477807
+  references:
+    version: 2
+    RefIds:
+    - rid: 2372206557720477807
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1797237756582

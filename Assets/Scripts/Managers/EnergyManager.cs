@@ -2,6 +2,7 @@ using System;
 using Data.UnityObject;
 using Data.ValueObject;
 using Enums;
+using Localization;
 using Signals;
 using UnityEngine;
 
@@ -226,7 +227,7 @@ namespace Managers
                 if (_data.EnableRewardedAdRefillPrompt)
                 {
                     UISignals.Instance.onOpenApprovalPanel(
-                        "Out of Energy!\nWatch 1 ad for +1 Energy?",
+                        L10n.UI("energy.out_of_energy_prompt"),
                         ShowEnergyRefillAd,
                         null);
                 }

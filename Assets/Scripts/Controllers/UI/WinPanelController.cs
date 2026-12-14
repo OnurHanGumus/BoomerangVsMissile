@@ -1,6 +1,7 @@
 using Data.UnityObject;
 using DG.Tweening;
 using Enums;
+using Localization;
 using Signals;
 using TMPro;
 using UnityEngine;
@@ -229,12 +230,14 @@ namespace Controllers.UI
 
             if (hasOffer)
             {
-                string action = AdSignals.Instance.onIsRewardedAdReady() ? "WATCH AD" : "LOAD AD";
-                rewardAdLabel.text = $"{action}  <b>x{offerTotal / _lastRewardAmount} COINS</b>";
+                string action = AdSignals.Instance.onIsRewardedAdReady()
+                    ? L10n.UI("win.watch_ad")
+                    : L10n.UI("win.load_ad");
+                rewardAdLabel.text = L10n.UI("win.reward_ad_offer", action, offerTotal / _lastRewardAmount);
             }
             else if (_boostedRewardTotal > 0)
             {
-                rewardAdLabel.text = $"<b>x{_boostedRewardTotal / _lastRewardAmount} BONUS CLAIMED</b>";
+                rewardAdLabel.text = L10n.UI("win.reward_ad_claimed", _boostedRewardTotal / _lastRewardAmount);
             }
         }
 
@@ -254,8 +257,12 @@ namespace Controllers.UI
             }
 
             SetRewardAdFlowActive(true);
-            approvalPanel.OpenApprovalPanel($"Watch an ad to earn {offerTotal} coins total?",
-                OnConfirmRewardAd, EndRewardAdFlow, "Watch Ad", "No Thanks");
+            approvalPanel.OpenApprovalPanel(
+                L10n.UI("win.reward_ad_confirm", offerTotal),
+                OnConfirmRewardAd,
+                EndRewardAdFlow,
+                L10n.UI("win.reward_ad_confirm_yes"),
+                L10n.UI("win.reward_ad_confirm_no"));
         }
 
         private void OnConfirmRewardAd()

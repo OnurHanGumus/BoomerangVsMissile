@@ -1,9 +1,12 @@
+using Controllers.UI;
 using Enums;
+using Localization;
 using Signals;
 using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.Localization;
 using UnityEngine.UI;
 
 public class OptionsPanelController : MonoBehaviour
@@ -16,10 +19,14 @@ public class OptionsPanelController : MonoBehaviour
     [SerializeField] private Slider musicVolumeSlider;
     [SerializeField] private float maxMusicVolume = 0.2f;
     [SerializeField] private AudioSource audioSource;
+    [SerializeField] private Button languageButton;
+    [SerializeField] private TextMeshProUGUI languageButtonText;
+    [SerializeField] private LanguagePickerController languagePicker;
     #endregion
     #region Private Variables
     private bool _pitchActiveness;
     private float _musicVolume;
+    private LocalizationSignals _localizationSignals;
     #endregion
     #endregion
 
@@ -40,11 +47,18 @@ public class OptionsPanelController : MonoBehaviour
             pitchToggle.isOn = _pitchActiveness;
             pitchToggle.onValueChanged.AddListener(OnPitchToggleValueChanged);
         }
+
+        _localizationSignals = LocalizationSignals.Instance;
+        _localizationSignals.onLocaleChanged += OnLocaleChanged;
+        languageButton.onClick.AddListener(OpenLanguagePicker);
+        RefreshLanguageButtonLabel(_localizationSignals.onGetCurrentLocale());
     }
 
     private void OnDestroy()
     {
         musicVolumeSlider.onValueChanged.RemoveListener(OnMusicVolumeChanged);
+        languageButton.onClick.RemoveListener(OpenLanguagePicker);
+        _localizationSignals.onLocaleChanged -= OnLocaleChanged;
     }
 
     private void OnMusicVolumeChanged(float value)
@@ -67,6 +81,22 @@ public class OptionsPanelController : MonoBehaviour
     {
         OnPitchValueChanged();
     }
+    public void OpenLanguagePicker()
+    {
+        AudioSignals.Instance.onPlaySound(AudioSoundEnums.Click);
+        languagePicker.Open();
+    }
+
+    private void OnLocaleChanged(Locale locale)
+    {
+        RefreshLanguageButtonLabel(locale);
+    }
+
+    private void RefreshLanguageButtonLabel(Locale locale)
+    {
+        languageButtonText.text = L10n.GetLocaleNativeName(locale);
+    }
+
     public void OpenSourcesPanel()
     {
         AudioSignals.Instance.onPlaySound(AudioSoundEnums.Click);
@@ -75,6 +105,7 @@ public class OptionsPanelController : MonoBehaviour
 
     public void CloseOptionsPanel()
     {
+        languagePicker.Close();
         UISignals.Instance.onClosePanel?.Invoke(UIPanels.OptionsPanel);
         UISignals.Instance.onOpenPanel?.Invoke(UIPanels.StartPanel);
 

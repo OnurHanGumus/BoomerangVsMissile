@@ -1,0 +1,607 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Store_Boomerangs_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: e94f9895c1b287a4d8eaa9ba090d69ca, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 463011840
+    m_Localized: Classic V-Curve
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566272
+    m_Localized: Every rookie starts here. Even the veterans keep one handy.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566273
+    m_Localized: Golden Banana
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566274
+    m_Localized: Finally, a snack that comes back.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566275
+    m_Localized: Candy Cane
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566276
+    m_Localized: The only candy cane Santa asks you to throw.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566277
+    m_Localized: Jester Harlequin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566278
+    m_Localized: The king laughed when the jester threw it. The jester laughed when
+      it came back.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760576
+    m_Localized: Watermelon Slice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760577
+    m_Localized: Seed-spitting contests were only the beginning.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760578
+    m_Localized: Twin Chili Peppers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760579
+    m_Localized: This double order comes back with a kick.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760580
+    m_Localized: Cherry Blossom Branch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760581
+    m_Localized: The garden club has asked for it back.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760582
+    m_Localized: Traditional Kylie Boomerang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760583
+    m_Localized: One of the quickest throws in the starter tier.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760584
+    m_Localized: Pink Sprinkle Donut
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760585
+    m_Localized: The baker calls the trip back a doughnut run.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760586
+    m_Localized: Toy Brick Boomerang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760587
+    m_Localized: Built by someone who knows exactly how much it hurts to step on
+      one.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760588
+    m_Localized: Voxel Cyber
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760589
+    m_Localized: Somewhere, an arcade machine is missing a few pixels.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760590
+    m_Localized: Pastel Origami
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760591
+    m_Localized: Its first test flight was right over the teacher's desk.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760592
+    m_Localized: Morpho Butterfly
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760593
+    m_Localized: A whole migration in a single throw.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760594
+    m_Localized: Playing Card Ace
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760595
+    m_Localized: Every throw is a chance to play the same hand twice.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760596
+    m_Localized: Twin Electric Guitar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760597
+    m_Localized: It hits like a very rude power chord.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760598
+    m_Localized: Pepperoni Pizza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760599
+    m_Localized: The delivery guy is still trying to figure out why every order comes
+      back.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760600
+    m_Localized: Shark Fin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760601
+    m_Localized: The lifeguard cleared the pool. Again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760602
+    m_Localized: Egyptian Scarab
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760603
+    m_Localized: The last person to borrow it left a note in hieroglyphs promising
+      to bring it back.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760604
+    m_Localized: Bamboo Branch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760605
+    m_Localized: The panda has requested a recall for unrelated reasons.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760606
+    m_Localized: Cosmic Nebula Spiral
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760607
+    m_Localized: An astronomer threw it into the night sky. For a moment, the stars
+      spun with it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760608
+    m_Localized: Cyber Equalizer Audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760609
+    m_Localized: Drop the beat. Catch it on the way back.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760610
+    m_Localized: Ocean Dolphin Glider
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760611
+    m_Localized: It learned the trick in an afternoon. Now it expects a fish after
+      every catch.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760612
+    m_Localized: Retro Vinyl Record
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760613
+    m_Localized: Every throw ends with the DJ putting the same record back on.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760614
+    m_Localized: Aero Talon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760615
+    m_Localized: The test pilot says it flies beautifully. Now he wants it back on
+      his plane.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760616
+    m_Localized: Quad-Blade X-Cross
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760617
+    m_Localized: It comes back before you can finish saying 'X marks the spot.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760618
+    m_Localized: Asymmetric Hook / Scythe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760619
+    m_Localized: It hits hard and takes its sweet time coming back.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760620
+    m_Localized: Phantom Cloak
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760621
+    m_Localized: The tailor swears the fitting room was empty.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760622
+    m_Localized: Deep U-Arc / Omega
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760623
+    m_Localized: The inventor named it Omega and retired. By lunch he was back at
+      his workbench.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760624
+    m_Localized: S-Wave Reverse Curve
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760625
+    m_Localized: It's quick out of the hand and hits hard.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760626
+    m_Localized: Folding Scissors
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760627
+    m_Localized: The teacher said to walk with scissors. Nobody asked about flying.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760628
+    m_Localized: Twin Wrench
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760629
+    m_Localized: A heavy hitter from a mechanic who charges by the dent.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760630
+    m_Localized: Octopus Tentacle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760631
+    m_Localized: Somewhere, an octopus is still counting to seven.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760632
+    m_Localized: Tribal Carved Stone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760633
+    m_Localized: It hits like a rock somebody was told to put down.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760634
+    m_Localized: Tribal Feather Wing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760635
+    m_Localized: The wind challenged it to a race. The wind wants a rematch.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760636
+    m_Localized: Circular Saw Blade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760637
+    m_Localized: The carpenter lent it to us for the weekend. His kitchen is still
+      half finished.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760638
+    m_Localized: Samurai Katana Twin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760639
+    m_Localized: The master spent a lifetime perfecting the throw. His apprentice
+      is still working on the catch.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760640
+    m_Localized: Twin Horn Tusk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760641
+    m_Localized: The mammoth would like a word about the loan agreement.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760642
+    m_Localized: Pirate Ship Wheel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760643
+    m_Localized: The captain threw it once. The crew still sails in circles.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954880
+    m_Localized: Crab Pincer Claws
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954881
+    m_Localized: The crab calls it a little pinch. The missiles disagree.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954882
+    m_Localized: Cast-Iron Frying Pan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954883
+    m_Localized: Breakfast is served with a side of dents.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954884
+    m_Localized: Stealth Batwing Faceted
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954885
+    m_Localized: The hangar crew lost it during a stealth test. Management called
+      that a pass.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954886
+    m_Localized: Halo Flying Ring / Aerobie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954887
+    m_Localized: It flew past so fast that the whole highlight reel is just the crowd
+      going 'Whoa!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954888
+    m_Localized: Crescent Moon Arc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954889
+    m_Localized: An astronomer swears the moon was fuller yesterday.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954890
+    m_Localized: Viking Battleaxe Boomerang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954891
+    m_Localized: The crew could hear it hit from the other side of the fjord.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954892
+    m_Localized: Knight Sword Boomerang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954893
+    m_Localized: The royal smith calls it a sword with both ends arguing.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954894
+    m_Localized: Cyberpunk Neon Boomerang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954895
+    m_Localized: It comes back so fast it gets two speeding tickets on the same street.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954896
+    m_Localized: Flying-V Electric Guitar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954897
+    m_Localized: The roadie yells 'Heads up!' before every encore.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954898
+    m_Localized: Pirate Anchor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954899
+    m_Localized: The captain tossed it overboard. That was the last time the ship
+      stayed put.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954900
+    m_Localized: Wild West Horseshoe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954901
+    m_Localized: The stable hands stopped betting against it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954902
+    m_Localized: Zombie Toxic Bone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954903
+    m_Localized: The dog buried it three times. It keeps digging itself up.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954904
+    m_Localized: Ninja Kunai Shuriken
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954905
+    m_Localized: It comes back so quickly that the catch is the real trick.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954906
+    m_Localized: Steampunk Cog & Piston
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954907
+    m_Localized: It hits hard for something built with leftover screws.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954908
+    m_Localized: Aztec Jade Serpent
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954909
+    m_Localized: Every sunset, the temple keeper leaves a window open for its return.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954910
+    m_Localized: Sci-Fi Rocket Thruster
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954911
+    m_Localized: Mission control barely has time to cheer before it's back on the
+      launchpad.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954912
+    m_Localized: Obsidian Horned Gargoyle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954913
+    m_Localized: The cathedral has one conspicuously empty ledge.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954914
+    m_Localized: Mini Flying Saucer (UFO)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954915
+    m_Localized: Fast outbound flight, light hits. The aliens came to sightsee.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954916
+    m_Localized: Retro Arcade Polygon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954917
+    m_Localized: Some kid swears it flew out of the screen when they beat level 99.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954918
+    m_Localized: Poison Dart Frog
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954919
+    m_Localized: The terrarium now has a lid with two padlocks.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954920
+    m_Localized: Celestial Wrath
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954921
+    m_Localized: A speedy return makes for a surprisingly short orbit.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954922
+    m_Localized: Amethyst Crystal Cluster
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954923
+    m_Localized: The gift shop sold it as a paperweight. The desk lasted a week.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954924
+    m_Localized: Brass Compass Rose
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954925
+    m_Localized: The needle always seems to point back to your hand.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954926
+    m_Localized: Bionic Cyber Spine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954927
+    m_Localized: The robot stood up for itself exactly once. Then somebody borrowed
+      its spine.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954928
+    m_Localized: Batarang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954929
+    m_Localized: It packs a punch for something found in an attic.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954930
+    m_Localized: Volcanic Magma Rock
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954931
+    m_Localized: The volcano wants its favorite rock back.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954932
+    m_Localized: Glacial Ice Shard
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954933
+    m_Localized: Someone chipped it off a glacier and labeled it leftovers.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954934
+    m_Localized: Fire And Ice Ring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954935
+    m_Localized: The argument over the thermostat finally got out of hand.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954936
+    m_Localized: Golden Chakram
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954937
+    m_Localized: It comes back so fast that giving it away takes real effort.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954938
+    m_Localized: Mythical Dragon Wing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954939
+    m_Localized: For a hundred years, nobody dared to throw it. Then the dragon woke
+      up.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954940
+    m_Localized: Desert Scorpion Stinger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954941
+    m_Localized: Desert guides always check their boots after this one lands.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954942
+    m_Localized: Hero's Star Shield
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954943
+    m_Localized: It comes back too quickly to end up in the lost and found.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954944
+    m_Localized: Storm Hammer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954945
+    m_Localized: It hits hard enough to make the thunder sound late.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -4,6 +4,7 @@ using Commands;
 using Data.UnityObject;
 using Data.ValueObject;
 using Enums;
+using Localization;
 using Signals;
 using UnityEngine;
 
@@ -586,20 +587,8 @@ namespace Managers
                 return string.Empty;
             }
 
-            var def = _configData != null ? _configData.GetDefinition(task.Type) : null;
-            string format = def != null && !string.IsNullOrEmpty(def.DescriptionFormat)
-                ? def.DescriptionFormat
-                : "Complete {0} objectives";
-
             string dynamicParam = GetDynamicParameterName(task);
-            try
-            {
-                return string.Format(format, task.Target, dynamicParam);
-            }
-            catch
-            {
-                return $"{format} ({task.Target})";
-            }
+            return L10n.WeeklyTaskDescription(task.Type, task.Target, dynamicParam);
         }
 
         private string GetDynamicParameterName(WeeklyTaskProgressData task)
@@ -607,29 +596,15 @@ namespace Managers
             switch (task.Type)
             {
                 case WeeklyTaskType.DestroyMissileType:
-                    MissileEnums mType = (MissileEnums)task.ParamId;
-                    return _configData != null
-                        ? _configData.GetMissileDisplayName(mType)
-                        : WeeklyTasksData.GetFallbackMissileDisplayName(mType);
+                    return L10n.MissileName((MissileEnums)task.ParamId);
 
                 case WeeklyTaskType.CompleteLevelsWithBoomerang:
-                    if (cdBoomerangs != null)
-                    {
-                        var item = cdBoomerangs.GetBoomerang(task.ParamId);
-                        if (item != null && !string.IsNullOrEmpty(item.Title))
-                        {
-                            return item.Title.Trim();
-                        }
-                    }
-                    return "Classic V-Curve";
+                    return L10n.BoomerangTitle(task.ParamId);
 
                 case WeeklyTaskType.ReachCombo:
-                    if (cdComments != null && cdComments.Data != null && cdComments.Data.CommentsList != null && cdComments.Data.CommentsList.Count > 0)
-                    {
-                        int idx = Mathf.Clamp(task.ParamId, 0, cdComments.Data.CommentsList.Count - 1);
-                        return cdComments.Data.CommentsList[idx];
-                    }
-                    return "Amazing!";
+                    int count = cdComments.Data.CommentsList.Count;
+                    int idx = Mathf.Clamp(task.ParamId, 0, count - 1);
+                    return L10n.ComboComment(idx);
 
                 default:
                     return string.Empty;

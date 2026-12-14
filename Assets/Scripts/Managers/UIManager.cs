@@ -1,5 +1,6 @@
 using Controllers;
 using Enums;
+using Localization;
 using Signals;
 using UnityEngine;
 using UnityEngine.UI;
@@ -254,7 +255,7 @@ namespace Managers
             Time.timeScale = 0f;
             InputSignals.Instance.onDisableInput?.Invoke();
             UISignals.Instance.onOpenApprovalPanel?.Invoke(
-                "Are you sure?",
+                L10n.UI("common.are_you_sure"),
                 ConfirmRestartLevel,
                 CancelRestartLevel);
         }

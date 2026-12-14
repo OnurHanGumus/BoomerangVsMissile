@@ -1,5 +1,6 @@
 using Data.ValueObject;
 using DG.Tweening;
+using Localization;
 using TMPro;
 using UnityEngine;
 
@@ -45,14 +46,14 @@ namespace Controllers.UI
         private readonly struct Row
         {
             public readonly TextMeshProUGUI Label;
-            public readonly string Format;
+            public readonly string LocalizationKey;
             public readonly Vector3 Scale;
             public readonly Color Color;
 
-            public Row(TextMeshProUGUI label)
+            public Row(TextMeshProUGUI label, string localizationKey)
             {
                 Label = label;
-                Format = label.text;
+                LocalizationKey = localizationKey;
                 Scale = label.rectTransform.localScale;
                 Color = label.color;
             }
@@ -64,9 +65,9 @@ namespace Controllers.UI
             _gameplayAnchorMin = _rect.anchorMin;
             _gameplayAnchorMax = _rect.anchorMax;
             _gameplayPosition = _rect.anchoredPosition;
-            _exploder = new Row(exploder);
-            _returnHit = new Row(returnHit);
-            _closeCall = new Row(closeCall);
+            _exploder = new Row(exploder, "bonus.exploder");
+            _returnHit = new Row(returnHit, "bonus.return_hit");
+            _closeCall = new Row(closeCall, "bonus.close_call");
             HideLabels();
         }
 
@@ -84,7 +85,8 @@ namespace Controllers.UI
             if (coins <= 0) return;
 
             TextMeshProUGUI label = row.Label;
-            label.SetText(row.Format, count, coins);
+            label.font = L10n.GetCurrentFont();
+            label.text = L10n.Gameplay(row.LocalizationKey, count, coins);
             label.color = row.Color;
             label.rectTransform.localScale = row.Scale * 0.8f;
             label.gameObject.SetActive(true);

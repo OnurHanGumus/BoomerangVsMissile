@@ -1,0 +1,320 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: UI_Common Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: UI_Common
+  m_TableCollectionNameGuidString: 1175993c976c9354b904fe8655a9d07c
+  m_Entries:
+  - m_Id: 1004077056
+    m_Key: common.yes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1050214400
+    m_Key: common.no
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1058603008
+    m_Key: common.are_you_sure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1058603009
+    m_Key: common.exit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1058603010
+    m_Key: common.high_score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1058603011
+    m_Key: start.level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1066991616
+    m_Key: start.hold_to_start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1066991617
+    m_Key: start.keep_holding
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1066991618
+    m_Key: start.cost_energy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185920
+    m_Key: start.cost_free
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185921
+    m_Key: options.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185922
+    m_Key: options.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185923
+    m_Key: options.music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185924
+    m_Key: options.language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185925
+    m_Key: options.language_picker_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185926
+    m_Key: options.sources
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185927
+    m_Key: sources.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185928
+    m_Key: sources.heading
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185929
+    m_Key: sources.boomerang1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185930
+    m_Key: sources.boomerang2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185931
+    m_Key: sources.missiles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185932
+    m_Key: sources.particles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185933
+    m_Key: sources.sounds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185934
+    m_Key: sources.stickman
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185935
+    m_Key: win.banner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185936
+    m_Key: win.level_completed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185937
+    m_Key: win.continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185938
+    m_Key: win.watch_ad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185939
+    m_Key: win.load_ad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185940
+    m_Key: win.reward_ad_offer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185941
+    m_Key: win.reward_ad_claimed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185942
+    m_Key: win.reward_ad_confirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185943
+    m_Key: win.reward_ad_confirm_yes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185944
+    m_Key: win.reward_ad_confirm_no
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185945
+    m_Key: fail.level_failed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185946
+    m_Key: fail.try_again
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185947
+    m_Key: energy.out_of_energy_prompt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185948
+    m_Key: level_select.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185949
+    m_Key: level_select.unlocked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185950
+    m_Key: wheel.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185951
+    m_Key: wheel.free_spin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185952
+    m_Key: wheel.spinning
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185953
+    m_Key: wheel.claim
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185954
+    m_Key: wheel.next_in
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185955
+    m_Key: wheel.prompt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185956
+    m_Key: wheel.won_coins
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185957
+    m_Key: wheel.won_life
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185958
+    m_Key: store.stat.speed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185959
+    m_Key: store.stat.return_speed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185960
+    m_Key: store.stat.damage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185961
+    m_Key: store.stat.sweep_radius
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185962
+    m_Key: store.stat.damage_value
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185963
+    m_Key: store.tier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185964
+    m_Key: store.tier_locked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185965
+    m_Key: store.equipped
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185966
+    m_Key: store.equip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185967
+    m_Key: store.locked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185968
+    m_Key: store.opening_ad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185969
+    m_Key: store.watch_ad_unlock
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185970
+    m_Key: store.buy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185971
+    m_Key: store.claim_free
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185972
+    m_Key: store.buy_confirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185973
+    m_Key: store.tile.level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185974
+    m_Key: store.tile.ad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185975
+    m_Key: store.tile.owned
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185976
+    m_Key: store.tile.free
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185977
+    m_Key: weekly.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185978
+    m_Key: weekly.resets_in
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185979
+    m_Key: weekly.grand_progress
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185980
+    m_Key: weekly.grand_claimed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185981
+    m_Key: weekly.grand_claim
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185982
+    m_Key: weekly.card_claim
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185983
+    m_Key: weekly.card_taken
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 2372206557720477806
+  references:
+    version: 2
+    RefIds:
+    - rid: 2372206557720477806
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1797237756238

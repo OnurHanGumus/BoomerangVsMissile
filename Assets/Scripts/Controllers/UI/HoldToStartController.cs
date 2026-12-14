@@ -1,10 +1,12 @@
 using DG.Tweening;
 using Enums;
+using Localization;
 using Managers;
 using Signals;
 using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.Localization;
 
 namespace Controllers.UI
 {
@@ -22,8 +24,8 @@ namespace Controllers.UI
         #endregion
 
         #region Private Variables
-        private const string HoldLabel = "Hold to start";
-        private const string QuickTapLabel = "Keep holding to start";
+        private const string HoldLabelKey = "start.hold_to_start";
+        private const string QuickTapLabelKey = "start.keep_holding";
         private const float QuickTapDuration = 0.25f;
         private const float HintDuration = 0.9f;
         private const float PressScale = 0.94f;
@@ -39,6 +41,7 @@ namespace Controllers.UI
         private double _hintUntil;
         private string _costLabel = string.Empty;
         private UISignals _uiSignals;
+        private LocalizationSignals _localizationSignals;
         private RectTransform _prompt;
         private RectTransform _progressTrack;
         private Vector3 _promptRestScale;
@@ -63,14 +66,17 @@ namespace Controllers.UI
         private void OnEnable()
         {
             _uiSignals = UISignals.Instance;
+            _localizationSignals = LocalizationSignals.Instance;
             _uiSignals.onOpenPanel += OnPanelOpened;
             _uiSignals.onClosePanel += OnPanelClosed;
+            _localizationSignals.onLocaleChanged += OnLocaleChanged;
         }
 
         private void OnDisable()
         {
             _uiSignals.onOpenPanel -= OnPanelOpened;
             _uiSignals.onClosePanel -= OnPanelClosed;
+            _localizationSignals.onLocaleChanged -= OnLocaleChanged;
             ResetHold();
         }
         #endregion
@@ -105,7 +111,7 @@ namespace Controllers.UI
             ReleaseHold();
             if (isQuickTap)
             {
-                label.text = QuickTapLabel + _costLabel;
+                label.text = L10n.UI(QuickTapLabelKey) + _costLabel;
                 _hintUntil = Time.unscaledTimeAsDouble + HintDuration;
             }
         }
@@ -220,10 +226,16 @@ namespace Controllers.UI
             }
         }
 
+        private void OnLocaleChanged(Locale locale)
+        {
+            RefreshCost();
+        }
+
         private void RefreshCost()
         {
             int cost = uiManager.GetStartEnergyCost();
-            _costLabel = cost > 0 ? $"\n<size=60%>{cost} energy</size>" : "\n<size=60%>Free start</size>";
+            string costText = cost > 0 ? L10n.UI("start.cost_energy", cost) : L10n.UI("start.cost_free");
+            _costLabel = $"\n<size=60%>{costText}</size>";
             ResetHold();
         }
 
@@ -274,7 +286,7 @@ namespace Controllers.UI
             _hintUntil = 0;
             progressBar.SetActive(false);
             SetProgress(0f);
-            label.text = HoldLabel + _costLabel;
+            label.text = L10n.UI(HoldLabelKey) + _costLabel;
         }
 
         private void SetProgress(float progress)

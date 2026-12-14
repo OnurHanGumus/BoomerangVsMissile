@@ -5,9 +5,11 @@ using Data.UnityObject;
 using Data.ValueObject;
 using DG.Tweening;
 using Enums;
+using Localization;
 using Signals;
 using TMPro;
 using UnityEngine;
+using UnityEngine.Localization;
 using UnityEngine.UI;
 
 namespace Controllers.UI
@@ -77,6 +79,8 @@ namespace Controllers.UI
         private float _cooldownUpdateTimer;
         private Tween _pointerFlickTween;
         private bool _hasPointerFlickTween;
+        private bool _hasWonResult;
+        private LocalizationSignals _localizationSignals;
         #endregion
 
         #endregion
@@ -143,7 +147,7 @@ namespace Controllers.UI
 
             if (fontAsset == null)
             {
-                fontAsset = Resources.Load<TMP_FontAsset>("Art/Orbitron/Orbitron-VariableFont_wght SDF");
+                fontAsset = L10n.GetCurrentFont();
             }
 
             if (coinSectorPrefab == null)
@@ -198,6 +202,8 @@ namespace Controllers.UI
                 FortuneWheelSignals.Instance.onGetIsDailyWheelAvailable += OnGetIsDailyWheelAvailable;
                 FortuneWheelSignals.Instance.onGetRemainingCooldownSeconds += GetRemainingCooldownSeconds;
             }
+            _localizationSignals = LocalizationSignals.Instance;
+            _localizationSignals.onLocaleChanged += OnLocaleChanged;
         }
 
         private void UnsubscribeEvents()
@@ -209,6 +215,12 @@ namespace Controllers.UI
                 FortuneWheelSignals.Instance.onGetIsDailyWheelAvailable -= OnGetIsDailyWheelAvailable;
                 FortuneWheelSignals.Instance.onGetRemainingCooldownSeconds -= GetRemainingCooldownSeconds;
             }
+            _localizationSignals.onLocaleChanged -= OnLocaleChanged;
+        }
+
+        private void OnLocaleChanged(Locale locale)
+        {
+            UpdateUIState();
         }
 
         private void OnDestroy()
@@ -338,10 +350,13 @@ namespace Controllers.UI
             textRect.sizeDelta = new Vector2(70, 24);
 
             TextMeshProUGUI tmp = textObj.GetComponent<TextMeshProUGUI>();
-            if (fontAsset != null)
+            tmp.font = L10n.GetCurrentFont();
+            LocalizedFontAsset localizedFont = textObj.AddComponent<LocalizedFontAsset>();
+            localizedFont.AssetReference = new UnityEngine.Localization.LocalizedTmpFont
             {
-                tmp.font = fontAsset;
-            }
+                TableReference = LocalizationTables.UIFonts,
+                TableEntryReference = LocalizationTables.PrimaryFontKey
+            };
             tmp.alignment = TextAlignmentOptions.Center;
             tmp.fontSize = 17;
             tmp.fontStyle = FontStyles.Bold;
@@ -446,11 +461,12 @@ namespace Controllers.UI
 
             if (spinButtonText != null)
             {
-                spinButtonText.text = "SPINNING...";
+                spinButtonText.text = L10n.UI("wheel.spinning");
             }
 
             spinButtonImage.sprite = spinActiveSprite;
             spinButtonImage.color = Color.white;
+            _hasWonResult = false;
 
             if (resultText != null)
             {
@@ -569,9 +585,10 @@ namespace Controllers.UI
 
             // Display congratulatory prize result
             FortuneWheelSectorData prize = _data.Sectors[wonSectorIndex];
+            _hasWonResult = true;
             string rewardMessage = prize.PrizeType == FortuneWheelPrizeType.Coin
-                ? $"You won {prize.Amount} Coins!"
-                : $"You won +{prize.Amount} Life!";
+                ? L10n.UI("wheel.won_coins", prize.Amount)
+                : L10n.UI("wheel.won_life", prize.Amount);
 
             if (resultText != null)
             {
@@ -583,7 +600,7 @@ namespace Controllers.UI
 
             if (spinButtonText != null)
             {
-                spinButtonText.text = "CLAIM";
+                spinButtonText.text = L10n.UI("wheel.claim");
             }
 
             spinButtonImage.sprite = spinAvailableSprite;
@@ -706,7 +723,7 @@ namespace Controllers.UI
 
             if (_isRewardPending)
             {
-                if (spinButtonText != null) spinButtonText.text = "CLAIM";
+                if (spinButtonText != null) spinButtonText.text = L10n.UI("wheel.claim");
                 if (spinButton != null) spinButton.interactable = true;
                 spinButtonImage.sprite = spinAvailableSprite;
                 spinButtonImage.color = Color.white;
@@ -716,20 +733,20 @@ namespace Controllers.UI
             long remainingSec = GetRemainingCooldownSeconds();
             if (remainingSec <= 0L)
             {
-                if (spinButtonText != null) spinButtonText.text = "FREE SPIN";
+                if (spinButtonText != null) spinButtonText.text = L10n.UI("wheel.free_spin");
                 if (spinButton != null) spinButton.interactable = true;
                 spinButtonImage.sprite = spinAvailableSprite;
                 spinButtonImage.color = Color.white;
-                if (resultText != null && string.IsNullOrEmpty(resultText.text))
+                if (resultText != null && !_hasWonResult)
                 {
-                    resultText.text = "Spin to win Coins & Lives!";
+                    resultText.text = L10n.UI("wheel.prompt");
                 }
             }
             else
             {
                 TimeSpan span = TimeSpan.FromSeconds(remainingSec);
                 string formatted = string.Format("{0:D2}:{1:D2}:{2:D2}", span.Hours, span.Minutes, span.Seconds);
-                if (spinButtonText != null) spinButtonText.text = $"NEXT IN {formatted}";
+                if (spinButtonText != null) spinButtonText.text = L10n.UI("wheel.next_in", formatted);
                 if (spinButton != null) spinButton.interactable = false;
                 spinButtonImage.sprite = spinCooldownSprite;
                 spinButtonImage.color = new Color(0.84f, 0.88f, 0.92f, 0.90f);

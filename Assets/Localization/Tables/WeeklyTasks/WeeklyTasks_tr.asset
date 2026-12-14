@@ -1,0 +1,175 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: WeeklyTasks_tr
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: tr
+  m_SharedData: {fileID: 11400000, guid: 64c983b4dba62a545b1d94e935ad68b0, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2372206557720477810
+  m_TableData:
+  - m_Id: 370737152
+    m_Localized: '{0} hedef tamamla'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477810
+  - m_Id: 404291584
+    m_Localized: "{0} g\xFCn oyuna gir"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477810
+  - m_Id: 404291585
+    m_Localized: '{0} seviye tamamla'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477810
+  - m_Id: 404291586
+    m_Localized: "\xDCst \xFCste {0} seviye kazan"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477810
+  - m_Id: 404291587
+    m_Localized: "\u015Eans \xC7ark\u0131n\u0131 {0} kez \xE7evir"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477810
+  - m_Id: 404291588
+    m_Localized: "{0} f\xFCze yok et"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477810
+  - m_Id: 404291589
+    m_Localized: '{0} adet {1} patlat'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477810
+  - m_Id: 404291590
+    m_Localized: "{0} f\xFCze z\u0131rh plakas\u0131 k\u0131r"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477810
+  - m_Id: 404291591
+    m_Localized: "{0} \xD6d\xFCl F\xFCzesi g\xFC\xE7lendirmesi topla"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477810
+  - m_Id: 404291592
+    m_Localized: "{0} kez \"{1}\" kombosuna ula\u015F"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477810
+  - m_Id: 404291593
+    m_Localized: "Acil Geri \xC7a\u011F\u0131rma kullanmadan {0} seviye ge\xE7"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477810
+  - m_Id: 404291594
+    m_Localized: "\"{1}\" ile {0} seviye ge\xE7"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477810
+  - m_Id: 404291595
+    m_Localized: "{0} farkl\u0131 bumerangla seviye ge\xE7"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477810
+  - m_Id: 404291596
+    m_Localized: "Standart F\xFCze"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291597
+    m_Localized: "H\u0131zl\u0131 K\xFC\xE7\xFCk F\xFCze"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291598
+    m_Localized: "Patlay\u0131c\u0131 F\xFCze"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291599
+    m_Localized: "Z\u0131rhl\u0131 F\xFCze"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291600
+    m_Localized: "Misket F\xFCzesi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291601
+    m_Localized: "Mini Misket F\xFCzesi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291602
+    m_Localized: "A\u011F\u0131r Z\u0131rhl\u0131 Mk.II F\xFCze"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291603
+    m_Localized: "Misket Mk.II F\xFCzesi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291604
+    m_Localized: "Z\u0131rhl\u0131 Mk.III F\xFCze"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291605
+    m_Localized: "Dev Z\u0131rhl\u0131 F\xFCze"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291606
+    m_Localized: "Zikzak F\xFCze"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291607
+    m_Localized: "Balistik Mk.II F\xFCze"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291608
+    m_Localized: "Balistik Mk.III F\xFCze"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291609
+    m_Localized: "Zirve Balistik F\xFCze"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291610
+    m_Localized: "Aegis Kalkanl\u0131 F\xFCze"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291611
+    m_Localized: "Aegis Mk.II F\xFCze"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291612
+    m_Localized: "\xD6d\xFCl \u0130kmal F\xFCzesi"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2372206557720477810
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 
+        m_SharedEntries:
+        - id: 370737152
+        - id: 404291584
+        - id: 404291585
+        - id: 404291586
+        - id: 404291587
+        - id: 404291588
+        - id: 404291589
+        - id: 404291590
+        - id: 404291591
+        - id: 404291592
+        - id: 404291593
+        - id: 404291594
+        - id: 404291595
