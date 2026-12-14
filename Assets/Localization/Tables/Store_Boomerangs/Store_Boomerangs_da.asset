@@ -1,0 +1,624 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Store_Boomerangs_da
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: da
+  m_SharedData: {fileID: 11400000, guid: e94f9895c1b287a4d8eaa9ba090d69ca, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 463011840
+    m_Localized: Klassisk V-Bue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566272
+    m_Localized: Her starter enhver rekrut. Selv veteranerne har altid en i baglommen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566273
+    m_Localized: Gylden Banan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566274
+    m_Localized: "Endelig en snack, der kommer flyvende tilbage i h\xE5nden."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566275
+    m_Localized: Sukkerstok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566276
+    m_Localized: "Den eneste slikpind, julemanden direkte beder dig kaste v\xE6k."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566277
+    m_Localized: Hofnar-Harlekin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566278
+    m_Localized: Kongen lo, da narren kastede den. Narren lo, da den kom tilbage.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760576
+    m_Localized: "Vandmelonb\xE5d"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760577
+    m_Localized: Kerne-spyttekonkurrencer var kun begyndelsen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760578
+    m_Localized: Dobbelt Chili
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760579
+    m_Localized: "Denne st\xE6rke duo vender altid tilbage med ekstra bid."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760580
+    m_Localized: "Kirseb\xE6rgren"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760581
+    m_Localized: "Haveforeningen har h\xF8fligt bedt om at f\xE5 den tilbage."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760582
+    m_Localized: Klassisk Kylie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760583
+    m_Localized: Et af de hurtigste kast i begynderklassen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760584
+    m_Localized: Krymmel-Donut
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760585
+    m_Localized: Bageren kalder returtouren for en rundtur med glasur.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760586
+    m_Localized: Byggeklods-Boomerang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760587
+    m_Localized: "Skabt af en, der ved pr\xE6cis, hvor ondt det g\xF8r at tr\xE6de
+      p\xE5 den i bare t\xE6er."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760588
+    m_Localized: Voxel-Cyber
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760589
+    m_Localized: Et sted ude i byen mangler en arkademaskine et par pixels.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760590
+    m_Localized: Pastel-Origami
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760591
+    m_Localized: "Dens allerf\xF8rste pr\xF8veflyvning gik lige hen over l\xE6rerens
+      kateder."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760592
+    m_Localized: Morfosommerfugl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760593
+    m_Localized: "En hel floktr\xE6kning p\xE5 et enkelt kast."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760594
+    m_Localized: Spillekort-Es
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760595
+    m_Localized: "Hvert kast er en chance for at spille pr\xE6cis samme h\xE5nd to
+      gange."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760596
+    m_Localized: Dobbelt Elguitar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760597
+    m_Localized: "Den rammer som en uforskammet h\xF8j powerakkord."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760598
+    m_Localized: Pepperoni-Pizza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760599
+    m_Localized: Pizzabudet fatter stadig ikke, hvorfor hver eneste levering kommer
+      retur.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760600
+    m_Localized: Hajfinne
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760601
+    m_Localized: Livredderen har ryddet bassinet. Igen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760602
+    m_Localized: "Egyptisk Skarab\xE6"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760603
+    m_Localized: "Den sidste, der l\xE5nte den, efterlod en seddel i hieroglyffer
+      om at komme tilbage med den."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760604
+    m_Localized: Bambusgren
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760605
+    m_Localized: "Pandaen har indgivet en tilbagekaldelse af helt andre \xE5rsager."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760606
+    m_Localized: "Kosmisk Stjernet\xE5ge"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760607
+    m_Localized: "En astronom kastede den op mod nattehimlen. Et kort \xF8jeblik
+      drejede stjernerne med."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760608
+    m_Localized: Cyber-Equalizer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760609
+    m_Localized: "Smid bassen. Grib den igen p\xE5 tilbagevejen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760610
+    m_Localized: "Delfinsv\xE6ver"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760611
+    m_Localized: "Den l\xE6rte tricket p\xE5 en eftermiddag. Nu forventer den en
+      sild efter hver gribetur."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760612
+    m_Localized: Retro-Vinylplade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760613
+    m_Localized: "Hvert eneste kast ender med, at DJ'en s\xE6tter den samme plade
+      p\xE5 igen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760614
+    m_Localized: Aero-Klo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760615
+    m_Localized: "Testpiloten siger, den flyver som en dr\xF8m. Nu vil han gerne
+      have den tilbage p\xE5 sit fly."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760616
+    m_Localized: Firedobbelt X-Kors
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760617
+    m_Localized: "Den er tilbage, f\xF8r du n\xE5r at sige 'kryds p\xE5 skattekortet'."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760618
+    m_Localized: Asymmetrisk Le
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760619
+    m_Localized: "Den sl\xE5r h\xE5rdt og giver sig god tid p\xE5 hjemturen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760620
+    m_Localized: Fantomkappe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760621
+    m_Localized: "Skr\xE6dderen sv\xE6rger, at pr\xF8verummet var helt tomt."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760622
+    m_Localized: Dyb U-Bue / Omega
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760623
+    m_Localized: "Opfinderen kaldte den Omega og gik p\xE5 pension. Ved frokosttid
+      stod han ved arbejdsbordet igen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760624
+    m_Localized: "S-B\xF8lge Returbue"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760625
+    m_Localized: "Hurtig ud af h\xE5nden og med et ordentligt sm\xE6k."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760626
+    m_Localized: Foldesaks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760627
+    m_Localized: "L\xE6reren sagde, man ikke m\xE5 l\xF8be med en saks. Ingen n\xE6vnte
+      noget om at kaste den."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760628
+    m_Localized: "Dobbeltn\xF8gle"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760629
+    m_Localized: En tung krabat fra en mekaniker, der tager betaling per bule.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760630
+    m_Localized: "Bl\xE6kspruttearm"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760631
+    m_Localized: "Et sted ude i havet t\xE6ller en bl\xE6ksprutte stadig til syv."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760632
+    m_Localized: "Udsk\xE5ret Stammesten"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760633
+    m_Localized: "Den rammer som en sten, nogen tydeligvis fik besked p\xE5 at l\xE6gge
+      fra sig."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760634
+    m_Localized: Stamme-Fjervinge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760635
+    m_Localized: "Vinden udfordrede den til kapl\xF8b. Nu kr\xE6ver vinden revanche."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760636
+    m_Localized: Rundsavsklinge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760637
+    m_Localized: "T\xF8mreren l\xE5nte os den for weekenden. Hans k\xF8kken st\xE5r
+      stadig halvf\xE6rdigt."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760638
+    m_Localized: Tvillinge-Katana
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760639
+    m_Localized: "Mesteren brugte et helt liv p\xE5 at perfektionere kastet. L\xE6rlingen
+      \xF8ver sig stadig p\xE5 at gribe den."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760640
+    m_Localized: "Mammut-St\xF8dtand"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760641
+    m_Localized: "Mammutten vil gerne lige have et ord med dig om den l\xE5neaftale."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760642
+    m_Localized: Pirat-Skibsrat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760643
+    m_Localized: "Kaptajnen kastede det en enkelt gang. Bes\xE6tningen sejler stadig
+      i ring."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954880
+    m_Localized: Krabbesaks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954881
+    m_Localized: "Krabben kalder det et lille nyp. Missilerne er st\xE6rkt uenige."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954882
+    m_Localized: "St\xF8bejernspande"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954883
+    m_Localized: Morgenmaden serveres med en ekstra portion buler.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954884
+    m_Localized: Stealth-Flagermusvinge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954885
+    m_Localized: "Hangarholdet blev v\xE6k fra den under en stealth-test. Chefen
+      kaldte det best\xE5et."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954886
+    m_Localized: Halo-Flyvering
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954887
+    m_Localized: "Den susede s\xE5 hurtigt forbi, at hele h\xF8jdepunktsvideoen bare
+      er publikum, der siger 'Whoa!'"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954888
+    m_Localized: "Halvm\xE5nebue"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954889
+    m_Localized: "En astronom sv\xE6rger, at m\xE5nen var mere rund i g\xE5r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954890
+    m_Localized: "Vikinge-Strids\xF8kse"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954891
+    m_Localized: "Mandskabet kunne h\xF8re braget helt over p\xE5 den anden side
+      af fjorden."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954892
+    m_Localized: "Riddersv\xE6rd"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954893
+    m_Localized: "Hof-smeden kalder det et sv\xE6rd, hvor begge ender sk\xE6ndes."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954894
+    m_Localized: Cyberpunk-Neon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954895
+    m_Localized: "Den kommer s\xE5 st\xE6rkt tilbage, at den f\xE5r to fartb\xF8der
+      p\xE5 den samme vej."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954896
+    m_Localized: Flying-V Elguitar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954897
+    m_Localized: "Roadien r\xE5ber 'Pas p\xE5 hovedet!' f\xF8r hvert eneste ekstranummer."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954898
+    m_Localized: Piratanker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954899
+    m_Localized: "Kaptajnen smed det over bord. Det var sidste gang, skibet l\xE5
+      stille."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954900
+    m_Localized: Vilde Vesten-Hestesko
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954901
+    m_Localized: "Staldkn\xE6gtene holdt hurtigt op med at v\xE6dde imod den."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954902
+    m_Localized: Giftig Zombieknogle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954903
+    m_Localized: Hunden har gravet den ned tre gange. Den bliver ved med at grave
+      sig op selv.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954904
+    m_Localized: Ninja Kunai-Kastestjerne
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954905
+    m_Localized: "Den flyver s\xE5 lynhurtigt tilbage, at selve tricket er at n\xE5
+      at gribe den."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954906
+    m_Localized: Steampunk-Tandhjul
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954907
+    m_Localized: "Den sl\xE5r overraskende h\xE5rdt for noget, der er flikket sammen
+      af overskydende skruer."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954908
+    m_Localized: Aztekisk Jadeslange
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954909
+    m_Localized: "Ved hver solnedgang lader tempelvogteren et vindue st\xE5 p\xE5
+      klem, s\xE5 den kan flyve hjem."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954910
+    m_Localized: Sci-Fi Raketdyse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954911
+    m_Localized: "Kontrolcentret n\xE5r knap at juble, f\xF8r den allerede er tilbage
+      p\xE5 affyringsrampen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954912
+    m_Localized: Obsidian-Gargoyle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954913
+    m_Localized: "Domkirken har \xE9n p\xE5faldende tom gesims."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954914
+    m_Localized: Mini-UFO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954915
+    m_Localized: "Lynhurtig p\xE5 udturen, blid ved tr\xE6f. Rumv\xE6snerne kom mest
+      for at se sig omkring."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954916
+    m_Localized: Retro Arkadepolygon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954917
+    m_Localized: "En kn\xE6gt sv\xE6rger, at den fl\xF8j direkte ud af sk\xE6rmen,
+      da han klarede bane 99."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954918
+    m_Localized: "Pilegiftfr\xF8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954919
+    m_Localized: "Terrariet har nu f\xE5et l\xE5g med to h\xE6ngel\xE5se."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954920
+    m_Localized: Himmelsk Vrede
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954921
+    m_Localized: "En kvik retur giver et overraskende kort kredsl\xF8b."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954922
+    m_Localized: Ametystklynge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954923
+    m_Localized: Museumsbutikken solgte den som brevpresser. Skrivebordet holdt en
+      uge.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954924
+    m_Localized: Messing-Kompasrose
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954925
+    m_Localized: "N\xE5len peger p\xE5 mystisk vis altid direkte tilbage mod din
+      h\xE5nd."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954926
+    m_Localized: "Bionisk Cyber-Rygs\xF8jle"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954927
+    m_Localized: "Robotten rankede ryggen pr\xE6cis \xE9n gang. S\xE5 var der nogen,
+      der l\xE5nte dens rygrad."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954928
+    m_Localized: Batarang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954929
+    m_Localized: "Den sl\xE5r h\xE5rdt for noget, der l\xE5 og samlede st\xF8v p\xE5
+      et loft."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954930
+    m_Localized: Vulkansk Magmasten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954931
+    m_Localized: Vulkanen vil gerne have sin yndlingssten tilbage.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954932
+    m_Localized: Gletsjer-Issplint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954933
+    m_Localized: "En eller anden hakkede den af en gletsjer og satte en m\xE6rkat
+      p\xE5 med 'Rester'."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954934
+    m_Localized: Ild- og Isring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954935
+    m_Localized: "Sk\xE6nderiet om termostaten l\xF8b endelig helt af sporet."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954936
+    m_Localized: Gylden Chakram
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954937
+    m_Localized: "Den vender s\xE5 hurtigt tilbage, at du virkelig skal l\xE6gge
+      dig i selen for at slippe af med den."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954938
+    m_Localized: Mytisk Dragevinge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954939
+    m_Localized: "I hundrede \xE5r turde ingen kaste den. S\xE5 v\xE5gnede dragen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954940
+    m_Localized: "\xD8rkenskorpionens Brod"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954941
+    m_Localized: "\xD8rkenguider tjekker altid st\xF8vlerne, efter den her er landet."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954942
+    m_Localized: Heltens Stjerneskjold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954943
+    m_Localized: Det kommer for hurtigt tilbage til nogensinde at ende i hittegods.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954944
+    m_Localized: Stormhammer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954945
+    m_Localized: "Den rammer s\xE5 h\xE5rdt, at selve tordenbraget kommer for sent."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

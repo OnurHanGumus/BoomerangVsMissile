@@ -1,0 +1,630 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Store_Boomerangs_nl
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: nl
+  m_SharedData: {fileID: 11400000, guid: e94f9895c1b287a4d8eaa9ba090d69ca, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 463011840
+    m_Localized: Klassieke V-Boog
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566272
+    m_Localized: Hier begint elke nieuwkomer mee. Zelfs oudgedienden hebben er altijd
+      eentje op zak.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566273
+    m_Localized: Gouden Banaan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566274
+    m_Localized: Eindelijk een tussendoortje dat vanzelf terugkomt.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566275
+    m_Localized: Zuurstok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566276
+    m_Localized: "Het enige snoepgoed waarmee je van de Kerstman w\xE9l mag gooien."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566277
+    m_Localized: Narrenboemerang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566278
+    m_Localized: De koning lachte toen de nar hem weggooide. De nar lachte het laatst
+      toen hij terugvloog.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760576
+    m_Localized: Schijf Watermeloen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760577
+    m_Localized: Pitten spugen was slechts het begin.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760578
+    m_Localized: Dubbele Chilipepers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760579
+    m_Localized: Een dubbele portie die met extra pit terugkomt.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760580
+    m_Localized: Kersenbloesemtak
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760581
+    m_Localized: De tuinclub heeft gevraagd of hij terug mag naar de boom.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760582
+    m_Localized: Traditionele Kylie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760583
+    m_Localized: Een van de vlotste worpen uit het startrek.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760584
+    m_Localized: Roze Glazuurdonut
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760585
+    m_Localized: Volgens de bakker is het gewoon een heel kort bezorgrondje.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760586
+    m_Localized: Bouwsteentjes-Boemerang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760587
+    m_Localized: Ontworpen door iemand die precies weet hoe gemeen het is om erop
+      te stappen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760588
+    m_Localized: Voxel Cyber
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760589
+    m_Localized: Ergens staat een arcadekast die nu een handvol pixels mist.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760590
+    m_Localized: Pastel Origami
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760591
+    m_Localized: Zijn allereerste proefvlucht ging rakelings over het bureau van
+      de meester.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760592
+    m_Localized: Morpho-Vlinder
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760593
+    m_Localized: "Een complete vlindertrek in \xE9\xE9n enkele worp."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760594
+    m_Localized: Speelkaart-Aas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760595
+    m_Localized: Elke worp is een kans om dezelfde troef twee keer uit te spelen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760596
+    m_Localized: Dubbele E-Gitaar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760597
+    m_Localized: Klinkt en knalt als een snoeihard powerakkoord.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760598
+    m_Localized: Pizza Pepperoni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760599
+    m_Localized: De pizzakoerier snapt nog steeds niet waarom elke bestelling retour
+      komt.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760600
+    m_Localized: Haaienvin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760601
+    m_Localized: De badmeester heeft het zwembad alweer ontruimd.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760602
+    m_Localized: Egyptische Scarabee
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760603
+    m_Localized: "De vorige lener liet een briefje in hi\xEBrogliefen achter dat
+      hij hem echt terug zou brengen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760604
+    m_Localized: Bamboetak
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760605
+    m_Localized: De panda heeft om volstrekt onverklaarbare redenen om een terugroepactie
+      gevraagd.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760606
+    m_Localized: Kosmische Nevelspiraal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760607
+    m_Localized: Een sterrenkundige gooide hem de nachthemel in. Even tolden alle
+      sterren met hem mee.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760608
+    m_Localized: Cyber-Equalizer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760609
+    m_Localized: Gooi de beat eruit en vang hem op de terugweg weer op.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760610
+    m_Localized: Oceaan-Dolfijn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760611
+    m_Localized: "Hij leerde het kunstje in \xE9\xE9n middag. Nu verwacht hij na
+      elke vangst een visje."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760612
+    m_Localized: Retro Vinylplaat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760613
+    m_Localized: Elke worp eindigt ermee dat de dj weer precies dezelfde plaat opzet.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760614
+    m_Localized: Aero-Klauw
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760615
+    m_Localized: De testpiloot zegt dat hij heerlijk zweeft. Nu wil hij hem wel graag
+      terug op zijn vliegtuig.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760616
+    m_Localized: Vierblad X-Kruis
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760617
+    m_Localized: Hij ligt alweer in je hand voordat je 'X wijst de plek aan' kunt
+      uitspreken.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760618
+    m_Localized: Scheve Sikkelhaak
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760619
+    m_Localized: Deelt rake klappen uit en neemt op de terugweg alle tijd.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760620
+    m_Localized: Spookmantel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760621
+    m_Localized: De kleermaker zweert dat het pashokje echt leeg was.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760622
+    m_Localized: Diepe U-Boog / Omega
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760623
+    m_Localized: De uitvinder noemde hem Omega en ging met pensioen. Tegen lunchtijd
+      stond hij alweer aan zijn werkbank.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760624
+    m_Localized: S-Golf Tegencurve
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760625
+    m_Localized: Vliegt pijlsnel uit je hand en komt aan als een mokerslag.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760626
+    m_Localized: Klapschaar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760627
+    m_Localized: 'De juf zei altijd: niet rennen met een schaar. Over vliegen zei
+      ze niks.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760628
+    m_Localized: Dubbele Steeksleutel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760629
+    m_Localized: Een zwaargewicht van een monteur die afrekent per deuk.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760630
+    m_Localized: Octopustentakel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760631
+    m_Localized: Ergens in de diepzee telt een octopus nog steeds tot zeven.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760632
+    m_Localized: Stammensteen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760633
+    m_Localized: Komt net zo hard aan als een kei waarvan iemand zei dat je die moest
+      neerleggen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760634
+    m_Localized: Verenvleugel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760635
+    m_Localized: De wind daagde hem uit voor een wedstrijdje. Nu wil de wind een
+      herkansing.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760636
+    m_Localized: Cirkelzaagblad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760637
+    m_Localized: De timmerman leende hem voor het weekend uit. Zijn keuken is nog
+      steeds maar half af.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760638
+    m_Localized: Dubbele Samoerai-Katana
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760639
+    m_Localized: De meester oefende een leven lang op de worp. Zijn leerling oefent
+      nog op het vangen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760640
+    m_Localized: Dubbele Slagtand
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760641
+    m_Localized: De mammoet wil even een hartig woordje spreken over de leenvoorwaarden.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760642
+    m_Localized: Piratenstuurwiel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760643
+    m_Localized: "De kapitein gooide er \xE9\xE9n keer mee. De bemanning vaart nog
+      altijd rondjes."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954880
+    m_Localized: Krabbenscharen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954881
+    m_Localized: De krab noemt het een klein kneepje. De raketten denken daar heel
+      anders over.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954882
+    m_Localized: Gietijzeren Koekenpan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954883
+    m_Localized: Het ontbijt wordt geserveerd met een flinke portie deuken.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954884
+    m_Localized: Stealth-Vleermuisvleugel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954885
+    m_Localized: De monteurs raakten hem kwijt tijdens een stealth-test. De directie
+      keurde hem meteen goed.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954886
+    m_Localized: Halo Vliegring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954887
+    m_Localized: Zoefde zo snel voorbij dat de hele samenvatting alleen uit verbaasd
+      gejuich bestaat.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954888
+    m_Localized: Maansikkelboog
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954889
+    m_Localized: Een astronoom zweert dat het gisteren nog volle maan was.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954890
+    m_Localized: Viking-Strijdbijl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954891
+    m_Localized: De bemanning hoorde de dreun aan de overkant van het fjord.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954892
+    m_Localized: Ridderzwaard
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954893
+    m_Localized: Volgens de hofsmid is het een zwaard waarvan beide kanten ruzie
+      maken.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954894
+    m_Localized: Cyberpunk Neon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954895
+    m_Localized: Vliegt zo bizar snel terug dat hij in dezelfde straat twee keer
+      geflitst wordt.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954896
+    m_Localized: Flying-V E-Gitaar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954897
+    m_Localized: De roadie roept voor elke toegift keihard 'Bukken!'.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954898
+    m_Localized: Piratenanker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954899
+    m_Localized: De kapitein gooide het overboord. Dat was de laatste keer dat het
+      schip bleef liggen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954900
+    m_Localized: Wilde Westen Hoefijzer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954901
+    m_Localized: De stalknechten wedden er maar niet meer tegen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954902
+    m_Localized: Giftig Zombiebot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954903
+    m_Localized: De hond begroef hem drie keer. En drie keer groef het bot zichzelf
+      weer op.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954904
+    m_Localized: Ninja Kunai-Shuriken
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954905
+    m_Localized: Zo bliksemsnel terug dat het vangen pas de echte kunst is.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954906
+    m_Localized: Steampunk Tandwiel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954907
+    m_Localized: Slaat verrassend hard toe voor iets dat uit restjes schroeven in
+      elkaar is gezet.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954908
+    m_Localized: Azteekse Jaden Slang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954909
+    m_Localized: Elke avond bij zonsondergang laat de tempelwachter een raampje voor
+      hem open.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954910
+    m_Localized: Sci-Fi Raketmotor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954911
+    m_Localized: De vluchtleiding heeft amper tijd om te juichen voordat hij alweer
+      op het lanceerplatform staat.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954912
+    m_Localized: Obsidiaan Waterspuwer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954913
+    m_Localized: Op de dakrand van de kathedraal zit sinds kort een verdacht lege
+      plek.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954914
+    m_Localized: Mini Vliegende Schotel (UFO)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954915
+    m_Localized: Razendsnelle heenvlucht, lichte tikjes. De aliens kwamen duidelijk
+      alleen rondkijken.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954916
+    m_Localized: Retro Arcade Polygoon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954917
+    m_Localized: Een speler zweert dat hij uit het scherm vloog toen level 99 werd
+      gehaald.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954918
+    m_Localized: Pijlgifkikker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954919
+    m_Localized: Het terrarium heeft nu een deksel met maar liefst twee hangsloten.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954920
+    m_Localized: Hemelse Toorn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954921
+    m_Localized: Met zo'n razendsnelle terugkeer is een baan om de aarde zo gepiept.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954922
+    m_Localized: Amethist Kristalcluster
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954923
+    m_Localized: De souvenirwinkel verkocht hem als presse-papier. Het bureau hield
+      het een week vol.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954924
+    m_Localized: Koperen Kompasroos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954925
+    m_Localized: De naald wijst om de een of andere reden altijd recht naar je hand
+      terug.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954926
+    m_Localized: Bionische Cyber-Ruggengraat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954927
+    m_Localized: "De robot toonde \xE9\xE9n keer ruggengraat. Daarna leende iemand
+      hem meteen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954928
+    m_Localized: Batarang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954929
+    m_Localized: Komt verrassend hard aan voor iets dat op een stoffige zolder is
+      gevonden.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954930
+    m_Localized: Vulkanische Magmarots
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954931
+    m_Localized: De vulkaan wil graag zijn lievelingssteen terug.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954932
+    m_Localized: IJsscherf
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954933
+    m_Localized: Iemand hakte hem van een gletsjer en plakte er een sticker 'kliekje'
+      op.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954934
+    m_Localized: Ring van Vuur en IJs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954935
+    m_Localized: De ruzie over de thermostaat is nu definitief uit de hand gelopen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954936
+    m_Localized: Gouden Chakram
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954937
+    m_Localized: Komt zo vlug terug dat je echt je best moet doen om hem kwijt te
+      raken.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954938
+    m_Localized: Mythische Drakenvleugel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954939
+    m_Localized: Honderd jaar lang durfde niemand hem te gooien. Toen werd de draak
+      wakker.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954940
+    m_Localized: Woestijn-Schorpioenangel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954941
+    m_Localized: Woestijngidsen kloppen na elke landing toch maar even hun laarzen
+      uit.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954942
+    m_Localized: Sterrenschild van de Held
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954943
+    m_Localized: Keert te snel terug om ooit bij de gevonden voorwerpen te belanden.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954944
+    m_Localized: Stormhamer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954945
+    m_Localized: Slaat zo hard in dat zelfs de donder te laat komt.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

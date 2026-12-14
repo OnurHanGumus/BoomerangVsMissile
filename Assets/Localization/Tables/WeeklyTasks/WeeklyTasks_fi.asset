@@ -1,0 +1,175 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: WeeklyTasks_fi
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: fi
+  m_SharedData: {fileID: 11400000, guid: 64c983b4dba62a545b1d94e935ad68b0, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2372206565517688966
+  m_TableData:
+  - m_Id: 370737152
+    m_Localized: Suorita {0} tavoitetta
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688966
+  - m_Id: 404291584
+    m_Localized: "Avaa peli {0} p\xE4iv\xE4n\xE4"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688966
+  - m_Id: 404291585
+    m_Localized: "L\xE4p\xE4ise {0} tasoa"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688966
+  - m_Id: 404291586
+    m_Localized: "Voita {0} tasoa per\xE4kk\xE4in"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688966
+  - m_Id: 404291587
+    m_Localized: "Py\xF6r\xE4yt\xE4 onnenpy\xF6r\xE4\xE4 {0} kertaa"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688966
+  - m_Id: 404291588
+    m_Localized: Tuhoa {0} ohjusta
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688966
+  - m_Id: 404291589
+    m_Localized: "R\xE4j\xE4yt\xE4 {0} {1}"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688966
+  - m_Id: 404291590
+    m_Localized: "Riko {0} ohjuksen panssarilevy\xE4"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688966
+  - m_Id: 404291591
+    m_Localized: "Ker\xE4\xE4 {0} palkinto-ohjuksen tehostetta"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688966
+  - m_Id: 404291592
+    m_Localized: Saavuta kombo "{1}" {0} kertaa
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688966
+  - m_Id: 404291593
+    m_Localized: "L\xE4p\xE4ise {0} tasoa ilman h\xE4t\xE4palautusta"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688966
+  - m_Id: 404291594
+    m_Localized: "L\xE4p\xE4ise {0} tasoa bumerangilla \"{1}\""
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688966
+  - m_Id: 404291595
+    m_Localized: "L\xE4p\xE4ise tasoja {0} eri bumerangilla"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688966
+  - m_Id: 404291596
+    m_Localized: vakio-ohjusta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291597
+    m_Localized: nopeaa pikkuohjusta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291598
+    m_Localized: "r\xE4j\xE4hdeohjusta"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291599
+    m_Localized: panssariohjusta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291600
+    m_Localized: "ryp\xE4leohjusta"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291601
+    m_Localized: "miniryp\xE4leohjusta"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291602
+    m_Localized: raskasta Mk.II-panssariohjusta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291603
+    m_Localized: "Mk.II-ryp\xE4leohjusta"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291604
+    m_Localized: Mk.III-panssariohjusta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291605
+    m_Localized: kolossipanssariohjusta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291606
+    m_Localized: siksak-ohjusta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291607
+    m_Localized: ballistista Mk.II-ohjusta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291608
+    m_Localized: ballistista Mk.III-ohjusta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291609
+    m_Localized: ballistista huippuohjusta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291610
+    m_Localized: Aegis-kilpiohjusta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291611
+    m_Localized: Aegis Mk.II -ohjusta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291612
+    m_Localized: palkinto-ohjusta
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2372206565517688966
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 
+        m_SharedEntries:
+        - id: 370737152
+        - id: 404291584
+        - id: 404291585
+        - id: 404291586
+        - id: 404291587
+        - id: 404291588
+        - id: 404291589
+        - id: 404291590
+        - id: 404291591
+        - id: 404291592
+        - id: 404291593
+        - id: 404291594
+        - id: 404291595

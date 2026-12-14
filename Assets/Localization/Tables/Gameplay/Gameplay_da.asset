@@ -1,0 +1,159 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Gameplay_da
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: da
+  m_SharedData: {fileID: 11400000, guid: d4482eec1479bad47abdcdc3944f2819, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2372206565517688960
+  m_TableData:
+  - m_Id: 425263104
+    m_Localized: BANE {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688960
+  - m_Id: 458817543
+    m_Localized: "+{0} m\xF8nter"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688960
+  - m_Id: 458817552
+    m_Localized: "Spr\xE6nger <color=#78EFFF>x{0}</color>   <color=#FFD65A>+{1}</color>"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688960
+  - m_Id: 458817553
+    m_Localized: "Returtr\xE6ffer <color=#78EFFF>x{0}</color>   <color=#FFD65A>+{1}</color>"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688960
+  - m_Id: 458817554
+    m_Localized: "T\xE6t p\xE5 <color=#78EFFF>x{0}</color>   <color=#FFD65A>+{1}</color>"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688960
+  - m_Id: 458817559
+    m_Localized: SKADE x{0}  {1:0.0}s
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688960
+  - m_Id: 458817560
+    m_Localized: "K\xC6MPE{0}  {1:0.0}s"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688960
+  - m_Id: 458817561
+    m_Localized: FART{0}  {1:0.0}s
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688960
+  - m_Id: 458817562
+    m_Localized: BOOST  {0:0.0}s
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688960
+  - m_Id: 458817536
+    m_Localized: "Hold p\xE5 dette missil."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817537
+    m_Localized: Hold nede for at udvide buen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817538
+    m_Localized: Slip for at ramme begge.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817539
+    m_Localized: Sigt buen gennem det andet missil.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817540
+    m_Localized: Kast mod dette missil.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817541
+    m_Localized: "Tryk p\xE5 banen for at kalde hjem."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817542
+    m_Localized: KOMBO!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817544
+    m_Localized: Dobbeltbrag!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817545
+    m_Localized: Vildt kast!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817546
+    m_Localized: Sindssygt!!!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817547
+    m_Localized: HvOrDaN?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817548
+    m_Localized: U-tRoLiGt?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817549
+    m_Localized: UmUlIgT?!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817550
+    m_Localized: VaNvItTiGt?!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817551
+    m_Localized: GuDdOmMeLiGt?!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817555
+    m_Localized: DOBBELT SKADE!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817556
+    m_Localized: "K\xC6MPE KLINGE!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817557
+    m_Localized: HYPERFART!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817558
+    m_Localized: POWER-UP!
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2372206565517688960
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 
+        m_SharedEntries:
+        - id: 425263104
+        - id: 458817543
+        - id: 458817552
+        - id: 458817553
+        - id: 458817554
+        - id: 458817559
+        - id: 458817560
+        - id: 458817561
+        - id: 458817562

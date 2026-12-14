@@ -1,0 +1,623 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Store_Boomerangs_fi
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: fi
+  m_SharedData: {fileID: 11400000, guid: e94f9895c1b287a4d8eaa9ba090d69ca, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 463011840
+    m_Localized: Klassinen V-kaari
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566272
+    m_Localized: "Jokainen keltanokka aloittaa t\xE4st\xE4. Konkaritkin pit\xE4v\xE4t
+      yhden varalla."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566273
+    m_Localized: Kultabanaani
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566274
+    m_Localized: "Vihdoinkin v\xE4lipala, joka palaa kiltisti k\xE4teen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566275
+    m_Localized: Karkkikeppi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566276
+    m_Localized: "Ainoa joulukarkki, jonka pukki oikein k\xE4skee viskata taivaalle."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566277
+    m_Localized: Narriharlekiini
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566278
+    m_Localized: "Kuningas nauroi, kun narri heitti sen. Narri nauroi viimeisen\xE4,
+      kun se palasi."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760576
+    m_Localized: Vesimelonisiivu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760577
+    m_Localized: "Siementensylkemiskisat olivat vasta l\xE4mmittely\xE4."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760578
+    m_Localized: Tuplachilit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760579
+    m_Localized: "T\xE4m\xE4 tulinen tupla-annos iskee takaisin t\xE4ydell\xE4 poltteella."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760580
+    m_Localized: Kirsikankukkaoksa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760581
+    m_Localized: "Puutarhaseura on kysellyt t\xE4t\xE4 jo kahteen kertaan takaisin."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760582
+    m_Localized: Perinteinen kylie-bumerangi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760583
+    m_Localized: "Aloitusluokan vikkelimpi\xE4 heittopelej\xE4."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760584
+    m_Localized: "Str\xF6sselidonitsi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760585
+    m_Localized: "Leipurin mukaan paluulento on pelkk\xE4 donitsikierros."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760586
+    m_Localized: Palikkabumerangi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760587
+    m_Localized: "T\xE4m\xE4n suunnittelija tiet\xE4\xE4 tasan tarkkaan, milt\xE4
+      palikan p\xE4\xE4lle astuminen tuntuu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760588
+    m_Localized: Kybervokseli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760589
+    m_Localized: "Jossain p\xE4in kolikkopelihallia yksi masiina kaipaa muutamaa
+      pikseli\xE4\xE4n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760590
+    m_Localized: Pastelliorigami
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760591
+    m_Localized: "Ensimm\xE4inen koelento kaartoi suoraan opettajan p\xF6yd\xE4n
+      yli."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760592
+    m_Localized: Morfoperhonen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760593
+    m_Localized: "Koko kev\xE4tmuutto yhdess\xE4 heitossa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760594
+    m_Localized: "Pelikortti\xE4ss\xE4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760595
+    m_Localized: "Jokaisella heitolla p\xE4\xE4set pelaamaan saman k\xE4den uudestaan."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760596
+    m_Localized: "Tuplas\xE4hk\xF6kitara"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760597
+    m_Localized: "T\xE4m\xE4 m\xE4j\xE4ht\xE4\xE4 kuin rujo voimasointu nupit kaakossa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760598
+    m_Localized: Pepperonipizza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760599
+    m_Localized: "Kuski ihmettelee yh\xE4, miksi jokainen tilaus palaa takaisin keitti\xF6\xF6n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760600
+    m_Localized: "Hainev\xE4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760601
+    m_Localized: Uimavalvoja tyhjensi altaan. Taas kerran.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760602
+    m_Localized: "Egyptil\xE4inen skarabee"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760603
+    m_Localized: "Edellinen lainaaja j\xE4tti hieroglyfeill\xE4 lapun ja lupasi palauttaa
+      sen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760604
+    m_Localized: Bambunoksa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760605
+    m_Localized: "Panda on tehnyt takaisinkutsupyynn\xF6n t\xE4ysin omista syist\xE4\xE4n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760606
+    m_Localized: "Kosminen t\xE4htisumu"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760607
+    m_Localized: "T\xE4htitieteilij\xE4 nakkasi sen y\xF6taivaalle, ja hetken ajan
+      t\xE4hdetkin py\xF6riv\xE4t mukana."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760608
+    m_Localized: Kybertaajuuskorjain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760609
+    m_Localized: Pudota biitti ja koppaa se paluupostissa.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760610
+    m_Localized: "Delfiiniliit\xE4j\xE4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760611
+    m_Localized: "Se oppi tempun yhdess\xE4 iltap\xE4iv\xE4ss\xE4 ja odottaa nyt
+      kalaa joka kopista."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760612
+    m_Localized: Retrovinyyli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760613
+    m_Localized: "Jokainen heitto p\xE4\xE4ttyy siihen, ett\xE4 DJ pist\xE4\xE4 saman
+      l\xE4tyn uudestaan soimaan."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760614
+    m_Localized: Aerokynsi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760615
+    m_Localized: "Koelent\xE4j\xE4n mukaan se liit\xE4\xE4 upeasti. Nyt h\xE4n haluaa
+      sen takaisin koneeseensa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760616
+    m_Localized: "Neliter\xE4inen X-risti"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760617
+    m_Localized: "T\xE4m\xE4 palaa k\xE4teen ennen kuin ehdit sanoa 'X merkitsee
+      paikan'."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760618
+    m_Localized: "Ep\xE4symmetrinen viikate"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760619
+    m_Localized: "Ly\xF6 lujaa eik\xE4 pid\xE4 turhaa kiirett\xE4 kotiin."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760620
+    m_Localized: Aaveviitta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760621
+    m_Localized: "R\xE4\xE4t\xE4li vannoo, ett\xE4 sovituskoppi oli tyhj\xE4."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760622
+    m_Localized: "Syv\xE4 U-kaari / Omega"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760623
+    m_Localized: "Keksij\xE4 nimesi sen Omegaksi ja j\xE4i el\xE4kkeelle. Lounaaseen
+      menness\xE4 h\xE4n oli takaisin ty\xF6p\xF6yd\xE4n \xE4\xE4ress\xE4."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760624
+    m_Localized: S-aalto-vastakaari
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760625
+    m_Localized: "L\xE4htee k\xE4dest\xE4 kuin tykin suusta ja niittaa lujaa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760626
+    m_Localized: Taittosakset
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760627
+    m_Localized: "Opettaja sanoi, ettei saksien kanssa saa juosta. Lent\xE4misest\xE4
+      ei puhuttu mit\xE4\xE4n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760628
+    m_Localized: Tuplajakoavain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760629
+    m_Localized: "Raskas ty\xF6kalu mekaanikolta, joka laskuttaa lommojen mukaan."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760630
+    m_Localized: Mustekalan lonkero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760631
+    m_Localized: "Jossain merenpohjassa yksi mustekala laskee yh\xE4 seitsem\xE4\xE4n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760632
+    m_Localized: Heimokaiverrettu kivi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760633
+    m_Localized: "T\xE4m\xE4 jys\xE4ht\xE4\xE4 kuin kivi, jota k\xE4skettiin laskea
+      alas."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760634
+    m_Localized: Heimosulkasiipi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760635
+    m_Localized: Tuuli haastoi sen kilpajuoksuun ja vaatii nyt uusintaa.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760636
+    m_Localized: "Sirkkelinter\xE4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760637
+    m_Localized: "Puusepp\xE4 lainasi ter\xE4\xE4 viikonlopuksi. H\xE4nen keitti\xF6ns\xE4
+      on yh\xE4 puolitiess\xE4."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760638
+    m_Localized: Tuplakatana
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760639
+    m_Localized: "Mestari hioi heittoa koko ik\xE4ns\xE4. Oppipoika harjoittelee
+      yh\xE4 kiinniottoa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760640
+    m_Localized: "Tuplasy\xF6ksyhammas"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760641
+    m_Localized: Mammutti haluaisi vaihtaa pari sanaa lainasopimuksesta.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760642
+    m_Localized: Merirosvolaivan ruori
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760643
+    m_Localized: "Kapteeni heitti sen kerran. Miehist\xF6 seilaa yh\xE4 ympyr\xE4\xE4."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954880
+    m_Localized: Ravunsakset
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954881
+    m_Localized: "Ravun mielest\xE4 t\xE4m\xE4 on vain pieni nipistys. Ohjukset ovat
+      eri mielt\xE4."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954882
+    m_Localized: Valurautapannu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954883
+    m_Localized: Aamiainen tarjoillaan muhkeiden lommojen kera.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954884
+    m_Localized: "H\xE4ivelepakonsiipi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954885
+    m_Localized: "Hangaarin porukka hukkasi sen h\xE4ivetestiss\xE4. Johto kuittasi
+      testin l\xE4p\xE4istyksi."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954886
+    m_Localized: Halo-liitokiekko
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954887
+    m_Localized: "Se sujahti ohi niin vauhdilla, ett\xE4 koko koosteessa yleis\xF6
+      vain huokaisee 'Vau!'"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954888
+    m_Localized: Kuunsirppikaari
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954889
+    m_Localized: "T\xE4htitieteilij\xE4 vannoo, ett\xE4 kuu oli viel\xE4 eilen t\xE4ydempi."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954890
+    m_Localized: Viikinkikirves
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954891
+    m_Localized: "Miehist\xF6 kuuli kolahduksen vuonon vastarannalle asti."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954892
+    m_Localized: Ritarimiekka
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954893
+    m_Localized: "Kuninkaan sepp\xE4 kutsuu t\xE4t\xE4 miekaksi, jonka molemmat p\xE4\xE4t
+      v\xE4ittelev\xE4t kesken\xE4\xE4n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954894
+    m_Localized: Kyberpunk-neon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954895
+    m_Localized: "Palaa niin lujaa, ett\xE4 nappaa samalla kadulla kahdet ylinopeussakot."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954896
+    m_Localized: "Flying-V-s\xE4hk\xF6kitara"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954897
+    m_Localized: "Roudari karjuu 'P\xE4\xE4 alas!' ennen jokaista encorea."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954898
+    m_Localized: Merirosvoankkuri
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954899
+    m_Localized: Kapteeni paiskasi sen yli laidan. Siihen loppui laivan paikallaan
+      pysyminen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954900
+    m_Localized: "Villin l\xE4nnen hevosenkenk\xE4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954901
+    m_Localized: "Tallirengit lopettivat vedonly\xF6nnin sit\xE4 vastaan."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954902
+    m_Localized: Zombin myrkkyluu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954903
+    m_Localized: Koira hautasi sen kolmesti, mutta se kaivautuu aina itse takaisin.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954904
+    m_Localized: Ninja-kunai-shuriken
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954905
+    m_Localized: "Palaa sellaista vauhtia, ett\xE4 itse kiinniotto on varsinainen
+      taikatemppu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954906
+    m_Localized: "Steampunk-ratasm\xE4nt\xE4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954907
+    m_Localized: "J\xE4m\xE4ruuveista kasatuksi h\xE4rveliksi t\xE4m\xE4 t\xE4r\xE4ytt\xE4\xE4
+      yll\xE4tt\xE4v\xE4n kovaa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954908
+    m_Localized: "Atsteekkien jadek\xE4\xE4rme"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954909
+    m_Localized: "Temppelin vartija j\xE4tt\xE4\xE4 joka ilta ikkunan raolleen sen
+      paluuta varten."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954910
+    m_Localized: Scifi-rakettimoottori
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954911
+    m_Localized: Lennonjohto tuskin ehtii hurrata, kun se on jo takaisin laukaisualustalla.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954912
+    m_Localized: Obsidiaanigargoyli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954913
+    m_Localized: "Katedraalin katonreunalla on yksi ep\xE4ilytt\xE4v\xE4n tyhj\xE4
+      paikka."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954914
+    m_Localized: Mini-UFO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954915
+    m_Localized: "Kova l\xE4ht\xF6nopeus, kevyt osuma. Avaruusolennot tulivat n\xE4k\xF6j\xE4\xE4n
+      vain maisemakierrokselle."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954916
+    m_Localized: Retropolygoni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954917
+    m_Localized: "Joku muksu vannoo sen lent\xE4neen ulos ruudulta tason 99 l\xE4p\xE4isyn
+      j\xE4lkeen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954918
+    m_Localized: Nuolimyrkkysammakko
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954919
+    m_Localized: "Terraarion kannessa on nyky\xE4\xE4n varmuudeksi kaksi riippulukkoa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954920
+    m_Localized: Taivaallinen viha
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954921
+    m_Localized: "Ripe\xE4 paluu tekee kiertoradasta yll\xE4tt\xE4v\xE4n lyhyen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954922
+    m_Localized: Ametistikristalli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954923
+    m_Localized: "Lahjatavarakauppa myi sen paperipainona. Ty\xF6p\xF6yt\xE4 kesti
+      viikon."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954924
+    m_Localized: Messinkinen kompassiruusu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954925
+    m_Localized: "Neula tuntuu osoittavan aina takaisin omaan k\xE4teesi."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954926
+    m_Localized: "Bioninen kyberselk\xE4ranka"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954927
+    m_Localized: "Robotti osoitti selk\xE4rankaa tasan kerran. Sitten joku lainasi
+      sen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954928
+    m_Localized: Lepakkobumerangi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954929
+    m_Localized: "Melkoinen iskuvoima vintilt\xE4 l\xF6ytyneeksi kapistukseksi."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954930
+    m_Localized: Tulivuoren magmakivi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954931
+    m_Localized: "Tulivuori haluaa lempikivens\xE4 takaisin."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954932
+    m_Localized: "J\xE4\xE4tikk\xF6siru"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954933
+    m_Localized: "Joku lohkaisi t\xE4m\xE4n j\xE4\xE4tik\xF6st\xE4 ja l\xE4tk\xE4isi
+      kylkeen 'j\xE4\xE4m\xE4t'-tarran."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954934
+    m_Localized: "Tulen ja j\xE4\xE4n keh\xE4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954935
+    m_Localized: "Riita termostaatista karkasi lopullisesti k\xE4sist\xE4."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954936
+    m_Localized: Kultainen chakram
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954937
+    m_Localized: "Palaa niin nopeasti, ett\xE4 t\xE4st\xE4 eroon p\xE4\xE4seminen
+      vaatii jo ty\xF6t\xE4."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954938
+    m_Localized: "Myyttinen lohik\xE4\xE4rmeensiipi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954939
+    m_Localized: "Sataan vuoteen kukaan ei rohjennut heitt\xE4\xE4 sit\xE4. Sitten
+      lohik\xE4\xE4rme her\xE4si."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954940
+    m_Localized: Aavikkoskorpionin pistin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954941
+    m_Localized: "Aavikko-oppaat kopistelevat aina saappaansa t\xE4m\xE4n laskeuduttua."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954942
+    m_Localized: "Sankarin t\xE4htikilpi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954943
+    m_Localized: "Palaa sen verran vikkel\xE4sti, ettei ehdi koskaan l\xF6yt\xF6tavaratoimistoon."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954944
+    m_Localized: Myrskyvasara
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954945
+    m_Localized: "M\xE4j\xE4ht\xE4\xE4 niin lujasti, ett\xE4 ukkonenkin kuuluu my\xF6h\xE4ss\xE4."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

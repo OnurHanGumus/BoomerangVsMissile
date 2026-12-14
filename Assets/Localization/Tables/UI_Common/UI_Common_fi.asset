@@ -1,0 +1,359 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_Common_fi
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: fi
+  m_SharedData: {fileID: 11400000, guid: 1175993c976c9354b904fe8655a9d07c, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2372206565517688956
+  m_TableData:
+  - m_Id: 1058603011
+    m_Localized: Taso {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688956
+  - m_Id: 1066991618
+    m_Localized: 'Energia: {0}'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688956
+  - m_Id: 1071185940
+    m_Localized: '{0}  <b>x{1} KOLIKKOA</b>'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688956
+  - m_Id: 1071185941
+    m_Localized: <b>x{0} BONUS LUNASTETTU</b>
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688956
+  - m_Id: 1071185942
+    m_Localized: "Katsotko mainoksen ja nappaat yhteens\xE4 {0} kolikkoa?"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688956
+  - m_Id: 1071185949
+    m_Localized: 'AVATTU: {0} / {1}'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688956
+  - m_Id: 1071185954
+    m_Localized: 'SEURAAVA: {0}'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688956
+  - m_Id: 1071185956
+    m_Localized: Voitit {0} kolikkoa!
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688956
+  - m_Id: 1071185957
+    m_Localized: "Voitit +{0} el\xE4m\xE4n!"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688956
+  - m_Id: 1071185962
+    m_Localized: '{0:0} VAH'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688956
+  - m_Id: 1071185963
+    m_Localized: LUOKKA {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688956
+  - m_Id: 1071185964
+    m_Localized: "LUOKKA {0}  \u2022  <color=#FF6666>LUKITTU (TASO {1})</color>"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688956
+  - m_Id: 1071185970
+    m_Localized: OSTA  {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688956
+  - m_Id: 1071185972
+    m_Localized: Ostetaanko {0} hintaan {1} kolikkoa?
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688956
+  - m_Id: 1071185973
+    m_Localized: TASO {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688956
+  - m_Id: 1071185978
+    m_Localized: 'NOLLAUTUU: {0}pv {1:D2}t {2:D2}min'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688956
+  - m_Id: 1071185979
+    m_Localized: "P\xC4\xC4PALKINTO: {0:0}/{1:0}"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688956
+  - m_Id: 1004077056
+    m_Localized: "Kyll\xE4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1050214400
+    m_Localized: Ei
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1058603008
+    m_Localized: Oletko varma?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1058603009
+    m_Localized: Poistu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1058603010
+    m_Localized: "Enn\xE4tys"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1066991616
+    m_Localized: "Aloita pit\xE4m\xE4ll\xE4 pohjassa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1066991617
+    m_Localized: "Pid\xE4 viel\xE4 pohjassa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185920
+    m_Localized: Ilmainen aloitus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185921
+    m_Localized: ASETUKSET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185922
+    m_Localized: "V\xE4rin\xE4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185923
+    m_Localized: Musiikki
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185924
+    m_Localized: Kieli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185925
+    m_Localized: KIELI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185926
+    m_Localized: "L\xE4hteet"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185927
+    m_Localized: "L\xC4HTEET"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185928
+    m_Localized: "L\xC4HTEET:"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185929
+    m_Localized: Bumerangi 1 - 3D-malli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185930
+    m_Localized: Bumerangi 2 - 3D-malli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185931
+    m_Localized: Ohjukset
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185932
+    m_Localized: Partikkelit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185933
+    m_Localized: "\xC4\xE4net"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185934
+    m_Localized: Tikkuhahmo - 3D-malli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185935
+    m_Localized: VOITTO!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185936
+    m_Localized: 'Taso
+
+      suoritettu!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185937
+    m_Localized: Jatka
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185938
+    m_Localized: KATSO MAINOS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185939
+    m_Localized: LATAA MAINOS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185943
+    m_Localized: Katso mainos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185944
+    m_Localized: Ei kiitos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185945
+    m_Localized: "Taso\nep\xE4onnistui!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185946
+    m_Localized: "Yrit\xE4 uudelleen"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185947
+    m_Localized: 'Energia loppui!
+
+      Katso mainos ja nappaa +1 energia?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185948
+    m_Localized: VALITSE TASO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185950
+    m_Localized: "P\xC4IV\xC4N ONNENPY\xD6R\xC4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185951
+    m_Localized: "ILMAISPY\xD6R\xC4YTYS"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185952
+    m_Localized: "PY\xD6RII..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185953
+    m_Localized: LUNASTA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185955
+    m_Localized: "Py\xF6r\xE4yt\xE4 ja voita kolikoita ja el\xE4mi\xE4!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185958
+    m_Localized: NOPEUS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185959
+    m_Localized: PALUU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185960
+    m_Localized: VAHINKO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185961
+    m_Localized: ULOTTUVUUS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185965
+    m_Localized: "K\xC4YT\xD6SS\xC4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185966
+    m_Localized: VALITSE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185967
+    m_Localized: LUKITTU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185968
+    m_Localized: Avataan mainosta...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185969
+    m_Localized: Avaa katsomalla 1 mainos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185971
+    m_Localized: OTA ILMAISEKSI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185974
+    m_Localized: 1 MAINOS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185975
+    m_Localized: OMISTETTU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185976
+    m_Localized: ILMAINEN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185977
+    m_Localized: VIIKKOHAASTEET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185980
+    m_Localized: LUNASTETTU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185981
+    m_Localized: LUNASTA PALKINTO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185982
+    m_Localized: LUNASTA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185983
+    m_Localized: SAATU
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2372206565517688956
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 
+        m_SharedEntries:
+        - id: 1058603011
+        - id: 1066991618
+        - id: 1071185940
+        - id: 1071185941
+        - id: 1071185942
+        - id: 1071185949
+        - id: 1071185954
+        - id: 1071185956
+        - id: 1071185957
+        - id: 1071185962
+        - id: 1071185963
+        - id: 1071185964
+        - id: 1071185970
+        - id: 1071185972
+        - id: 1071185973
+        - id: 1071185978
+        - id: 1071185979

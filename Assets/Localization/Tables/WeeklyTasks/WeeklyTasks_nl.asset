@@ -1,0 +1,175 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: WeeklyTasks_nl
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: nl
+  m_SharedData: {fileID: 11400000, guid: 64c983b4dba62a545b1d94e935ad68b0, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2372206565517688962
+  m_TableData:
+  - m_Id: 370737152
+    m_Localized: Voltooi {0} doelen
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688962
+  - m_Id: 404291584
+    m_Localized: Open de game op {0} dagen
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688962
+  - m_Id: 404291585
+    m_Localized: Voltooi {0} levels
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688962
+  - m_Id: 404291586
+    m_Localized: Win {0} levels achter elkaar
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688962
+  - m_Id: 404291587
+    m_Localized: Draai {0} keer aan het Rad van Fortuin
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688962
+  - m_Id: 404291588
+    m_Localized: Vernietig {0} raketten
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688962
+  - m_Id: 404291589
+    m_Localized: Blaas {0} {1} op
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688962
+  - m_Id: 404291590
+    m_Localized: Breek {0} pantserplaten van raketten
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688962
+  - m_Id: 404291591
+    m_Localized: Verzamel {0} buffs van beloningsraketten
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688962
+  - m_Id: 404291592
+    m_Localized: Haal {0} keer een "{1}"-combo
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688962
+  - m_Id: 404291593
+    m_Localized: Voltooi {0} levels zonder noodterugroep
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688962
+  - m_Id: 404291594
+    m_Localized: Haal {0} levels met "{1}"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688962
+  - m_Id: 404291595
+    m_Localized: Haal levels met {0} verschillende boemerangs
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688962
+  - m_Id: 404291596
+    m_Localized: standaardraketten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291597
+    m_Localized: snelle miniraketten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291598
+    m_Localized: knalraketten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291599
+    m_Localized: gepantserde raketten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291600
+    m_Localized: clusterraketten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291601
+    m_Localized: mini-clusterraketten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291602
+    m_Localized: zwaar gepantserde Mk.II-raketten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291603
+    m_Localized: clusterraketten Mk.II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291604
+    m_Localized: gepantserde Mk.III-raketten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291605
+    m_Localized: juggernaut-pantserraketten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291606
+    m_Localized: zigzagraketten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291607
+    m_Localized: ballistische Mk.II-raketten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291608
+    m_Localized: ballistische Mk.III-raketten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291609
+    m_Localized: apex-ballistische raketten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291610
+    m_Localized: Aegis-schildraketten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291611
+    m_Localized: Aegis Mk.II-raketten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291612
+    m_Localized: beloningsraketten
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2372206565517688962
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 
+        m_SharedEntries:
+        - id: 370737152
+        - id: 404291584
+        - id: 404291585
+        - id: 404291586
+        - id: 404291587
+        - id: 404291588
+        - id: 404291589
+        - id: 404291590
+        - id: 404291591
+        - id: 404291592
+        - id: 404291593
+        - id: 404291594
+        - id: 404291595

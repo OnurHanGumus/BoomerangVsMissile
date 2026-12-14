@@ -70,18 +70,25 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 94e8bc10be1800e42973caf05b290ede, type: 2}
   - {fileID: 11400000, guid: 9dd90cb11a87c584690f847aa682af63, type: 2}
   - {fileID: 11400000, guid: 10f4ed71190677f49b460f6b857ddd3e, type: 2}
+  - {fileID: 11400000, guid: 106bd1ef1e5bdb24594f22fe1a144081, type: 2}
   - {fileID: 11400000, guid: 7b8ba0fa662d05747b47d27ffb47d15c, type: 2}
   - {fileID: 11400000, guid: 5046aea982aa1724d98e854d51cb95c0, type: 2}
   - {fileID: 11400000, guid: 898aacce173fc8946a1cfd7271b22600, type: 2}
   - {fileID: 11400000, guid: 049477cfa7d06ef48882f3e2dd0173b3, type: 2}
+  - {fileID: 11400000, guid: 2e344bbd262e78d459c85c6809dfc9f9, type: 2}
+  - {fileID: 11400000, guid: 0dd23dfb653067141a530edf968e60ee, type: 2}
   - {fileID: 11400000, guid: 236c1dce3edf4434e857567186811dea, type: 2}
   - {fileID: 11400000, guid: cc7c73b7c73e765409676495a4de8d64, type: 2}
   - {fileID: 11400000, guid: c68b4f3de931f4444a4400f5f012131d, type: 2}
+  - {fileID: 11400000, guid: 201c366506c79eb47b28fa8488afcd60, type: 2}
   - {fileID: 11400000, guid: 41649de78c137d2419c377af1506468a, type: 2}
   - {fileID: 11400000, guid: a13c2773e157e5b47b2a85ec7b07f747, type: 2}
+  - {fileID: 11400000, guid: 9a6d3209020c4264f9c81c3f1bd8a5d1, type: 2}
   - {fileID: 11400000, guid: 8dc7e5ed715fb9643a81cf2c28f57882, type: 2}
   - {fileID: 11400000, guid: e6e12580f00641b4fa7b25fecdaec4d8, type: 2}
+  - {fileID: 11400000, guid: 89c180a8463b8574e834cdc5ef565c53, type: 2}
   - {fileID: 11400000, guid: a6f7f497c22f0db458da26e8a69458ad, type: 2}
+  - {fileID: 11400000, guid: a376027622328014db55f9b34b4a6d67, type: 2}
   - {fileID: 11400000, guid: f46a3049c44301a458c42cb0231e69f1, type: 2}
   - {fileID: 11400000, guid: 7bebfe2ea38e62d47be653ebd695cdcc, type: 2}
   - {fileID: 11400000, guid: 5c6de1b1b493ba74b9bcd8cc9253d35e, type: 2}
@@ -92,13 +99,16 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 69ed275e88268304cbc51936cd6d8b2f, type: 2}
   - {fileID: 11400000, guid: 9adadb32567431b46a7567031a2aec6a, type: 2}
   - {fileID: 11400000, guid: 30cf3b467e43ea247821c8c8448c75f5, type: 2}
+  - {fileID: 11400000, guid: 790508de23df41b439e1d89221e4ebc1, type: 2}
   - {fileID: 11400000, guid: b5898086099b3614fa85fd0cccddacaf, type: 2}
   - {fileID: 11400000, guid: b41a84105ec8ad94087474344c5c251e, type: 2}
   - {fileID: 11400000, guid: 0f46f5b2043bebd48915ce4f692013b2, type: 2}
+  - {fileID: 11400000, guid: 624628499ff13bc4289941b88cfa663b, type: 2}
   - {fileID: 11400000, guid: 5b2631e5b838269459838bba1025159c, type: 2}
   - {fileID: 11400000, guid: b56466e0f9ef279409f1dec0449eeddc, type: 2}
   - {fileID: 11400000, guid: 933515ec9540b3a46b7afec9d0595c23, type: 2}
   - {fileID: 11400000, guid: 26cfe324c55f5e54cb779b05600e6fff, type: 2}
+  - {fileID: 11400000, guid: 76b5961bfe7faa64eabbc95b4bfbd121, type: 2}
   m_BuildSettings:
     m_LogResourceManagerExceptions: 1
     m_BundleBuildPath: Temp/com.unity.addressables/AssetBundles
@@ -158,6 +168,11 @@ MonoBehaviour:
     - Locale-pl
     - Locale-uk
     - Locale-ar
+    - Locale-nl
+    - Locale-sv
+    - Locale-no
+    - Locale-da
+    - Locale-fi
   m_SchemaTemplates: []
   m_GroupTemplateObjects:
   - {fileID: 11400000, guid: f8c1239828ced0e4a874fb2bec5b85c4, type: 2}

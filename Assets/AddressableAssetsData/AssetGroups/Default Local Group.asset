@@ -32,9 +32,14 @@ MonoBehaviour:
     m_Address: Assets/Localization/Fonts/ChakraPetch/ChakraPetch_Dynamic SDF.asset
     m_ReadOnly: 0
     m_SerializedLabels:
+    - Locale-da
+    - Locale-fi
     - Locale-id
+    - Locale-nl
+    - Locale-no
     - Locale-pl
     - Locale-pt
+    - Locale-sv
     - Locale-th
     - Locale-vi
     FlaggedDuringContentUpdateRestriction: 0
