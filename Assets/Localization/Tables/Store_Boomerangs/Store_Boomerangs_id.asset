@@ -1,0 +1,635 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Store_Boomerangs_id
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: id
+  m_SharedData: {fileID: 11400000, guid: e94f9895c1b287a4d8eaa9ba090d69ca, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 463011840
+    m_Localized: Bumerang V Klasik
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566272
+    m_Localized: Semua pemula mulai dari sini. Yang jago pun tetap simpan satu di
+      saku.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566273
+    m_Localized: Pisang Emas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566274
+    m_Localized: Akhirnya ada camilan yang tahu jalan pulang.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566275
+    m_Localized: Permen Tongkat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566276
+    m_Localized: Satu-satunya permen Natal yang malah disuruh Sinterklas untuk dilempar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566277
+    m_Localized: Badut Istana
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566278
+    m_Localized: Raja ketawa pas badut melemparnya. Giliran badut yang ketawa pas
+      senjatanya balik lagi.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760576
+    m_Localized: Irisan Semangka
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760577
+    m_Localized: Lomba meludah biji semangka ternyata baru pemanasan.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760578
+    m_Localized: Cabai Rawit Kembar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760579
+    m_Localized: Pesanan pedas dobel yang baliknya bikin mata melek.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760580
+    m_Localized: Ranting Sakura
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760581
+    m_Localized: Ibu-ibu klub taman masih menuntut ranting ini dikembalikan.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760582
+    m_Localized: Bumerang Kylie Tradisional
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760583
+    m_Localized: Salah satu lemparan paling gesit di kelas pemula.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760584
+    m_Localized: Donat Meses Pink
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760585
+    m_Localized: 'Tukang rotinya bilang ini donat ekspres: berangkat manis, pulang
+      masih utuh.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760586
+    m_Localized: Bumerang Balok Mainan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760587
+    m_Localized: Dirakit oleh orang yang paham betul sakitnya menginjak mainan ini
+      tengah malam.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760588
+    m_Localized: Siber Voxel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760589
+    m_Localized: Entah di mana, ada mesin dingdong yang mendadak kehilangan beberapa
+      pikselnya.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760590
+    m_Localized: Origami Pastel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760591
+    m_Localized: Uji terbang perdananya pas banget melintas di atas meja guru.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760592
+    m_Localized: Kupu-Kupu Morpho
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760593
+    m_Localized: Satu kali lempar, rasanya seperti migrasi massal di udara.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760594
+    m_Localized: Kartu As Jagoan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760595
+    m_Localized: Setiap lemparan adalah trik sulap biar kartu andalan bisa turun
+      dua kali.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760596
+    m_Localized: Gitar Listrik Kembar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760597
+    m_Localized: Hantamannya ngebas banget, kayak kunci gitar yang sengaja digenjreng
+      keras-keras.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760598
+    m_Localized: Pizza Pepperoni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760599
+    m_Localized: Abang kurirnya masih bingung kenapa setiap pesanan selalu balik
+      lagi ke dapur.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760600
+    m_Localized: Sirip Hiu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760601
+    m_Localized: Penjaga kolam langsung meniup peluit suruh semua naik. Lagi.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760602
+    m_Localized: Kumbang Mesir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760603
+    m_Localized: Peminjam terakhirnya cuma ninggalin surat hieroglif berisi janji
+      bakal balik.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760604
+    m_Localized: Batang Bambu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760605
+    m_Localized: Si panda mengajukan penarikan barang dengan alasan yang katanya
+      sih bukan soal lapar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760606
+    m_Localized: Spiral Nebula Kosmik
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760607
+    m_Localized: Seorang astronom melemparnya ke langit malam. Sesaat, bintang-bintang
+      ikut berputar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760608
+    m_Localized: Ekualiser Audio Siber
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760609
+    m_Localized: Jatuhkan iramanya, lalu tangkap lagi pas mantul balik.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760610
+    m_Localized: Lumba-Lumba Samudra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760611
+    m_Localized: Cuma butuh satu sore buat belajar triknya. Sekarang tiap ketangkap,
+      dia minta jatah ikan.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760612
+    m_Localized: Piringan Hitam Retro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760613
+    m_Localized: Setiap lemparan selalu berakhir dengan DJ memutar ulang lagu yang
+      sama.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760614
+    m_Localized: Cakar Aero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760615
+    m_Localized: Pilot uji bilang terbangnya mulus banget. Sekarang dia minta dipasang
+      lagi ke pesawatnya.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760616
+    m_Localized: Silang X Empat Bilah
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760617
+    m_Localized: Baliknya lebih cepat sebelum kamu sempat bilang 'target di titik
+      X'.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760618
+    m_Localized: Sabit Kait Asimetris
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760619
+    m_Localized: Pukulannya telak, tapi pulangnya santai kayak lagi jalan sore.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760620
+    m_Localized: Jubah Bayangan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760621
+    m_Localized: Tukang jahitnya bersumpah ruang gantinya tadi kosong melompong.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760622
+    m_Localized: Lengkungan Omega
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760623
+    m_Localized: Penemunya menamai ini Omega lalu pensiun. Eh, jam makan siang udah
+      ngoprek di meja kerja lagi.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760624
+    m_Localized: Gelombang S Balik
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760625
+    m_Localized: Melesat kilat begitu lepas dari tangan, dan hajarannya nggak main-main.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760626
+    m_Localized: Gunting Lipat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760627
+    m_Localized: Bu guru bilang jangan lari sambil bawa gunting. Untung nggak dilarang
+      terbang.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760628
+    m_Localized: Kunci Pas Kembar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760629
+    m_Localized: Senjata andalan montir bengkel yang tarif servisnya dihitung per
+      penyok.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760630
+    m_Localized: Tentakel Gurita
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760631
+    m_Localized: Di dasar laut sana, ada seekor gurita yang masih bingung hitungannya
+      kok cuma tujuh.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760632
+    m_Localized: Batu Ukir Suku
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760633
+    m_Localized: Hantamannya sekeras batu yang padahal udah dilarang diangkat.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760634
+    m_Localized: Sayap Bulu Suku
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760635
+    m_Localized: Angin pernah menantangnya balapan. Sekarang si angin minta tanding
+      ulang.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760636
+    m_Localized: Mata Gergaji Bundar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760637
+    m_Localized: Dipinjamkan tukang kayu pas akhir pekan. Sampai sekarang lemarinya
+      masih setengah jadi.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760638
+    m_Localized: Katana Kembar Samurai
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760639
+    m_Localized: Sang guru butuh seumur hidup menyempurnakan lemparannya. Muridnya
+      masih belajar cara menangkapnya tanpa panik.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760640
+    m_Localized: Gading Tanduk Kembar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760641
+    m_Localized: Si mamut minta ketemu buat bahas ulang perjanjian pinjam-meminjam.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760642
+    m_Localized: Kemudi Kapal Bajak Laut
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760643
+    m_Localized: Kapten cuma melemparnya sekali. Anak buahnya sampai sekarang masih
+      muter-muter di tengah laut.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954880
+    m_Localized: Capit Kepiting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954881
+    m_Localized: Menurut si kepiting sih cuma cubitan manja. Para misil jelas nggak
+      setuju.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954882
+    m_Localized: Wajan Besi Tebal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954883
+    m_Localized: Sarapan siap dihidangkan, lengkap dengan bonus penyok.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954884
+    m_Localized: Sayap Siluman
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954885
+    m_Localized: Kru hanggar kehilangannya pas uji coba mode siluman. Bos malah bilang
+      itu lulus sempurna.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954886
+    m_Localized: Cincin Terbang Halo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954887
+    m_Localized: Melintasnya ngebut banget sampai video tayangan ulang isinya cuma
+      penonton teriak 'Wih!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954888
+    m_Localized: Sabit Bulan Muda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954889
+    m_Localized: Seorang astronom bersumpah kemarin bulannya masih kelihatan lebih
+      bulat.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954890
+    m_Localized: Kapak Perang Viking
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954891
+    m_Localized: Suara hantamannya kedengaran jelas sampai ke seberang teluk.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954892
+    m_Localized: Pedang Kesatria
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954893
+    m_Localized: Pandai besi kerajaan menyebutnya pedang yang kedua ujungnya sama-sama
+      keras kepala.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954894
+    m_Localized: Bumerang Neon Siber
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954895
+    m_Localized: Baliknya kelewat ngebut sampai kena tilang elektronik dua kali di
+      jalan yang sama.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954896
+    m_Localized: Gitar Listrik Flying-V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954897
+    m_Localized: Kru panggung selalu teriak 'Awas kepala!' tiap kali penonton minta
+      lagu tambahan.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954898
+    m_Localized: Jangkar Bajak Laut
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954899
+    m_Localized: Kapten melemparnya ke laut. Sejak itu, kapalnya nggak pernah betah
+      diam di dermaga.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954900
+    m_Localized: Tapal Kuda Koboi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954901
+    m_Localized: Para penjaga kandang sudah kapok bertaruh melawan hokinya benda
+      ini.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954902
+    m_Localized: Tulang Beracun Zombi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954903
+    m_Localized: Sudah dikubur anjing sampai tiga kali, eh tetap menggali jalan pulang
+      sendiri.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954904
+    m_Localized: Shuriken Kunai Ninja
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954905
+    m_Localized: Baliknya secepat kilat, jadi jurus aslinya justru pas menangkapnya
+      tanpa tergores.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954906
+    m_Localized: Roda Gigi & Piston Uap
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954907
+    m_Localized: Boleh saja dirakit dari baut sisa, tapi tabrakannya bikin lawan
+      langsung penyok.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954908
+    m_Localized: Ular Giok Aztek
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954909
+    m_Localized: Setiap senja, penjaga kuil selalu membuka jendela supaya si ular
+      gampang pulang.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954910
+    m_Localized: Pendorong Roket Fiksi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954911
+    m_Localized: Tim kontrol baru mau sorak, roketnya udah parkir rapi lagi di landasan.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954912
+    m_Localized: Gargoyle Tanduk Obsidian
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954913
+    m_Localized: Di atap katedral sana, sekarang ada satu sudut tembok yang mendadak
+      kosong.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954914
+    m_Localized: Piring Terbang Mini (UFO)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954915
+    m_Localized: Terbangnya ngebut, senggolannya ringan. Aliennya memang cuma mampir
+      cuci mata.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954916
+    m_Localized: Poligon Arkade Retro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954917
+    m_Localized: Ada bocah bersumpah benda ini lompat keluar dari layar pas dia tamat
+      level 99.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954918
+    m_Localized: Katak Panah Beracun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954919
+    m_Localized: Kandang kacanya sekarang dikunci pakai dua gembok sekaligus.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954920
+    m_Localized: Murka Langit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954921
+    m_Localized: Saking ngebutnya pas pulang, orbitnya jadi super singkat.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954922
+    m_Localized: Kristal Kecubung
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954923
+    m_Localized: Toko suvenir menjualnya sebagai pemberat kertas. Mejanya cuma bertahan
+      seminggu.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954924
+    m_Localized: Kompas Mawar Kuningan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954925
+    m_Localized: 'Jarumnya selalu tahu arah paling tepat: langsung balik ke genggamanmu.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954926
+    m_Localized: Tulang Punggung Bionik
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954927
+    m_Localized: Robotnya baru sekali berani membela diri, eh tulang punggungnya
+      langsung dipinjam orang.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954928
+    m_Localized: Batarang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954929
+    m_Localized: Lumayan berasa hantamannya buat senjata yang ketemunya di loteng
+      tua.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954930
+    m_Localized: Batu Magma Vulkanik
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954931
+    m_Localized: Gunung berapinya minta batu kesayangannya segera dikembalikan.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954932
+    m_Localized: Pecahan Es Glasial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954933
+    m_Localized: Ada yang mencongkel gletser lalu menempelkan label 'sisa kemarin'.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954934
+    m_Localized: Cincin Api & Es
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954935
+    m_Localized: Debat soal suhu AC akhirnya kebablasan sampai jadi senjata.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954936
+    m_Localized: Cakra Emas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954937
+    m_Localized: Baliknya kelewat cepat sampai mau dibuang saja butuh perjuangan
+      keras.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954938
+    m_Localized: Sayap Naga Mitos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954939
+    m_Localized: Seratus tahun tak ada yang berani melemparnya. Lalu si naga bangun
+      tidur.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954940
+    m_Localized: Sengat Kalajengking Gurun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954941
+    m_Localized: Pemandu gurun selalu cek isi sepatu botnya tiap senjata ini mendarat.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954942
+    m_Localized: Perisai Bintang Pahlawan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954943
+    m_Localized: Baliknya terlalu cepat untuk bisa nyasar ke loker barang hilang.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954944
+    m_Localized: Palu Badai
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954945
+    m_Localized: Hantamannya begitu dahsyat sampai suara guntur pun terdengar telat.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -26,6 +26,12 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 5a00e4beef5e2ac47994eddcb46467f0, type: 2}
   - {fileID: 11400000, guid: 846df287fbb26a64d8436d080b256ad3, type: 2}
   - {fileID: 11400000, guid: ac96e2ddf22eaf840aa30e0b4c444c1c, type: 2}
+  - {fileID: 11400000, guid: 93accebb3310a154eb66832b0476a2cd, type: 2}
+  - {fileID: 11400000, guid: 8783a969ddc4bb943bd93382eb8798df, type: 2}
+  - {fileID: 11400000, guid: 6f880ce73ac96b249ae78aa690ddbdca, type: 2}
+  - {fileID: 11400000, guid: 070bf0753ed22924fbd18f9bafcbd9fd, type: 2}
+  - {fileID: 11400000, guid: 5bbfc8f5d5b77a147b9bf235f60b1a42, type: 2}
+  - {fileID: 11400000, guid: 4fe0adfbb1f108f4fb9f786d6d7c1c36, type: 2}
   m_Extensions: []
   m_Group: Asset Table
   references:

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-Asset-Tables-Ukrainian (uk)
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Localization-Asset-Tables-Ukrainian (uk)
+  m_GUID: b746b55366b5c5b499c8383a553e78ec
+  m_SerializeEntries:
+  - m_GUID: 5bbfc8f5d5b77a147b9bf235f60b1a42
+    m_Address: UI_Fonts_uk
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-uk
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: e95a1fbec3759b145a188fe363235df0, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 6a8b28607e18d8948af082cb4a91c26a, type: 2}
+    - {fileID: 11400000, guid: a818636db41ae894dae834af641aa159, type: 2}
+    - {fileID: 11400000, guid: 7ab3f8fd8ac832e40912e04e5aaab997, type: 2}

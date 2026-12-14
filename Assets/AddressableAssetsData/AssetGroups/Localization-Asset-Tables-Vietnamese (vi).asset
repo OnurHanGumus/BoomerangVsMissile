@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-Asset-Tables-Vietnamese (vi)
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Localization-Asset-Tables-Vietnamese (vi)
+  m_GUID: ba8b812dd1b37cf418511c8347fe13b5
+  m_SerializeEntries:
+  - m_GUID: 8783a969ddc4bb943bd93382eb8798df
+    m_Address: UI_Fonts_vi
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-vi
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: e95a1fbec3759b145a188fe363235df0, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 317f2424975ea7c47beb44b8eb573a14, type: 2}
+    - {fileID: 11400000, guid: a771dd3ad506dac46a70112b7c558a88, type: 2}
+    - {fileID: 11400000, guid: fa3e4a87d76226947b9858aa1aacea40, type: 2}

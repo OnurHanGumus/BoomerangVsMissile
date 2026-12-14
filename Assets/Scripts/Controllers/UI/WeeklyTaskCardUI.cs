@@ -217,7 +217,7 @@ namespace Controllers.UI
             }
             if (progressCountText != null)
             {
-                progressCountText.SetText("{0:0}/{1:0}", Mathf.FloorToInt(progress), _target);
+                progressCountText.text = $"{Mathf.FloorToInt(progress)}/{_target}";
             }
         }
 
@@ -255,7 +255,7 @@ namespace Controllers.UI
 
         private void PlayClaimFeedback()
         {
-            _floatingReward.SetText("+{0:0}", _task.Reward);
+            _floatingReward.text = $"+{_task.Reward}";
             _floatingReward.color = new Color(1f, 0.87f, 0.38f);
             _floatingReward.rectTransform.anchoredPosition = _rewardRestPosition;
             _floatingReward.gameObject.SetActive(true);

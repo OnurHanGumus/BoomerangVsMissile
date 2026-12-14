@@ -1,0 +1,643 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Store_Boomerangs_pl
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: pl
+  m_SharedData: {fileID: 11400000, guid: e94f9895c1b287a4d8eaa9ba090d69ca, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 463011840
+    m_Localized: "Klasyczny \u0141uk-V"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566272
+    m_Localized: "Ka\u017Cdy \u017C\xF3\u0142todzi\xF3b od niego zaczyna. Nawet weterani
+      trzymaj\u0105 jeden pod r\u0119k\u0105."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566273
+    m_Localized: "Z\u0142oty Banan"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566274
+    m_Localized: "Wreszcie przek\u0105ska, kt\xF3ra sama wraca po dok\u0142adk\u0119."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566275
+    m_Localized: Cukrowa Laska
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566276
+    m_Localized: "Jedyny \u015Bwi\u0105teczny cukierek, kt\xF3rym sam Miko\u0142aj
+      ka\u017Ce rzuca\u0107."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566277
+    m_Localized: "B\u0142azen Arlekin"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566278
+    m_Localized: "Kr\xF3l \u015Bmia\u0142 si\u0119, gdy b\u0142azen nim rzuci\u0142.
+      B\u0142azen \u015Bmia\u0142 si\u0119 ostatni, gdy wr\xF3ci\u0142."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760576
+    m_Localized: Plaster Arbuza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760577
+    m_Localized: "Zawody w pluciu pestkami to by\u0142a tylko rozgrzewka."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760578
+    m_Localized: "Podw\xF3jne Chili"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760579
+    m_Localized: "Podw\xF3jna porcja ostro\u015Bci, kt\xF3ra wraca z podw\xF3jnym
+      kopem."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760580
+    m_Localized: "Ga\u0142\u0105zka Wi\u015Bni"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760581
+    m_Localized: "Ko\u0142o ogrodnik\xF3w grzecznie prosi o zwrot eksponatu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760582
+    m_Localized: Tradycyjny Bumerang Kylie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760583
+    m_Localized: "Jeden z najszybszych rzut\xF3w na start."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760584
+    m_Localized: "P\u0105czek z Posypk\u0105"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760585
+    m_Localized: "Cukiernik twierdzi, \u017Ce ten p\u0105czek sam wraca na zaplecze
+      po lukier."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760586
+    m_Localized: Klockowy Bumerang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760587
+    m_Localized: "Zaprojektowany przez kogo\u015B, kto doskonale pami\u0119ta, jak
+      boli nadepni\u0119cie na klocek."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760588
+    m_Localized: Cyber-Woksel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760589
+    m_Localized: "Gdzie\u015B na \u015Bwiecie automat do gier wci\u0105\u017C szuka
+      brakuj\u0105cych pikseli."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760590
+    m_Localized: Pastelowe Origami
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760591
+    m_Localized: "Pierwszy lot pr\xF3bny odby\u0142 si\u0119 prosto nad biurkiem
+      nauczycielki."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760592
+    m_Localized: Motyl Morfo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760593
+    m_Localized: "Ca\u0142a migracja za jednym zamachem."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760594
+    m_Localized: "As z R\u0119kawa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760595
+    m_Localized: "Z nim zawsze zagrasz t\u0119 sam\u0105 kart\u0119 dwa razy z rz\u0119du."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760596
+    m_Localized: "Podw\xF3jny Elektryk"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760597
+    m_Localized: "Uderza jak bezczelnie g\u0142o\u015Bny gitarowy riff."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760598
+    m_Localized: Pizza Pepperoni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760599
+    m_Localized: "Dostawca do dzi\u015B nie rozumie, czemu ka\u017Cde zam\xF3wienie
+      samo do niego wraca."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760600
+    m_Localized: "P\u0142etwa Rekina"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760601
+    m_Localized: "Ratownik zn\xF3w zarz\u0105dzi\u0142 ewakuacj\u0119 basenu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760602
+    m_Localized: Egipski Skarabeusz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760603
+    m_Localized: "Ostatni po\u017Cyczaj\u0105cy zostawi\u0142 w hieroglifach obietnic\u0119
+      zwrotu. Do dzi\u015B nie odda\u0142."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760604
+    m_Localized: "Ga\u0142\u0105\u017A Bambusa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760605
+    m_Localized: "Panda z\u0142o\u017Cy\u0142a wniosek o zwrot. Twierdzi, \u017Ce
+      z zupe\u0142nie innych powod\xF3w."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760606
+    m_Localized: "Spirala Mg\u0142awicy"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760607
+    m_Localized: "Astronom cisn\u0105\u0142 j\u0105 w nocne niebo. Przez chwil\u0119
+      gwiazdy wirowa\u0142y razem z ni\u0105."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760608
+    m_Localized: Cyber-Korektor Audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760609
+    m_Localized: "Zarzu\u0107 bit. Z\u0142ap go w drodze powrotnej."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760610
+    m_Localized: Delfin Szybowiec
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760611
+    m_Localized: "Nauczy\u0142 si\u0119 tej sztuczki w jedno popo\u0142udnie. Teraz
+      po ka\u017Cdym z\u0142apaniu domaga si\u0119 rybki."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760612
+    m_Localized: "P\u0142yta Winylowa Retro"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760613
+    m_Localized: "Ka\u017Cdy rzut ko\u0144czy si\u0119 tym, \u017Ce DJ zn\xF3w wrzuca
+      ten sam kr\u0105\u017Cek na talerz."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760614
+    m_Localized: Aero-Szpon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760615
+    m_Localized: "Pilot oblatywacz m\xF3wi, \u017Ce lata cudownie. Teraz chce go
+      z powrotem na skrzydle."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760616
+    m_Localized: "Poczw\xF3rny Krzy\u017C X"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760617
+    m_Localized: "Wraca szybciej, ni\u017C zd\u0105\u017Cysz krzykn\u0105\u0107 'X
+      oznacza skarb!'."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760618
+    m_Localized: Asymetryczny Hak / Kosa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760619
+    m_Localized: "Bije pot\u0119\u017Cnie i wraca bez \u017Cadnego po\u015Bpiechu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760620
+    m_Localized: "P\u0142aszcz Widmo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760621
+    m_Localized: "Krawiec przysi\u0119ga, \u017Ce przymierzalnia by\u0142a pusta."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760622
+    m_Localized: "G\u0142\u0119boki \u0141uk U / Omega"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760623
+    m_Localized: "Wynalazca nazwa\u0142 go Omega i przeszed\u0142 na emerytur\u0119.
+      Do obiadu zn\xF3w siedzia\u0142 przy warsztacie."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760624
+    m_Localized: "Odwr\xF3cona Fala-S"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760625
+    m_Localized: "B\u0142yskawicznie wylatuje z r\u0119ki i uderza z przytupem."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760626
+    m_Localized: "Sk\u0142adane No\u017Cyczki"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760627
+    m_Localized: "Pani m\xF3wi\u0142a, \u017Ceby nie biega\u0107 z no\u017Cyczkami.
+      O lataniu nie wspomina\u0142a."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760628
+    m_Localized: "Podw\xF3jny Klucz"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760629
+    m_Localized: "Ci\u0119\u017Cki kaliber prosto od mechanika, kt\xF3ry liczy stawk\u0119
+      od wgniecenia."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760630
+    m_Localized: "Macka O\u015Bmiornicy"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760631
+    m_Localized: "Gdzie\u015B na dnie oceanu o\u015Bmiornica wci\u0105\u017C dolicza
+      tylko do siedmiu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760632
+    m_Localized: "Plemienny Rze\u017Abiony Kamie\u0144"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760633
+    m_Localized: "Uderza z impetem g\u0142azu, kt\xF3ry mia\u0142 tu zosta\u0107
+      na pami\u0105tk\u0119."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760634
+    m_Localized: "Plemienne Skrzyd\u0142o z Pi\xF3r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760635
+    m_Localized: "Wiatr wyzwa\u0142 je na wy\u015Bcig. Teraz wiatr domaga si\u0119
+      rewan\u017Cu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760636
+    m_Localized: "Tarcza Pi\u0142y"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760637
+    m_Localized: "Stolarz po\u017Cyczy\u0142 j\u0105 na weekend. Jego kuchnia do
+      dzi\u015B stoi rozgrzebana."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760638
+    m_Localized: "Podw\xF3jna Katana Samuraja"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760639
+    m_Localized: "Mistrz po\u015Bwi\u0119ci\u0142 \u017Cycie na dopracowanie rzutu.
+      Ucze\u0144 wci\u0105\u017C \u0107wiczy \u0142apanie."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760640
+    m_Localized: "Podw\xF3jny Kie\u0142 Mamuta"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760641
+    m_Localized: "Mamut chcia\u0142by zamieni\u0107 s\u0142\xF3wko w sprawie umowy
+      po\u017Cyczki."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760642
+    m_Localized: Piracki Ster
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760643
+    m_Localized: "Kapitan cisn\u0105\u0142 nim raz. Za\u0142oga do dzi\u015B kr\u0119ci
+      si\u0119 w k\xF3\u0142ko."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954880
+    m_Localized: Szczypce Kraba
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954881
+    m_Localized: "Krab m\xF3wi, \u017Ce to tylko lekkie uszczypni\u0119cie. Rakiety
+      maj\u0105 inne zdanie."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954882
+    m_Localized: "\u017Beliwna Patelnia"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954883
+    m_Localized: "\u015Aniadanie podano. Na deser solidne wgniecenia."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954884
+    m_Localized: "Fasetowane Skrzyd\u0142o Stealth"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954885
+    m_Localized: "Za\u0142oga hangaru zgubi\u0142a je podczas test\xF3w niewidzialno\u015Bci.
+      Zarz\u0105d uzna\u0142 test za zaliczony."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954886
+    m_Localized: "Pier\u015Bcie\u0144 Halo / Aerobie"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954887
+    m_Localized: "\u015Amign\u0105\u0142 tak szybko, \u017Ce na ca\u0142ej powt\xF3rce
+      s\u0142ycha\u0107 tylko zbiorowe '\u0141ooo!'."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954888
+    m_Localized: "Sierp Ksi\u0119\u017Cyca"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954889
+    m_Localized: "Astronom przysi\u0119ga, \u017Ce jeszcze wczoraj ksi\u0119\u017Cyc
+      by\u0142 w pe\u0142ni."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954890
+    m_Localized: "Top\xF3r Wikinga"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954891
+    m_Localized: "\u0141omot trafienia ni\xF3s\u0142 si\u0119 a\u017C na drugi brzeg
+      fiordu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954892
+    m_Localized: Miecz Rycerski
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954893
+    m_Localized: "Kr\xF3lewski kowal m\xF3wi, \u017Ce to miecz, w kt\xF3rym oba ko\u0144ce
+      k\u0142\xF3c\u0105 si\u0119 o pierwsze\u0144stwo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954894
+    m_Localized: Cyberpunkowy Neon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954895
+    m_Localized: "Wraca tak szybko, \u017Ce \u0142apie dwa mandaty z tego samego
+      fotoradaru."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954896
+    m_Localized: Gitara Flying-V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954897
+    m_Localized: "Techniczny przed ka\u017Cdym bisem krzyczy: 'Kry\u0107 g\u0142owy!'."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954898
+    m_Localized: Piracka Kotwica
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954899
+    m_Localized: "Kapitan rzuci\u0142 j\u0105 za burt\u0119. Od tamtej pory statek
+      jeszcze nigdy nie sta\u0142 w miejscu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954900
+    m_Localized: Podkowa Dzikiego Zachodu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954901
+    m_Localized: "Stajenni przestali si\u0119 zak\u0142ada\u0107 przeciwko niej.
+      Zawsze trafia na szcz\u0119\u015Bcie."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954902
+    m_Localized: "Toksyczna Ko\u015B\u0107 Zombie"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954903
+    m_Localized: "Pies zakopywa\u0142 j\u0105 ju\u017C trzy razy. Za ka\u017Cdym
+      razem sama si\u0119 wykopuje."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954904
+    m_Localized: Kunai-Shuriken Ninja
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954905
+    m_Localized: "Wraca tak b\u0142yskawicznie, \u017Ce prawdziw\u0105 sztuk\u0105
+      jest nie straci\u0107 palc\xF3w przy \u0142apaniu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954906
+    m_Localized: "Steampunkowy T\u0142ok i Z\u0119batka"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954907
+    m_Localized: "Jak na co\u015B posk\u0142adanego z resztek \u015Brubek, wali naprawd\u0119
+      mocno."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954908
+    m_Localized: "Aztecki Jadeitowy W\u0105\u017C"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954909
+    m_Localized: "O ka\u017Cdym zachodzie s\u0142o\u0144ca stra\u017Cnik \u015Bwi\u0105tyni
+      zostawia uchylone okno na jego powr\xF3t."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954910
+    m_Localized: Silnik Rakietowy Sci-Fi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954911
+    m_Localized: "Kontrola lotu ledwo zd\u0105\u017Cy klasn\u0105\u0107, a on ju\u017C
+      melduje si\u0119 z powrotem na wyrzutni."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954912
+    m_Localized: Obsydianowy Rogaty Gargulec
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954913
+    m_Localized: "Na gzymsie katedry od jakiego\u015B czasu brakuje jednej rze\u017Aby."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954914
+    m_Localized: "Mini Lataj\u0105cy Talerz (UFO)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954915
+    m_Localized: "Ekspresowy dolot, lekkie mu\u015Bni\u0119cia. Kosmici wpadli tylko
+      pozwiedza\u0107."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954916
+    m_Localized: "Wielok\u0105t Retro Arcade"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954917
+    m_Localized: "Jaki\u015B dzieciak przysi\u0119ga, \u017Ce wyskoczy\u0142 z ekranu,
+      gdy przeszed\u0142 99. poziom."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954918
+    m_Localized: "\u017Baba Drzewo\u0142az"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954919
+    m_Localized: "Od zesz\u0142ego tygodnia terrarium ma wieko na dwie k\u0142\xF3dki."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954920
+    m_Localized: Gniew Niebios
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954921
+    m_Localized: "B\u0142yskawiczny powr\xF3t sprawia, \u017Ce ta orbita jest podejrzanie
+      kr\xF3tka."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954922
+    m_Localized: "Kryszta\u0142 Ametystu"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954923
+    m_Localized: "Sklepik z pami\u0105tkami sprzedawa\u0142 go jako przycisk do papieru.
+      Biurko wytrzyma\u0142o tydzie\u0144."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954924
+    m_Localized: "Mosi\u0119\u017Cna R\xF3\u017Ca Wiatr\xF3w"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954925
+    m_Localized: "Ig\u0142a jako\u015B zawsze uparcie wskazuje drog\u0119 z powrotem
+      do twojej d\u0142oni."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954926
+    m_Localized: "Bioniczny Cyber-Kr\u0119gos\u0142up"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954927
+    m_Localized: "Robot raz postawi\u0142 si\u0119 \u015Bwiatu. Zaraz potem kto\u015B
+      po\u017Cyczy\u0142 mu kr\u0119gos\u0142up."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954928
+    m_Localized: Batarang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954929
+    m_Localized: "Jak na znalezisko ze strychu, potrafi nie\u017Ale przy\u0142o\u017Cy\u0107."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954930
+    m_Localized: "Wulkaniczna Ska\u0142a Magmy"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954931
+    m_Localized: "Wulkan domaga si\u0119 zwrotu swojego ulubionego kamyczka."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954932
+    m_Localized: "Lodowy Od\u0142amek"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954933
+    m_Localized: "Kto\u015B od\u0142upa\u0142 go z lodowca i podpisa\u0142 w zamra\u017Carce
+      jako 'resztki'."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954934
+    m_Localized: "Pier\u015Bcie\u0144 Ognia i Lodu"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954935
+    m_Localized: "K\u0142\xF3tnia o ustawienie termostatu w ko\u0144cu wymkn\u0119\u0142a
+      si\u0119 spod kontroli."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954936
+    m_Localized: "Z\u0142oty Czakram"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954937
+    m_Localized: "Wraca tak szybko, \u017Ce oddanie go komukolwiek graniczy z cudem."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954938
+    m_Localized: "Mityczne Skrzyd\u0142o Smoka"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954939
+    m_Localized: "Przez sto lat nikt nie \u015Bmia\u0142 nim rzuci\u0107. A potem
+      smok si\u0119 obudzi\u0142."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954940
+    m_Localized: "\u017B\u0105d\u0142o Skorpiona"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954941
+    m_Localized: "Przewodnicy po pustyni zawsze trzepi\u0105 buty, gdy ten bumerang
+      wyl\u0105duje."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954942
+    m_Localized: Gwiezdna Tarcza Bohatera
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954943
+    m_Localized: "Wraca zbyt szybko, by kiedykolwiek trafi\u0107 do biura rzeczy
+      znalezionych."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954944
+    m_Localized: "M\u0142ot Burzy"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954945
+    m_Localized: "Uderza tak pot\u0119\u017Cnie, \u017Ce nawet grzmot nie nad\u0105\u017Ca
+      z echem."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

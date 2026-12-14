@@ -1,0 +1,160 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Gameplay_vi
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: vi
+  m_SharedData: {fileID: 11400000, guid: d4482eec1479bad47abdcdc3944f2819, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2372206565517688939
+  m_TableData:
+  - m_Id: 425263104
+    m_Localized: "M\xC0N {0}"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688939
+  - m_Id: 458817543
+    m_Localized: +{0} Xu
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688939
+  - m_Id: 458817552
+    m_Localized: "N\u1ED5 Lan <color=#78EFFF>x{0}</color>   <color=#FFD65A>+{1}</color>"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688939
+  - m_Id: 458817553
+    m_Localized: "\u0110\xF2n H\u1ED3i M\xE3 <color=#78EFFF>x{0}</color>   <color=#FFD65A>+{1}</color>"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688939
+  - m_Id: 458817554
+    m_Localized: "Tho\xE1t Gang T\u1EA5c <color=#78EFFF>x{0}</color>   <color=#FFD65A>+{1}</color>"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688939
+  - m_Id: 458817559
+    m_Localized: ST x{0}  {1:0.0}s
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688939
+  - m_Id: 458817560
+    m_Localized: "KH\u1ED4NG L\u1ED2{0}  {1:0.0}s"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688939
+  - m_Id: 458817561
+    m_Localized: "T\u1ED0C \u0110\u1ED8{0}  {1:0.0}s"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688939
+  - m_Id: 458817562
+    m_Localized: "T\u0102NG L\u1EF0C  {0:0.0}s"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688939
+  - m_Id: 458817536
+    m_Localized: "Gi\u1EEF v\xE0o t\xEAn l\u1EEDa n\xE0y."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817537
+    m_Localized: "Gi\u1EEF \u0111\u1EC3 m\u1EDF r\u1ED9ng v\xF2ng cung."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817538
+    m_Localized: "Th\u1EA3 ra \u0111\u1EC3 tr\xFAng c\u1EA3 hai."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817539
+    m_Localized: "Nh\u1EAFm \u0111\u01B0\u1EDDng cong \u0111i xuy\xEAn qua t\xEAn
+      l\u1EEDa th\u1EE9 hai."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817540
+    m_Localized: "N\xE9m v\xE0o t\xEAn l\u1EEDa n\xE0y."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817541
+    m_Localized: "Ch\u1EA1m v\xF9ng ch\u01A1i \u0111\u1EC3 thu h\u1ED3i."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817542
+    m_Localized: COMBO!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817544
+    m_Localized: "N\u1ED5 K\xE9p!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817545
+    m_Localized: "Qu\xE1 \u0110\u1EC9nh!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817546
+    m_Localized: "Kh\xF4ng Th\u1EC3 Tin N\u1ED5i!!!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817547
+    m_Localized: "\u1EE6a Ki\u1EC3u G\xEC?!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817548
+    m_Localized: "\u1EA2o Th\u1EADt \u0110\u1EA5y?!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817549
+    m_Localized: "Kh\xF4ng T\u01B0\u1EDFng N\u1ED5i?!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817550
+    m_Localized: "Hack Game \xC0?!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817551
+    m_Localized: "Th\u1EA7n Th\xE1nh Nh\u1EADp \xC0?!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817555
+    m_Localized: "NH\xC2N \u0110\xD4I S\xC1T TH\u01AF\u01A0NG!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817556
+    m_Localized: "L\u01AF\u1EE0I KH\u1ED4NG L\u1ED2!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817557
+    m_Localized: "SI\xCAU T\u1ED0C \u0110\u1ED8!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817558
+    m_Localized: "T\u0102NG S\u1EE8C M\u1EA0NH!"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2372206565517688939
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 
+        m_SharedEntries:
+        - id: 425263104
+        - id: 458817543
+        - id: 458817552
+        - id: 458817553
+        - id: 458817554
+        - id: 458817559
+        - id: 458817560
+        - id: 458817561
+        - id: 458817562

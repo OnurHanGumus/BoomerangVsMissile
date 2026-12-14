@@ -21,16 +21,28 @@ MonoBehaviour:
     m_SerializedLabels:
     - Locale-zh-Hant
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2891c2cf1d2199849a628cc3395d54a1
+    m_Address: Assets/Localization/Fonts/IBMPlexSansArabic/IBMPlexSansArabic_Dynamic
+      SDF.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-ar
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 29aa4d3468e3e2844a67013126802ad1
     m_Address: Assets/Localization/Fonts/ChakraPetch/ChakraPetch_Dynamic SDF.asset
     m_ReadOnly: 0
     m_SerializedLabels:
+    - Locale-id
+    - Locale-pl
     - Locale-pt
+    - Locale-th
+    - Locale-vi
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 931f5745fa6b67b4f90d8a6794a03bcb
     m_Address: Assets/Localization/Fonts/Tektur/Tektur_Dynamic SDF.asset
     m_ReadOnly: 0
-    m_SerializedLabels: []
+    m_SerializedLabels:
+    - Locale-uk
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c7da6e211b8e2254687b7afade5fd0d0
     m_Address: Assets/Art/Orbitron/Orbitron-VariableFont_wght SDF.asset

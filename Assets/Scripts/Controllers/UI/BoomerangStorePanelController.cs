@@ -1,3 +1,4 @@
+using System.Globalization;
 using Data.ValueObject;
 using DG.Tweening;
 using Enums;
@@ -65,7 +66,7 @@ namespace Controllers.UI
                     return;
                 }
 
-                _label.SetText(_format, value);
+                _label.text = string.Format(CultureInfo.InvariantCulture, _format, value);
             }
         }
 

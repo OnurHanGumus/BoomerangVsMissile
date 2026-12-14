@@ -401,7 +401,7 @@ namespace Controllers.UI
             grandPrizeProgressSlider.value = _grandTotalCount > 0 ? Mathf.Clamp01(count / _grandTotalCount) : 0f;
             if (grandPrizeProgressCountText != null)
             {
-                grandPrizeProgressCountText.SetText("{0:0}/{1:0}", displayedCount, _grandTotalCount);
+                grandPrizeProgressCountText.text = $"{displayedCount}/{_grandTotalCount}";
             }
             if (grandPrizeProgressText != null)
             {
@@ -414,7 +414,7 @@ namespace Controllers.UI
         {
             if (!_grandClaimable && !_grandClaimed && grandPrizeClaimButtonText != null)
             {
-                grandPrizeClaimButtonText.SetText("{0:0}/{1:0}", count, _grandTotalCount);
+                grandPrizeClaimButtonText.text = $"{count}/{_grandTotalCount}";
             }
         }
 

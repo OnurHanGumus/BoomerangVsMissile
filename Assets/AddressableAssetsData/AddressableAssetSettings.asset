@@ -65,17 +65,27 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 06f792a1a571e7f46b20db6abbb5b355, type: 2}
   - {fileID: 11400000, guid: a69d9f25bc86c3b4baa18f48847053b6, type: 2}
   - {fileID: 11400000, guid: 9c946baa27973a04a9d481b36b76ae5b, type: 2}
+  - {fileID: 11400000, guid: 1e773e55dff285e4089b54e253a66100, type: 2}
   - {fileID: 11400000, guid: 5db3f2bc343dca6469d9ebfa238362e8, type: 2}
   - {fileID: 11400000, guid: 94e8bc10be1800e42973caf05b290ede, type: 2}
   - {fileID: 11400000, guid: 9dd90cb11a87c584690f847aa682af63, type: 2}
   - {fileID: 11400000, guid: 10f4ed71190677f49b460f6b857ddd3e, type: 2}
+  - {fileID: 11400000, guid: 7b8ba0fa662d05747b47d27ffb47d15c, type: 2}
   - {fileID: 11400000, guid: 5046aea982aa1724d98e854d51cb95c0, type: 2}
   - {fileID: 11400000, guid: 898aacce173fc8946a1cfd7271b22600, type: 2}
+  - {fileID: 11400000, guid: 049477cfa7d06ef48882f3e2dd0173b3, type: 2}
+  - {fileID: 11400000, guid: 236c1dce3edf4434e857567186811dea, type: 2}
+  - {fileID: 11400000, guid: cc7c73b7c73e765409676495a4de8d64, type: 2}
+  - {fileID: 11400000, guid: c68b4f3de931f4444a4400f5f012131d, type: 2}
+  - {fileID: 11400000, guid: 41649de78c137d2419c377af1506468a, type: 2}
   - {fileID: 11400000, guid: a13c2773e157e5b47b2a85ec7b07f747, type: 2}
   - {fileID: 11400000, guid: 8dc7e5ed715fb9643a81cf2c28f57882, type: 2}
   - {fileID: 11400000, guid: e6e12580f00641b4fa7b25fecdaec4d8, type: 2}
+  - {fileID: 11400000, guid: a6f7f497c22f0db458da26e8a69458ad, type: 2}
   - {fileID: 11400000, guid: f46a3049c44301a458c42cb0231e69f1, type: 2}
+  - {fileID: 11400000, guid: 7bebfe2ea38e62d47be653ebd695cdcc, type: 2}
   - {fileID: 11400000, guid: 5c6de1b1b493ba74b9bcd8cc9253d35e, type: 2}
+  - {fileID: 11400000, guid: 773eb4c29ad877e488d0514a81d15066, type: 2}
   - {fileID: 11400000, guid: 258a18ddb28f0d940bbfe42eaae87071, type: 2}
   - {fileID: 11400000, guid: 3beec24f4f588f844b4bdd849f7a01a1, type: 2}
   - {fileID: 11400000, guid: 188e4d2a4011e5e4a838302421f493e7, type: 2}
@@ -85,6 +95,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: b5898086099b3614fa85fd0cccddacaf, type: 2}
   - {fileID: 11400000, guid: b41a84105ec8ad94087474344c5c251e, type: 2}
   - {fileID: 11400000, guid: 0f46f5b2043bebd48915ce4f692013b2, type: 2}
+  - {fileID: 11400000, guid: 5b2631e5b838269459838bba1025159c, type: 2}
+  - {fileID: 11400000, guid: b56466e0f9ef279409f1dec0449eeddc, type: 2}
   - {fileID: 11400000, guid: 933515ec9540b3a46b7afec9d0595c23, type: 2}
   - {fileID: 11400000, guid: 26cfe324c55f5e54cb779b05600e6fff, type: 2}
   m_BuildSettings:
@@ -140,6 +152,12 @@ MonoBehaviour:
     - Locale-ko
     - Locale-zh-Hans
     - Locale-zh-Hant
+    - Locale-id
+    - Locale-vi
+    - Locale-th
+    - Locale-pl
+    - Locale-uk
+    - Locale-ar
   m_SchemaTemplates: []
   m_GroupTemplateObjects:
   - {fileID: 11400000, guid: f8c1239828ced0e4a874fb2bec5b85c4, type: 2}

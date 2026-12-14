@@ -41,5 +41,11 @@ MonoBehaviour:
           - ko
           - zh-Hans
           - zh-Hant
+          - id
+          - vi
+          - th
+          - pl
+          - uk
+          - ar
         m_TypeString: TMPro.TMP_FontAsset, Unity.TextMeshPro, Version=0.0.0.0, Culture=neutral,
           PublicKeyToken=null

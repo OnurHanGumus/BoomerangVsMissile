@@ -115,8 +115,9 @@ namespace Controllers.UI
                 Button button = rowObj.GetComponent<Button>();
                 Image background = rowObj.GetComponentInChildren<Image>();
                 TextMeshProUGUI label = rowObj.GetComponentInChildren<TextMeshProUGUI>();
-                label.text = L10n.GetLocaleNativeName(locale);
                 label.font = L10n.GetFontForLocale(locale);
+                L10n.ApplyTextDirection(label, locale);
+                label.text = L10n.GetLocaleNativeName(locale);
 
                 ButtonClickHaptics.Bind(button);
                 button.onClick.AddListener(() => OnLanguageOptionClicked(localeCode));
@@ -130,6 +131,7 @@ namespace Controllers.UI
             for (int i = 0; i < _rows.Count; i++)
             {
                 _rows[i].Label.font = L10n.GetFontForLocale(_rows[i].Locale);
+                L10n.ApplyTextDirection(_rows[i].Label, _rows[i].Locale);
             }
         }
 

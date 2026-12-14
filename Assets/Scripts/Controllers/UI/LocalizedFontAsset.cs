@@ -1,7 +1,9 @@
+using Localization;
 using TMPro;
 using UnityEngine;
 using UnityEngine.Localization;
 using UnityEngine.Localization.Components;
+using UnityEngine.Localization.Settings;
 
 namespace Controllers.UI
 {
@@ -11,7 +13,9 @@ namespace Controllers.UI
     {
         protected override void UpdateAsset(TMP_FontAsset font)
         {
-            GetComponent<TMP_Text>().font = font;
+            TMP_Text label = GetComponent<TMP_Text>();
+            label.font = font;
+            L10n.ApplyTextDirection(label, LocalizationSettings.SelectedLocale);
         }
     }
 }

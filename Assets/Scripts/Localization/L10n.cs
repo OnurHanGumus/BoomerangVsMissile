@@ -112,8 +112,27 @@ namespace Localization
                 return "繁體中文";
             }
 
+            if (string.Equals(code, "id", StringComparison.OrdinalIgnoreCase))
+            {
+                return "Bahasa Indonesia";
+            }
+
             CultureInfo culture = locale.Identifier.CultureInfo;
             return culture.TextInfo.ToTitleCase(culture.NativeName);
+        }
+
+        public static bool IsRightToLeft(Locale locale)
+        {
+            return locale.Identifier.CultureInfo.TextInfo.IsRightToLeft;
+        }
+
+        public static void ApplyTextDirection(TMP_Text label, Locale locale)
+        {
+            bool isRtl = IsRightToLeft(locale);
+            label.textPreprocessor = isRtl ? ArabicTextPreprocessor.Instance : null;
+            label.isRightToLeftText = isRtl;
+            label.havePropertiesChanged = true;
+            label.SetAllDirty();
         }
     }
 }
