@@ -15,6 +15,18 @@ MonoBehaviour:
   m_GroupName: Localization-Locales
   m_GUID: 34bbc3e2f28c4e8479b290b2a74a9f62
   m_SerializeEntries:
+  - m_GUID: 02218e3df7b0daa4e8fa7c5f84d71b53
+    m_Address: Greek (el)
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 04fd39964ef9aea4ebbae43ea9f74620
+    m_Address: Georgian (ka)
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 0ebfb156cfb64744fb65d9cad0104761
     m_Address: Russian
     m_ReadOnly: 1
@@ -83,6 +95,12 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 4531ef7758c701b44a22004efd697f72
     m_Address: Romanian (ro)
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 585848b13778d4e45b808b023e09ac1a
+    m_Address: Armenian (hy)
     m_ReadOnly: 1
     m_SerializedLabels:
     - Locale

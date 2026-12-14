@@ -48,11 +48,26 @@ MonoBehaviour:
     - Locale-th
     - Locale-vi
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 33863c0ae8198b84c895ab52322d17e6
+    m_Address: Assets/Localization/Fonts/NotoSansArmenian/NotoSansArmenian_Dynamic
+      SDF.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-hy
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 613c95fc9fc84c24194abb688163238a
+    m_Address: Assets/Localization/Fonts/NotoSansGeorgian/NotoSansGeorgian_Dynamic
+      SDF.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-ka
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 931f5745fa6b67b4f90d8a6794a03bcb
     m_Address: Assets/Localization/Fonts/Tektur/Tektur_Dynamic SDF.asset
     m_ReadOnly: 0
     m_SerializedLabels:
     - Locale-bg
+    - Locale-el
     - Locale-sr
     - Locale-uk
     FlaggedDuringContentUpdateRestriction: 0

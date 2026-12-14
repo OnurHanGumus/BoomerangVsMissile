@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-String-Tables-Georgian (ka)
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Localization-String-Tables-Georgian (ka)
+  m_GUID: 4019dbecd22e7f64f8d167e8c894fbd3
+  m_SerializeEntries:
+  - m_GUID: 6dbdc53ae0f834843baa6ed95edf5fee
+    m_Address: Store_Boomerangs_ka
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ka
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 870fa13aa8a70e04cb3d886e2d5bb391
+    m_Address: Gameplay_ka
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ka
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c115362f37e7a9546955b7d6b5e0d462
+    m_Address: UI_Common_ka
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ka
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f987f8dc2caf55c4a9bb0c20eceb7b91
+    m_Address: WeeklyTasks_ka
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ka
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: e95a1fbec3759b145a188fe363235df0, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: e824f76f298fe5741bbe2299acebf389, type: 2}
+    - {fileID: 11400000, guid: 5538c251feb101b4d94cd34898bce2b3, type: 2}
+    - {fileID: 11400000, guid: 40eccb7a3147cf0429c8ddc23f88b321, type: 2}

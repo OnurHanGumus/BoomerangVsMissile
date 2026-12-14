@@ -1,0 +1,171 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Gameplay_el
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: el
+  m_SharedData: {fileID: 11400000, guid: d4482eec1479bad47abdcdc3944f2819, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2372206565517688995
+  m_TableData:
+  - m_Id: 425263104
+    m_Localized: "\u0395\u03A0 {0}"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688995
+  - m_Id: 458817543
+    m_Localized: "+{0} \u039D\u03BF\u03BC\u03AF\u03C3\u03BC\u03B1\u03C4\u03B1"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688995
+  - m_Id: 458817552
+    m_Localized: "\u0395\u03BA\u03C1\u03B7\u03BA\u03C4\u03B9\u03BA\u03CC <color=#78EFFF>x{0}</color>  
+      <color=#FFD65A>+{1}</color>"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688995
+  - m_Id: 458817553
+    m_Localized: "\u03A7\u03C4\u03CD\u03C0\u03B7\u03BC\u03B1 \u0395\u03C0\u03B9\u03C3\u03C4\u03C1\u03BF\u03C6\u03AE\u03C2
+      <color=#78EFFF>x{0}</color>   <color=#FFD65A>+{1}</color>"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688995
+  - m_Id: 458817554
+    m_Localized: "\u03A0\u03B1\u03C1\u03AC \u03A4\u03C1\u03AF\u03C7\u03B1 <color=#78EFFF>x{0}</color>  
+      <color=#FFD65A>+{1}</color>"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688995
+  - m_Id: 458817559
+    m_Localized: "\u0396\u0397\u039C\u0399\u0391 x{0}  {1:0.0}s"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688995
+  - m_Id: 458817560
+    m_Localized: "\u0393\u0399\u0393\u0391\u03A3{0}  {1:0.0}s"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688995
+  - m_Id: 458817561
+    m_Localized: "\u03A4\u0391\u03A7\u03A5\u03A4.{0}  {1:0.0}s"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688995
+  - m_Id: 458817562
+    m_Localized: "\u039C\u03A0\u039F\u039D\u039F\u03A5\u03A3  {0:0.0}s"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688995
+  - m_Id: 458817536
+    m_Localized: "\u039A\u03C1\u03AC\u03C4\u03B1 \u03C0\u03AC\u03BD\u03C9 \u03C3\u03B5
+      \u03B1\u03C5\u03C4\u03CC\u03BD \u03C4\u03BF\u03BD \u03C0\u03CD\u03C1\u03B1\u03C5\u03BB\u03BF."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817537
+    m_Localized: "\u039A\u03C1\u03AC\u03C4\u03B1 \u03C0\u03B1\u03C4\u03B7\u03BC\u03AD\u03BD\u03BF
+      \u03B3\u03B9\u03B1 \u03BD\u03B1 \u03B1\u03BD\u03BF\u03AF\u03BE\u03B5\u03B9\u03C2
+      \u03C4\u03B7\u03BD \u03BA\u03B1\u03BC\u03C0\u03CD\u03BB\u03B7."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817538
+    m_Localized: "\u0386\u03C6\u03B7\u03C3\u03B5 \u03B3\u03B9\u03B1 \u03BD\u03B1
+      \u03C7\u03C4\u03C5\u03C0\u03AE\u03C3\u03B5\u03B9\u03C2 \u03BA\u03B1\u03B9 \u03C4\u03BF\u03C5\u03C2
+      \u03B4\u03CD\u03BF."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817539
+    m_Localized: "\u03A3\u03C4\u03CC\u03C7\u03B5\u03C5\u03C3\u03B5 \u03BC\u03B5 \u03C4\u03B7\u03BD
+      \u03BA\u03B1\u03BC\u03C0\u03CD\u03BB\u03B7 \u03BA\u03B1\u03B9 \u03C4\u03BF\u03BD
+      \u03B4\u03B5\u03CD\u03C4\u03B5\u03C1\u03BF \u03C0\u03CD\u03C1\u03B1\u03C5\u03BB\u03BF."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817540
+    m_Localized: "\u03A1\u03AF\u03BE\u03B5 \u03C0\u03C1\u03BF\u03C2 \u03B1\u03C5\u03C4\u03CC\u03BD
+      \u03C4\u03BF\u03BD \u03C0\u03CD\u03C1\u03B1\u03C5\u03BB\u03BF."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817541
+    m_Localized: "\u03A0\u03AC\u03C4\u03B1 \u03C3\u03C4\u03B7\u03BD \u03BF\u03B8\u03CC\u03BD\u03B7
+      \u03B3\u03B9\u03B1 \u03B1\u03BD\u03AC\u03BA\u03BB\u03B7\u03C3\u03B7."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817542
+    m_Localized: "\u039A\u039F\u039C\u03A0\u039F!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817544
+    m_Localized: "\u0394\u03B9\u03C0\u03BB\u03CC \u039C\u03C0\u03BF\u03C5\u03BC!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817545
+    m_Localized: "\u03A4\u03C1\u03BF\u03BC\u03B5\u03C1\u03CC!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817546
+    m_Localized: "\u0391\u03C0\u03AF\u03C3\u03C4\u03B5\u03C5\u03C4\u03BF!!!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817547
+    m_Localized: "\u039C\u03B1 \u03A0\u03CE\u03A9\u03C2;"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817548
+    m_Localized: "\u0391\u03B4\u03A5\u03BD\u0391\u03C4\u039F;"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817549
+    m_Localized: "\u0394\u03B5\u039D \u0393\u03AF\u039D\u03B5\u03A4\u03B1\u03B9?!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817550
+    m_Localized: "\u03A4\u03B9 \u0388\u03BA\u0391\u03BD\u0395\u03C2?!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817551
+    m_Localized: "\u0395\u03BA\u03A4\u03CC\u03A3 \u039F\u03C1\u038A\u03C9\u039D?!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817555
+    m_Localized: "\u0394\u0399\u03A0\u039B\u0397 \u0396\u0397\u039C\u0399\u0391!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817556
+    m_Localized: "\u0393\u0399\u0393\u0391\u039D\u03A4\u0399\u0391 \u039B\u0395\u03A0\u0399\u0394\u0391!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817557
+    m_Localized: "\u03A5\u03A0\u0395\u03A1\u03A4\u0391\u03A7\u03A5\u03A4\u0397\u03A4\u0391!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 458817558
+    m_Localized: "\u0395\u039D\u0399\u03A3\u03A7\u03A5\u03A3\u0397!"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2372206565517688995
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 
+        m_SharedEntries:
+        - id: 425263104
+        - id: 458817543
+        - id: 458817552
+        - id: 458817553
+        - id: 458817554
+        - id: 458817559
+        - id: 458817560
+        - id: 458817561
+        - id: 458817562

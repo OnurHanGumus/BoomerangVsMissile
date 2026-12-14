@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-Asset-Tables-Georgian (ka)
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Localization-Asset-Tables-Georgian (ka)
+  m_GUID: 30e8332733a84304cb7dd788890d6dda
+  m_SerializeEntries:
+  - m_GUID: d755c45a8458fe743a6240c5ddcf15f3
+    m_Address: UI_Fonts_ka
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ka
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: e95a1fbec3759b145a188fe363235df0, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 49d30dededdc88241a027a5ba6a8235c, type: 2}
+    - {fileID: 11400000, guid: a5a2a446dd0fee64b970d5bc4ca0a2ee, type: 2}
+    - {fileID: 11400000, guid: 72be81866ffea514093aa68d97e0e7c1, type: 2}

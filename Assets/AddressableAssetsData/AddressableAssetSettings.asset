@@ -69,15 +69,20 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 1e773e55dff285e4089b54e253a66100, type: 2}
   - {fileID: 11400000, guid: 5db3f2bc343dca6469d9ebfa238362e8, type: 2}
   - {fileID: 11400000, guid: 94e8bc10be1800e42973caf05b290ede, type: 2}
+  - {fileID: 11400000, guid: ad472472edcc00147bb9e809b77829ce, type: 2}
   - {fileID: 11400000, guid: 9dd90cb11a87c584690f847aa682af63, type: 2}
   - {fileID: 11400000, guid: 10f4ed71190677f49b460f6b857ddd3e, type: 2}
   - {fileID: 11400000, guid: 106bd1ef1e5bdb24594f22fe1a144081, type: 2}
+  - {fileID: 11400000, guid: 5290872d3bfb6284488c2240bbc4c5dc, type: 2}
   - {fileID: 11400000, guid: 7b8ba0fa662d05747b47d27ffb47d15c, type: 2}
   - {fileID: 11400000, guid: 5046aea982aa1724d98e854d51cb95c0, type: 2}
   - {fileID: 11400000, guid: 898aacce173fc8946a1cfd7271b22600, type: 2}
+  - {fileID: 11400000, guid: f5fd6de6b9ea52d4fb30d7578b29e3f7, type: 2}
   - {fileID: 11400000, guid: 049477cfa7d06ef48882f3e2dd0173b3, type: 2}
   - {fileID: 11400000, guid: 2e344bbd262e78d459c85c6809dfc9f9, type: 2}
+  - {fileID: 11400000, guid: 0deeb083275a9fe46be8c19bf142092e, type: 2}
   - {fileID: 11400000, guid: 0dd23dfb653067141a530edf968e60ee, type: 2}
+  - {fileID: 11400000, guid: c8dbfbbfc3a24964db78d2caa46e7cf0, type: 2}
   - {fileID: 11400000, guid: e686e733fa553b94f99c30e3a6c3fa70, type: 2}
   - {fileID: 11400000, guid: 236c1dce3edf4434e857567186811dea, type: 2}
   - {fileID: 11400000, guid: cc7c73b7c73e765409676495a4de8d64, type: 2}
@@ -117,6 +122,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 5b2631e5b838269459838bba1025159c, type: 2}
   - {fileID: 11400000, guid: 00e1177c312b39e4ca6200ef230625d9, type: 2}
   - {fileID: 11400000, guid: b56466e0f9ef279409f1dec0449eeddc, type: 2}
+  - {fileID: 11400000, guid: ed373819f7c56c745920839c7fa594c0, type: 2}
   - {fileID: 11400000, guid: 933515ec9540b3a46b7afec9d0595c23, type: 2}
   - {fileID: 11400000, guid: bbf5a53a871573f41b8940b39f4861f2, type: 2}
   - {fileID: 11400000, guid: 26cfe324c55f5e54cb779b05600e6fff, type: 2}
@@ -194,6 +200,9 @@ MonoBehaviour:
     - Locale-ro
     - Locale-bg
     - Locale-sr
+    - Locale-el
+    - Locale-ka
+    - Locale-hy
   m_SchemaTemplates: []
   m_GroupTemplateObjects:
   - {fileID: 11400000, guid: f8c1239828ced0e4a874fb2bec5b85c4, type: 2}
