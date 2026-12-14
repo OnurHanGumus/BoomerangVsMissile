@@ -15,6 +15,12 @@ MonoBehaviour:
   m_GroupName: Localization-Locales
   m_GUID: 34bbc3e2f28c4e8479b290b2a74a9f62
   m_SerializeEntries:
+  - m_GUID: 35098dece4132d24ebabb2dd2c7cec43
+    m_Address: French
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: b06dfe1e1b4d59043978a14b0dc40e8d
     m_Address: Turkish
     m_ReadOnly: 1

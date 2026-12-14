@@ -1,0 +1,627 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Store_Boomerangs_fr
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: fr
+  m_SharedData: {fileID: 11400000, guid: e94f9895c1b287a4d8eaa9ba090d69ca, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 463011840
+    m_Localized: V-Classique
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566272
+    m_Localized: "Le premier amour de tous les d\xE9butants. M\xEAme les pros en
+      gardent un sous la main."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760614
+    m_Localized: "Serre A\xE9ro"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760615
+    m_Localized: "Le pilote d'essai adore sa portance\u2026 mais il aimerait bien
+      le r\xE9cup\xE9rer sur son avion."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760616
+    m_Localized: Croix Quadri-Lames
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760617
+    m_Localized: "Il est d\xE9j\xE0 de retour avant que tu aies fini de dire \xAB
+      dans le mille \xBB."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760618
+    m_Localized: Faux Courbe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760619
+    m_Localized: Il cogne fort et prend tout son temps pour revenir.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760622
+    m_Localized: "Arc Om\xE9ga"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760623
+    m_Localized: "Son inventeur l'a baptis\xE9 Om\xE9ga avant de partir \xE0 la retraite.
+      \xC0 midi, il \xE9tait d\xE9j\xE0 de retour \xE0 l'atelier."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760624
+    m_Localized: Onde S
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760625
+    m_Localized: "Vif au lancer, redoutable \xE0 l'impact."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954884
+    m_Localized: Aile Furtive
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954885
+    m_Localized: "L'\xE9quipe du hangar l'a perdu de vue pendant un test furtif.
+      La direction a valid\xE9 l'essai."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954886
+    m_Localized: Anneau Halo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954887
+    m_Localized: "Il a fil\xE9 si vite que tout le r\xE9sum\xE9 vid\xE9o se limite
+      au public bouche b\xE9e."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954888
+    m_Localized: Croissant Lunaire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954889
+    m_Localized: "Un astronome jure ses grands dieux que la lune \xE9tait plus pleine
+      hier soir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954890
+    m_Localized: Hache Viking
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954891
+    m_Localized: "L'\xE9quipage a entendu l'impact depuis l'autre rive du fjord."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954892
+    m_Localized: "\xC9p\xE9e du Chevalier"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954893
+    m_Localized: Le forgeron royal dit que ses deux tranchants se disputent le premier
+      coup.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954894
+    m_Localized: "N\xE9on Cyber"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954895
+    m_Localized: "Il file tellement vite qu'il prend deux PV pour exc\xE8s de vitesse
+      dans la m\xEAme rue."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760582
+    m_Localized: Kylie Ancestral
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760583
+    m_Localized: "L'un des lancers les plus vifs pour bien d\xE9marrer."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954898
+    m_Localized: Ancre Pirate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954899
+    m_Localized: "Le capitaine l'a balanc\xE9e par-dessus bord. Le navire n'a plus
+      jamais tenu en place."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954900
+    m_Localized: Fer Porte-Bonheur
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954901
+    m_Localized: Au saloon, plus personne n'ose parier contre lui.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954902
+    m_Localized: Os Toxique
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954903
+    m_Localized: "Le chien l'a enterr\xE9 trois fois. Il finit toujours par ressortir
+      tout seul."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954904
+    m_Localized: Kunai Ninja
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954905
+    m_Localized: "Le lancer est un jeu d'enfant ; le vrai d\xE9fi, c'est de le rattraper."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954906
+    m_Localized: Rouage & Piston
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954907
+    m_Localized: "Bricol\xE9 avec des boulons en trop, mais il tape comme une locomotive."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954932
+    m_Localized: "\xC9clat Glacial"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954933
+    m_Localized: "Arrach\xE9 \xE0 un glacier, pr\xEAt \xE0 refroidir n'importe quel
+      missile."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954930
+    m_Localized: Roche de Magma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954931
+    m_Localized: "Le volcan r\xE9clame encore son caillou pr\xE9f\xE9r\xE9."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954938
+    m_Localized: Aile de Dragon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954939
+    m_Localized: "Pendant cent ans, personne n'a os\xE9 le lancer. Puis le dragon
+      s'est r\xE9veill\xE9."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954916
+    m_Localized: "Polygone R\xE9tro"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954917
+    m_Localized: Un gamin jure qu'il est sorti de la borne d'arcade en finissant
+      le niveau 99.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954918
+    m_Localized: Grenouille Venimeuse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954919
+    m_Localized: "Le vivarium ferme d\xE9sormais avec deux gros cadenas."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954928
+    m_Localized: Batarang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954929
+    m_Localized: "D\xE9nich\xE9 dans un grenier sombre, mais son punch n'a rien d'amateur."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954920
+    m_Localized: "Col\xE8re C\xE9leste"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954921
+    m_Localized: "Une orbite \xE9clair qui ne laisse aucune chance aux cibles."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954940
+    m_Localized: Dard du Scorpion
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954941
+    m_Localized: "Quand il atterrit, m\xEAme les guides du d\xE9sert v\xE9rifient
+      leurs bottes."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566275
+    m_Localized: Sucre d'Orge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566276
+    m_Localized: "La seule friandise que le P\xE8re No\xEBl t'encourage \xE0 balancer."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760620
+    m_Localized: "Cape Fant\xF4me"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760621
+    m_Localized: "Le tailleur jure que la cabine d'essayage \xE9tait compl\xE8tement
+      vide."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760628
+    m_Localized: "Double Cl\xE9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760629
+    m_Localized: "Forg\xE9 par un garagiste qui facture \xE0 chaque bosse."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760596
+    m_Localized: Double Guitare
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760597
+    m_Localized: "Un gros riff satur\xE9 en plein dans la carrosserie."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760576
+    m_Localized: "Tranche de Past\xE8que"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760577
+    m_Localized: "Les concours de cracher de p\xE9pins n'\xE9taient qu'un \xE9chauffement."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760602
+    m_Localized: "Scarab\xE9e d'Or"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760603
+    m_Localized: "Le dernier emprunteur a laiss\xE9 un mot en hi\xE9roglyphes promettant
+      de le rendre."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760592
+    m_Localized: Papillon Morpho
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760593
+    m_Localized: Toute une migration en un seul lancer.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760578
+    m_Localized: Double Piment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760579
+    m_Localized: "Piquant \xE0 l'aller, carr\xE9ment br\xFBlant au retour !"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760590
+    m_Localized: Origami Pastel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760591
+    m_Localized: "Son tout premier vol d'essai a ras\xE9 le bureau du prof."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760632
+    m_Localized: Pierre Tribale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760633
+    m_Localized: "Aussi lourd que le gros caillou qu'on t'a suppli\xE9 de reposer."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760600
+    m_Localized: Aileron de Requin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760601
+    m_Localized: "Le ma\xEEtre-nageur a fait \xE9vacuer le bassin. Encore."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760626
+    m_Localized: Ciseaux Pliants
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760627
+    m_Localized: "On t'a dit de ne pas courir avec des ciseaux. Personne n'a parl\xE9
+      de les faire voler !"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760604
+    m_Localized: Branche de Bambou
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760605
+    m_Localized: "Le panda exige son retour imm\xE9diat, soi-disant sans aucun rapport."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760588
+    m_Localized: Cyber Voxel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760589
+    m_Localized: "Quelque part, il manque quelques pixels \xE0 une vieille borne
+      d'arcade."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760638
+    m_Localized: Double Katana
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760639
+    m_Localized: "Le ma\xEEtre a mis une vie \xE0 parfaire le lancer ; l'apprenti
+      bosse encore la r\xE9ception."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760630
+    m_Localized: Tentacule
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760631
+    m_Localized: "Au fond de l'oc\xE9an, une pieuvre recompte ses bras et bloque
+      \xE0 sept."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760634
+    m_Localized: Aile de Plumes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760635
+    m_Localized: "Le vent l'a d\xE9fi\xE9 \xE0 la course. Maintenant, le vent veut
+      sa revanche."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760586
+    m_Localized: Brique Jouet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760587
+    m_Localized: "Con\xE7u par quelqu'un qui sait parfaitement ce que \xE7a fait
+      de marcher dessus pieds nus."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760606
+    m_Localized: "N\xE9buleuse Cosmique"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760607
+    m_Localized: "Lanc\xE9 dans la nuit, il a fait tourner les \xE9toiles l'espace
+      d'un instant."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760594
+    m_Localized: As de Pique
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760595
+    m_Localized: "Chaque lancer te permet de jouer deux fois la m\xEAme carte ma\xEEtresse."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760642
+    m_Localized: Gouvernail Pirate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760643
+    m_Localized: "Le capitaine l'a lanc\xE9 une seule fois ; depuis, le navire tourne
+      en rond."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760636
+    m_Localized: Lame Circulaire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760637
+    m_Localized: "Emprunt\xE9e au menuisier pour le week-end. Sa cuisine attend toujours
+      la suite."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760640
+    m_Localized: "Doubles D\xE9fenses"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760641
+    m_Localized: "Le mammouth aimerait bien revoir les clauses du pr\xEAt."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954922
+    m_Localized: "\xC9clat d'Am\xE9thyste"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954923
+    m_Localized: "Vendu comme presse-papiers \xE0 la boutique. Le bureau a tenu une
+      semaine."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954880
+    m_Localized: Pinces de Crabe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954881
+    m_Localized: "Le crabe appelle \xE7a un petit pincement. Les missiles ne sont
+      pas d'accord."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760608
+    m_Localized: "\xC9galiseur Cyber"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760609
+    m_Localized: Balance le son, rattrape le refrain au vol !
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760580
+    m_Localized: Fleur de Cerisier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760581
+    m_Localized: Le club de jardinage aimerait vraiment qu'on la lui rende.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760610
+    m_Localized: Dauphin Planeur
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760611
+    m_Localized: "Il a pig\xE9 le tour en un apr\xE8s-midi. Maintenant il r\xE9clame
+      un poisson \xE0 chaque retour."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954908
+    m_Localized: Serpent de Jade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954909
+    m_Localized: "\xC0 chaque coucher de soleil, le gardien du temple laisse une
+      fen\xEAtre ouverte pour son retour."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954934
+    m_Localized: Anneau Feu & Glace
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954935
+    m_Localized: "La dispute sur le thermostat a fini par d\xE9g\xE9n\xE9rer."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954910
+    m_Localized: Propulseur Spatial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954911
+    m_Localized: "La salle de contr\xF4le a \xE0 peine le temps d'applaudir qu'il
+      est d\xE9j\xE0 revenu sur le pas de tir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954912
+    m_Localized: Gargouille d'Obsidienne
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954913
+    m_Localized: "Il manque bizarrement un morceau sur la corniche de la cath\xE9drale."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566277
+    m_Localized: Arlequin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566278
+    m_Localized: "Le roi a ri quand le bouffon l'a lanc\xE9. Le bouffon a ri quand
+      il est revenu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954926
+    m_Localized: Colonne Bionique
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954927
+    m_Localized: "Le robot a voulu tenir t\xEAte une fois. Quelqu'un est reparti
+      avec sa colonne."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954944
+    m_Localized: Marteau d'Orage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954945
+    m_Localized: Il frappe si fort que le tonnerre arrive toujours en retard.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954942
+    m_Localized: "Bouclier \xC9toil\xE9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954943
+    m_Localized: "Il revient bien trop vite pour finir aux objets trouv\xE9s."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954936
+    m_Localized: "Chakram Dor\xE9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954937
+    m_Localized: "Si rapide au retour que s'en d\xE9barrasser demande un vrai effort."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954924
+    m_Localized: Rose des Vents
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954925
+    m_Localized: "Son aiguille pointe toujours dans la m\xEAme direction : ta main."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760598
+    m_Localized: Pizza Pepperoni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760599
+    m_Localized: Le livreur cherche encore pourquoi chaque commande revient toute
+      seule.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760584
+    m_Localized: Donut Rose
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760585
+    m_Localized: "Le p\xE2tissier jure que c'est le seul donut qui revient dans sa
+      bo\xEEte."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566273
+    m_Localized: "Banane Dor\xE9e"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566274
+    m_Localized: "Enfin un go\xFBter qui revient tout seul !"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954882
+    m_Localized: "Po\xEAle en Fonte"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954883
+    m_Localized: "Petit-d\xE9jeuner servi avec un joli suppl\xE9ment de bosses."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760612
+    m_Localized: "Vinyle R\xE9tro"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760613
+    m_Localized: "\xC0 chaque lancer, le DJ remet exactement le m\xEAme morceau."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954914
+    m_Localized: Mini OVNI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954915
+    m_Localized: "Aller supersonique, impact l\xE9ger : les aliens passaient juste
+      en touristes."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954896
+    m_Localized: Guitare Flying-V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954897
+    m_Localized: "Le roadie hurle \xAB Gare dessous ! \xBB avant chaque rappel."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

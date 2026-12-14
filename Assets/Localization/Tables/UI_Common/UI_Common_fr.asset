@@ -1,0 +1,355 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_Common_fr
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: fr
+  m_SharedData: {fileID: 11400000, guid: 1175993c976c9354b904fe8655a9d07c, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2372206557720477851
+  m_TableData:
+  - m_Id: 1058603011
+    m_Localized: Niveau {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477851
+  - m_Id: 1066991618
+    m_Localized: "{0} \xE9nergie"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477851
+  - m_Id: 1071185940
+    m_Localized: "{0}  <b>x{1} PI\xC8CES</b>"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477851
+  - m_Id: 1071185941
+    m_Localized: "<b>BONUS x{0} R\xC9CLAM\xC9</b>"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477851
+  - m_Id: 1071185942
+    m_Localized: "Regarder une pub pour gagner {0} pi\xE8ces au total ?"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477851
+  - m_Id: 1071185949
+    m_Localized: "D\xC9BLOQU\xC9S : {0} / {1}"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477851
+  - m_Id: 1071185954
+    m_Localized: DANS {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477851
+  - m_Id: 1071185956
+    m_Localized: "Tu gagnes {0} pi\xE8ces !"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477851
+  - m_Id: 1071185957
+    m_Localized: Tu gagnes +{0} vie !
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477851
+  - m_Id: 1071185962
+    m_Localized: "{0:0} D\xC9G"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477851
+  - m_Id: 1071185963
+    m_Localized: PALIER {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477851
+  - m_Id: 1071185964
+    m_Localized: "PALIER {0}  \u2022  <color=#FF6666>BLOQU\xC9 (NIV {1})</color>"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477851
+  - m_Id: 1071185970
+    m_Localized: ACHETER  {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477851
+  - m_Id: 1071185972
+    m_Localized: "Acheter {0} pour {1} pi\xE8ces ?"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477851
+  - m_Id: 1071185973
+    m_Localized: NIV {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477851
+  - m_Id: 1071185978
+    m_Localized: "R\xC9INIT. : {0}j {1:D2}h {2:D2}m"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477851
+  - m_Id: 1071185979
+    m_Localized: 'GRAND PRIX : {0:0}/{1:0}'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206557720477851
+  - m_Id: 1004077056
+    m_Localized: Oui
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1050214400
+    m_Localized: Non
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1058603008
+    m_Localized: "Es-tu s\xFBr ?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1058603009
+    m_Localized: Quitter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1058603010
+    m_Localized: Record
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1066991616
+    m_Localized: Maintiens pour jouer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1066991617
+    m_Localized: Continue de maintenir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185920
+    m_Localized: "D\xE9part gratuit"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185921
+    m_Localized: OPTIONS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185922
+    m_Localized: Vibrations
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185923
+    m_Localized: Musique
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185924
+    m_Localized: Langue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185925
+    m_Localized: LANGUE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185926
+    m_Localized: "Cr\xE9dits"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185927
+    m_Localized: "CR\xC9DITS"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185928
+    m_Localized: "CR\xC9DITS :"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185929
+    m_Localized: "Mod\xE8le 3D Boomerang 1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185930
+    m_Localized: "Mod\xE8le 3D Boomerang 2"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185931
+    m_Localized: Missiles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185932
+    m_Localized: Effets visuels
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185933
+    m_Localized: Effets sonores
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185934
+    m_Localized: "Mod\xE8le 3D Personnage"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185935
+    m_Localized: VICTOIRE !
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185936
+    m_Localized: "Niveau\nr\xE9ussi !"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185937
+    m_Localized: Continuer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185938
+    m_Localized: VOIR PUB
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185939
+    m_Localized: CHARGER PUB
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185943
+    m_Localized: Voir la pub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185944
+    m_Localized: Non merci
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185945
+    m_Localized: "Niveau\n\xE9chou\xE9 !"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185946
+    m_Localized: "R\xE9essayer"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185947
+    m_Localized: "Plus d'\xE9nergie !\nVoir 1 pub pour +1 \xC9nergie ?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185948
+    m_Localized: CHOISIR NIVEAU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185950
+    m_Localized: ROUE DE LA FORTUNE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185951
+    m_Localized: TOUR GRATUIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185952
+    m_Localized: EN COURS...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185953
+    m_Localized: PRENDRE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185955
+    m_Localized: "Tourne la roue pour gagner Pi\xE8ces & Vies !"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185958
+    m_Localized: VITESSE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185959
+    m_Localized: RETOUR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185960
+    m_Localized: "D\xC9G\xC2TS"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185961
+    m_Localized: "PORT\xC9E"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185965
+    m_Localized: "\xC9QUIP\xC9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185966
+    m_Localized: "\xC9QUIPER"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185967
+    m_Localized: "BLOQU\xC9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185968
+    m_Localized: Ouverture...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185969
+    m_Localized: "1 pub pour d\xE9bloquer"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185971
+    m_Localized: PRENDRE GRATUIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185974
+    m_Localized: 1 PUB
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185975
+    m_Localized: ACQUIS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185976
+    m_Localized: GRATUIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185977
+    m_Localized: "D\xC9FIS HEBDO"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185980
+    m_Localized: "R\xC9CLAM\xC9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185981
+    m_Localized: "R\xC9CLAMER"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185982
+    m_Localized: PRENDRE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185983
+    m_Localized: PRIS
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2372206557720477851
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 
+        m_SharedEntries:
+        - id: 1058603011
+        - id: 1066991618
+        - id: 1071185940
+        - id: 1071185941
+        - id: 1071185942
+        - id: 1071185949
+        - id: 1071185954
+        - id: 1071185956
+        - id: 1071185957
+        - id: 1071185962
+        - id: 1071185963
+        - id: 1071185964
+        - id: 1071185970
+        - id: 1071185972
+        - id: 1071185973
+        - id: 1071185978
+        - id: 1071185979

@@ -42,6 +42,13 @@ These instructions apply across the repository.
 - Preserve Easy Save 3 keys and stored types. Some keys derive from enum member names, and the loader handles older saves, including the `Gem` fallback for money.
 - Use the existing tags and layers from [TagManager.asset](file:///D:/Level_Up_Projects/BoomerangVsMissile/ProjectSettings/TagManager.asset). In gameplay, check `Clickable`, `Missile`, `Boomerang`, `BoomerangHand`, `SafeArea`, `CatchArea`, and `ScreenBox` where relevant.
 
+### Localization
+
+- Translate naturally and idiomatically rather than literally — especially boomerang names, flavor descriptions, combo callouts, and UI copy. Rewrite jokes, puns, and phrasing as needed so every string reads as if originally authored in the target language.
+- Keep UI typography uniform across all panels and spawned prefabs via `LocalizedFontAsset` (`UI_Fonts / PrimaryFont`), including Fortune Wheel sectors, Level Selection tiles, Store tiles, and runtime-created labels. Map Latin-Extended locales lacking glyphs in `Orbitron` to `ChakraPetch_Dynamic SDF` (or an equivalent script-complete dynamic multi-atlas font), and verify glyph coverage for every new locale.
+- Persist user-selected languages as BCP-47 locale codes under `SaveLoadStates.Language` in `GameOptions.es3` via `LocalizationSignals` and `LocalizationManager`, with startup fallback `EasySaveLocaleSelector -> SystemLocaleSelector -> SpecificLocaleSelector (en)`.
+- When adding a locale, populate all four preloaded String Tables (`UI_Common`, `Gameplay`, `WeeklyTasks`, `Store_Boomerangs`) with `IsSmart = true` on formatted keys, wire `UI_Fonts / PrimaryFont` (keeping `UI_Fonts` non-preloaded), verify zero table gaps and zero overflows, and rebuild Addressables content.
+
 ## Project Map
 
 | System | Entry points and behavior |
@@ -52,6 +59,7 @@ These instructions apply across the repository.
 | Pooling and data | [PoolManager](file:///D:/Level_Up_Projects/BoomerangVsMissile/Assets/Scripts/Managers/PoolManager.cs) warms and resets pools using `CD_PoolSettings`. Tuning assets are under `Assets/Resources/Data`. ScriptableObject definitions and serializable values live under `Assets/Scripts/Data/UnityObject` and `Assets/Scripts/Data/ValueObject`. |
 | Feedback | [TimeManager](file:///D:/Level_Up_Projects/BoomerangVsMissile/Assets/Scripts/Managers/TimeManager.cs) handles aiming slow motion and hit-stop. Audio, RichTap haptics, and camera shake subscribe to gameplay signals. Preserve scaled and unscaled timing where gameplay and presentation interact. |
 | UI and progression | [UIManager](file:///D:/Level_Up_Projects/BoomerangVsMissile/Assets/Scripts/Managers/UIManager.cs) manages panels. Store and upgrade managers, energy, weekly tasks, rewarded ads, and fortune wheel controllers handle progression. Follow the relevant signals and Easy Save 3 commands when changing persisted state. |
+| Localization | [LocalizationManager](file:///D:/Level_Up_Projects/BoomerangVsMissile/Assets/Scripts/Managers/LocalizationManager.cs), [LocalizationSignals](file:///D:/Level_Up_Projects/BoomerangVsMissile/Assets/Scripts/Signals/LocalizationSignals.cs), and [L10n](file:///D:/Level_Up_Projects/BoomerangVsMissile/Assets/Scripts/Localization/L10n.cs) wrap Unity Localization (`Assets/Localization`) with String Tables (`UI_Common`, `Gameplay`, `WeeklyTasks`, `Store_Boomerangs`) and `UI_Fonts` (`Orbitron` for `en`, `ChakraPetch_Dynamic SDF` for extended Latin locales). |
 | Editor tools | `Assets/Scripts/Editor` includes the episode generator, boomerang catalog populator, hand pose editor, and [Boomerang Material Designer](file:///D:/Level_Up_Projects/BoomerangVsMissile/Assets/Scripts/Editor/BoomerangMaterialDesigner.cs) at **Tools > Boomerang > Design Boomerang Materials**. |
 
 ## Development Workflow
