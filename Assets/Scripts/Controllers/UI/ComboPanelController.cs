@@ -49,6 +49,7 @@ public class ComboPanelController : MonoBehaviour
         _gainMoneyData = GetMoneyData();
         _comboPanelData = GetComboPanelData();
         comboPanel.localScale = Vector3.zero;
+        commentTxt.text = string.Empty;
     }
 
     private ComboCommentsData GetCommentData() => Resources.Load<CD_Comments>("Data/CD_Comments")?.Data;
@@ -131,6 +132,7 @@ public class ComboPanelController : MonoBehaviour
                 {
                     _isShowing = false;
                     comboPanel.localScale = Vector3.zero;
+                    commentTxt.text = string.Empty;
                 });
 
             return;
@@ -148,6 +150,7 @@ public class ComboPanelController : MonoBehaviour
         {
             _isShowing = false;
             comboPanel.localScale = Vector3.zero;
+            commentTxt.text = string.Empty;
         });
     }
 
@@ -174,6 +177,7 @@ public class ComboPanelController : MonoBehaviour
             comboPanel.DOKill();
             comboPanel.localScale = Vector3.zero;
         }
+        commentTxt.text = string.Empty;
     }
 
     public void OnRestartLevel()

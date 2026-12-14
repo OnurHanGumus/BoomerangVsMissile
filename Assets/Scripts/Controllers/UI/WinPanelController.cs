@@ -5,6 +5,7 @@ using Localization;
 using Signals;
 using TMPro;
 using UnityEngine;
+using UnityEngine.Localization;
 using UnityEngine.UI;
 
 namespace Controllers.UI
@@ -50,6 +51,7 @@ namespace Controllers.UI
         private bool _rewardArrivalPending;
         private bool _isWinOpen;
         private bool _isRewardAdFlowActive;
+        private LocalizationSignals _localizationSignals;
         #endregion
 
         #endregion
@@ -93,6 +95,7 @@ namespace Controllers.UI
             _balancePanel = (RectTransform)balanceIcon.parent;
             _coinFlight = new WinRewardCoinFlight((RectTransform)transform, _rewardCard.GetComponentInChildren<Image>(),
                 balanceIcon);
+            rewardAdLabel.text = string.Empty;
         }
 
         #region Event Subscription
@@ -102,6 +105,8 @@ namespace Controllers.UI
             UISignals.Instance.onOpenPanel += OnOpenPanel;
             UISignals.Instance.onClosePanel += OnClosePanel;
             AdSignals.Instance.onRewardedAdReady += RefreshRewardOffer;
+            _localizationSignals = LocalizationSignals.Instance;
+            _localizationSignals.onLocaleChanged += OnLocaleChanged;
             rewardAdButton.onClick.AddListener(OnRewardAdClicked);
         }
 
@@ -111,7 +116,20 @@ namespace Controllers.UI
             UISignals.Instance.onOpenPanel -= OnOpenPanel;
             UISignals.Instance.onClosePanel -= OnClosePanel;
             AdSignals.Instance.onRewardedAdReady -= RefreshRewardOffer;
+            _localizationSignals.onLocaleChanged -= OnLocaleChanged;
             rewardAdButton.onClick.RemoveListener(OnRewardAdClicked);
+        }
+
+        private void OnLocaleChanged(Locale locale)
+        {
+            if (_isWinOpen)
+            {
+                RefreshRewardOffer();
+            }
+            else
+            {
+                rewardAdLabel.text = string.Empty;
+            }
         }
 
         #endregion
@@ -146,6 +164,7 @@ namespace Controllers.UI
                 StopRewardAnimation();
                 _levelPanel.ResumeCoinBalanceUpdates();
                 SetRewardText(Mathf.Max(_lastRewardAmount, _boostedRewardTotal));
+                rewardAdLabel.text = string.Empty;
                 AnimateBalanceReturn();
             }
         }

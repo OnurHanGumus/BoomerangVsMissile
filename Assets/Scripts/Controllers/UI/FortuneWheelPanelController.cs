@@ -623,6 +623,7 @@ namespace Controllers.UI
 
             FortuneWheelSectorData prize = _data.Sectors[_pendingPrizeSectorIndex];
             _isRewardPending = false;
+            _hasWonResult = false;
             _pendingPrizeSectorIndex = -1;
 
             if (prize.PrizeType == FortuneWheelPrizeType.Coin)
@@ -723,6 +724,13 @@ namespace Controllers.UI
 
             if (_isRewardPending)
             {
+                if (_pendingPrizeSectorIndex >= 0 && _pendingPrizeSectorIndex < _data.Sectors.Count && resultText != null)
+                {
+                    FortuneWheelSectorData pendingPrize = _data.Sectors[_pendingPrizeSectorIndex];
+                    resultText.text = pendingPrize.PrizeType == FortuneWheelPrizeType.Coin
+                        ? L10n.UI("wheel.won_coins", pendingPrize.Amount)
+                        : L10n.UI("wheel.won_life", pendingPrize.Amount);
+                }
                 if (spinButtonText != null) spinButtonText.text = L10n.UI("wheel.claim");
                 if (spinButton != null) spinButton.interactable = true;
                 spinButtonImage.sprite = spinAvailableSprite;
@@ -750,6 +758,10 @@ namespace Controllers.UI
                 if (spinButton != null) spinButton.interactable = false;
                 spinButtonImage.sprite = spinCooldownSprite;
                 spinButtonImage.color = new Color(0.84f, 0.88f, 0.92f, 0.90f);
+                if (resultText != null && !_hasWonResult)
+                {
+                    resultText.text = L10n.UI("wheel.prompt");
+                }
             }
         }
         #endregion

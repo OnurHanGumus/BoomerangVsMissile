@@ -20,8 +20,18 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 931f5745fa6b67b4f90d8a6794a03bcb
+    m_Address: Assets/Localization/Fonts/Tektur/Tektur_Dynamic SDF.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c7da6e211b8e2254687b7afade5fd0d0
     m_Address: Assets/Art/Orbitron/Orbitron-VariableFont_wght SDF.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fbb2507aa31f277498409034631764d7
+    m_Address: Assets/Localization/Fonts/MPlus1/MPlus1_Dynamic SDF.asset
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

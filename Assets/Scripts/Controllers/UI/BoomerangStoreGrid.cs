@@ -33,6 +33,7 @@ namespace Controllers.UI
         private int _pooledRows;
         private int _slotCount;
         private int _firstIndex = -1;
+        private bool _hasOpened;
 
         public BoomerangStoreGrid(RectTransform content, GameObject tilePrefab, Action<int> onTileClicked)
         {
@@ -61,6 +62,16 @@ namespace Controllers.UI
             _playerLevel = playerLevel;
             _equippedId = equippedId;
             _inspectedId = equippedId;
+            _hasOpened = true;
+
+            for (int i = 0; i < _tiles.Count; i++)
+            {
+                if (_tiles[i].IsBound)
+                {
+                    _tiles[i].RefreshLocalization();
+                }
+            }
+
             _scroll.gameObject.SetActive(true);
             UpdateVisibleTiles(true);
 
@@ -68,6 +79,24 @@ namespace Controllers.UI
             for (int offset = 0; offset < animatedCount; offset++)
             {
                 _tiles[(_firstIndex + offset) % _slotCount].PlayEntrance(offset);
+            }
+        }
+
+        public void RefreshLocalization()
+        {
+            for (int i = 0; i < _tiles.Count; i++)
+            {
+                BoomerangGridTileUI tile = _tiles[i];
+                if (!tile.IsBound)
+                {
+                    continue;
+                }
+
+                tile.RefreshLocalization();
+                if (_hasOpened && tile.gameObject.activeSelf)
+                {
+                    RefreshTile(tile);
+                }
             }
         }
 
@@ -177,6 +206,10 @@ namespace Controllers.UI
                 if (bindingChanged)
                 {
                     tile.Bind(data);
+                }
+                else if (refreshState)
+                {
+                    tile.RefreshLocalization();
                 }
                 if (bindingChanged || layoutChanged)
                 {

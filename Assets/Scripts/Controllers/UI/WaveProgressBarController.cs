@@ -44,6 +44,11 @@ namespace Controllers.UI
             SubscribeEvents();
         }
 
+        private void Start()
+        {
+            RefreshLevelLabel();
+        }
+
         private void Init()
         {
             _initialCountScale = countText.rectTransform.localScale;

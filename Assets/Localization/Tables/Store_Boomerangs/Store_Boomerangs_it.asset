@@ -1,0 +1,622 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Store_Boomerangs_it
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: it
+  m_SharedData: {fileID: 11400000, guid: e94f9895c1b287a4d8eaa9ba090d69ca, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 463011840
+    m_Localized: Curva a V Classica
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566272
+    m_Localized: Ogni recluta parte da qui. E pure i veterani ne tengono sempre uno
+      a portata di mano.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566273
+    m_Localized: Banana Dorata
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566274
+    m_Localized: Finalmente uno spuntino che torna indietro da solo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566275
+    m_Localized: Bastoncino di Zucchero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566276
+    m_Localized: L'unico dolcetto che Babbo Natale ti chiede di lanciare via.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566277
+    m_Localized: Arlecchino Giullare
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566278
+    m_Localized: "Il re rise quando il giullare lo lanci\xF2. Poi rise il giullare
+      quando torn\xF2 indietro."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760576
+    m_Localized: Fetta d'Anguria
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760577
+    m_Localized: "Le gare a chi sputava i semi pi\xF9 lontano erano solo l'inizio."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760578
+    m_Localized: Doppio Peperoncino
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760579
+    m_Localized: Questo bis piccante torna indietro con una bella botta.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760580
+    m_Localized: Ramo di Ciliegio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760581
+    m_Localized: Il circolo di giardinaggio ha chiesto indietro il suo ramo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760582
+    m_Localized: Kylie Tradizionale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760583
+    m_Localized: "Uno dei lanci pi\xF9 scattanti della fascia iniziale."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760584
+    m_Localized: Ciambella Glassata
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760585
+    m_Localized: Il pasticcere la chiama consegna andata e ritorno.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760586
+    m_Localized: Boomerang di Mattoncini
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760587
+    m_Localized: Progettato da qualcuno che sa fin troppo bene quanto fa male pestarne
+      uno a piedi nudi.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760588
+    m_Localized: Cyber Voxel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760589
+    m_Localized: Da qualche parte, un cabinato arcade ha appena perso qualche pixel.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760590
+    m_Localized: Origami Pastello
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760591
+    m_Localized: "Il suo primo volo di prova \xE8 passato proprio sopra la cattedra."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760592
+    m_Localized: Farfalla Morpho
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760593
+    m_Localized: Un'intera migrazione in un solo lancio.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760594
+    m_Localized: Asso da Gioco
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760595
+    m_Localized: "Ogni lancio \xE8 l'occasione buona per rigiocarti la stessa mano."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760596
+    m_Localized: Doppia Chitarra Elettrica
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760597
+    m_Localized: Picchia duro come un power chord a tutto volume.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760598
+    m_Localized: Pizza alla Diavola
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760599
+    m_Localized: "Il fattorino si sta ancora chiedendo perch\xE9 ogni ordine gli
+      torni in mano."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760600
+    m_Localized: Pinna di Squalo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760601
+    m_Localized: Il bagnino ha fatto sgomberare la piscina. Di nuovo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760602
+    m_Localized: Scarabeo Egizio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760603
+    m_Localized: "L'ultimo che lo prese in prestito lasci\xF2 un biglietto in geroglifici
+      promettendo di restituirlo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760604
+    m_Localized: "Ramo di Bamb\xF9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760605
+    m_Localized: Il panda ha chiesto il richiamo immediato per motivi strettamente
+      personali.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760606
+    m_Localized: Spirale Nebulosa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760607
+    m_Localized: "Un astronomo lo lanci\xF2 verso il cielo notturno. Per un istante,
+      le stelle girarono con lui."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760608
+    m_Localized: Equalizzatore Cyber
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760609
+    m_Localized: Lancia il beat. Riprendilo al volo sul ritornello.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760610
+    m_Localized: Delfino Planatore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760611
+    m_Localized: Ha imparato il numero in un pomeriggio. Ora pretende un pesce dopo
+      ogni presa.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760612
+    m_Localized: "Vinile R\xE9tro"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760613
+    m_Localized: Ogni lancio finisce con il DJ che rimette su sempre lo stesso disco.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760614
+    m_Localized: Artiglio Aero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760615
+    m_Localized: Il pilota collaudatore dice che vola da dio. Ora lo rivuole montato
+      sul suo aereo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760616
+    m_Localized: Croce a Quattro Lame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760617
+    m_Localized: Torna indietro prima ancora che tu finisca di dire 'la X segna il
+      punto'.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760618
+    m_Localized: Falce Uncinata
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760619
+    m_Localized: Colpisce duro e se la prende comoda sulla via del ritorno.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760620
+    m_Localized: Mantello Fantasma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760621
+    m_Localized: Il sarto giura che il camerino era vuoto.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760622
+    m_Localized: Arco Omega
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760623
+    m_Localized: "L'inventore lo chiam\xF2 Omega e and\xF2 in pensione. A pranzo
+      era gi\xE0 tornato al banco di lavoro."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760624
+    m_Localized: Onda a S Inversa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760625
+    m_Localized: "Parte come un razzo e colpisce senza piet\xE0."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760626
+    m_Localized: Forbici Pieghevoli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760627
+    m_Localized: La maestra diceva di non correre con le forbici. Nessuno ha mai
+      vietato di farle volare.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760628
+    m_Localized: Doppia Chiave Inglese
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760629
+    m_Localized: Un pezzo da novanta creato da un meccanico che fa pagare a ogni
+      ammaccatura.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760630
+    m_Localized: Tentacolo di Polpo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760631
+    m_Localized: Da qualche parte, un polpo sta ancora contando fino a sette.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760632
+    m_Localized: Pietra Tribale Scolpita
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760633
+    m_Localized: Pesta come un sasso che ti avevano detto di posare subito.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760634
+    m_Localized: Ala Piumata Tribale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760635
+    m_Localized: Il vento l'ha sfidata a una gara. Ora il vento chiede la rivincita.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760636
+    m_Localized: Lama Circolare
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760637
+    m_Localized: "Il falegname ce l'ha prestata per il weekend. La sua cucina \xE8
+      ancora a met\xE0."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760638
+    m_Localized: Doppia Katana Samurai
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760639
+    m_Localized: Il maestro ha passato una vita a perfezionare il lancio. L'apprendista
+      sta ancora provando a prenderla al volo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760640
+    m_Localized: Doppia Zanna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760641
+    m_Localized: Il mammut vorrebbe dire due paroline sul contratto di prestito.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760642
+    m_Localized: Timone Pirata
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760643
+    m_Localized: "Il capitano lo lanci\xF2 una volta sola. La ciurma naviga ancora
+      in tondo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954880
+    m_Localized: Chele di Granchio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954881
+    m_Localized: Il granchio lo chiama un pizzicotto. I missili non sono affatto
+      d'accordo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954882
+    m_Localized: Padella in Ghisa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954883
+    m_Localized: "La colazione \xE8 servita con contorno di bernoccoli."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954884
+    m_Localized: Ala Stealth Sfaccettata
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954885
+    m_Localized: La squadra dell'hangar l'ha persa durante un test stealth. La direzione
+      l'ha promosso a pieni voti.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954886
+    m_Localized: Anello Volante Halo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954887
+    m_Localized: "\xC8 passato cos\xEC veloce che negli highlight si sente solo il
+      pubblico fare 'Whoa!'"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954888
+    m_Localized: Falce di Luna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954889
+    m_Localized: "Un astronomo giura che ieri sera la luna era pi\xF9 piena."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954890
+    m_Localized: Ascia Vichinga
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954891
+    m_Localized: La ciurma ha sentito la botta dall'altra parte del fiordo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954892
+    m_Localized: Spada del Cavaliere
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954893
+    m_Localized: Il fabbro di corte la chiama una spada con due punte che litigano
+      tra loro.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954894
+    m_Localized: Neon Cyberpunk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954895
+    m_Localized: "Torna cos\xEC veloce da beccarsi due autovelox sulla stessa strada."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954896
+    m_Localized: Chitarra Flying-V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954897
+    m_Localized: "Il tecnico urla 'Gi\xF9 la testa!' prima di ogni bis."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954898
+    m_Localized: Ancora Pirata
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954899
+    m_Localized: "Il capitano la gett\xF2 fuoribordo. Da allora la nave non sta pi\xF9
+      ferma un secondo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954900
+    m_Localized: Ferro di Cavallo Far West
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954901
+    m_Localized: Gli stallieri hanno smesso di scommetterci contro.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954902
+    m_Localized: Osso Tossico Zombie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954903
+    m_Localized: Il cane l'ha sotterrato tre volte. Continua a dissotterrarsi da
+      solo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954904
+    m_Localized: Kunai Shuriken Ninja
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954905
+    m_Localized: "Torna cos\xEC rapido che la vera impresa \xE8 riprenderlo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954906
+    m_Localized: Ingranaggio Steampunk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954907
+    m_Localized: Mena forte per essere nato da quattro viti avanzate.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954908
+    m_Localized: Serpente di Giada Azteco
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954909
+    m_Localized: Ogni tramonto, il custode del tempio lascia una finestra aperta
+      per il suo ritorno.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954910
+    m_Localized: Propulsore Spaziale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954911
+    m_Localized: "Il controllo missione fa appena in tempo a esultare che \xE8 gi\xE0
+      tornato sulla rampa di lancio."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954912
+    m_Localized: Gargoyle d'Ossidiana
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954913
+    m_Localized: La cattedrale ha un cornicione sospettosamente vuoto.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954914
+    m_Localized: Mini Disco Volante (UFO)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954915
+    m_Localized: Andata fulminea, colpi leggeri. Gli alieni erano qui solo per fare
+      i turisti.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954916
+    m_Localized: "Poligono Arcade R\xE9tro"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954917
+    m_Localized: "Un ragazzino giura che \xE8 schizzato fuori dallo schermo appena
+      ha battuto il livello 99."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954918
+    m_Localized: Rana Freccia Velenosa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954919
+    m_Localized: Ora il terrario ha un coperchio con due lucchetti.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954920
+    m_Localized: Ira Celeste
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954921
+    m_Localized: Un ritorno fulmineo garantisce un'orbita decisamente breve.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954922
+    m_Localized: Cristallo di Ametista
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954923
+    m_Localized: "Il negozio di souvenir lo vendeva come fermacarte. La scrivania
+      \xE8 durata una settimana."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954924
+    m_Localized: Rosa dei Venti d'Ottone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954925
+    m_Localized: L'ago sembra puntare sempre dritto verso la tua mano.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954926
+    m_Localized: Spina Cyber Bionica
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954927
+    m_Localized: Il robot ha tirato fuori la spina dorsale una sola volta. Poi qualcuno
+      gliel'ha presa in prestito.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954928
+    m_Localized: Batarang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954929
+    m_Localized: Tira certe sberle niente male per essere saltato fuori da una soffitta.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954930
+    m_Localized: Roccia Magmatica
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954931
+    m_Localized: Il vulcano rivuole indietro il suo sasso preferito.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954932
+    m_Localized: Scheggia Glaciale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954933
+    m_Localized: Qualcuno l'ha staccata da un ghiacciaio e ci ha scritto sopra 'avanzi'.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954934
+    m_Localized: Anello Fuoco e Ghiaccio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954935
+    m_Localized: "La litigata sul termostato ci \xE8 decisamente sfuggita di mano."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954936
+    m_Localized: Chakram Dorato
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954937
+    m_Localized: "Torna indietro cos\xEC in fretta che regalarlo a qualcuno \xE8
+      un'impresa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954938
+    m_Localized: Ala di Drago Mitica
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954939
+    m_Localized: "Per cent'anni nessuno ha osato lanciarla. Poi il drago si \xE8
+      svegliato."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954940
+    m_Localized: Pungiglione del Deserto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954941
+    m_Localized: Le guide del deserto controllano sempre dentro gli stivali quando
+      atterra questo coso.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954942
+    m_Localized: Scudo Stellare dell'Eroe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954943
+    m_Localized: Torna troppo alla svelta per finire mai negli oggetti smarriti.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954944
+    m_Localized: Martello della Tempesta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954945
+    m_Localized: "Picchia cos\xEC forte che persino il tuono arriva in ritardo."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

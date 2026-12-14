@@ -15,8 +15,38 @@ MonoBehaviour:
   m_GroupName: Localization-Locales
   m_GUID: 34bbc3e2f28c4e8479b290b2a74a9f62
   m_SerializeEntries:
+  - m_GUID: 0ebfb156cfb64744fb65d9cad0104761
+    m_Address: Russian
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 295bc977b318b4140a502f2b0359bbb8
+    m_Address: Spanish
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 35098dece4132d24ebabb2dd2c7cec43
     m_Address: French
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 378094641f0f824449d11e52e6634a3f
+    m_Address: Italian
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 86e0e21341219134b8c314ff1a30b311
+    m_Address: German
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 99adfb239fe04bb46986ec9e6b545f9e
+    m_Address: Japanese
     m_ReadOnly: 1
     m_SerializedLabels:
     - Locale

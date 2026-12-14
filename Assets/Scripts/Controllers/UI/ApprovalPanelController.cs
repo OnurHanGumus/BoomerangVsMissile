@@ -5,6 +5,7 @@ using Signals;
 using TMPro;
 using UnityEngine;
 using UnityEngine.Events;
+using UnityEngine.Localization;
 using UnityEngine.UI;
 
 namespace Controllers.UI
@@ -39,6 +40,7 @@ namespace Controllers.UI
         #region Private Variables
         private UnityAction _onConfirmCallback;
         private UnityAction _onCancelCallback;
+        private LocalizationSignals _localizationSignals;
         private bool _isOpen;
         #endregion
 
@@ -48,6 +50,11 @@ namespace Controllers.UI
         {
             Init();
             SubscribeEvents();
+        }
+
+        private void Start()
+        {
+            ResetLocalizedDefaults();
         }
 
         private void Init()
@@ -83,6 +90,9 @@ namespace Controllers.UI
                 CoreGameSignals.Instance.onLevelFailed += OnForceClose;
                 CoreGameSignals.Instance.onLevelSuccessful += OnForceClose;
             }
+
+            _localizationSignals = LocalizationSignals.Instance;
+            _localizationSignals.onLocaleChanged += OnLocaleChanged;
         }
 
         private void UnsubscribeEvents()
@@ -97,6 +107,23 @@ namespace Controllers.UI
                 CoreGameSignals.Instance.onLevelFailed -= OnForceClose;
                 CoreGameSignals.Instance.onLevelSuccessful -= OnForceClose;
             }
+
+            _localizationSignals.onLocaleChanged -= OnLocaleChanged;
+        }
+
+        private void OnLocaleChanged(Locale locale)
+        {
+            if (!_isOpen)
+            {
+                ResetLocalizedDefaults();
+            }
+        }
+
+        private void ResetLocalizedDefaults()
+        {
+            messageText.text = L10n.UI("common.are_you_sure");
+            yesButtonText.text = L10n.UI("common.yes");
+            noButtonText.text = L10n.UI("common.no");
         }
 
         private void OnDestroy()
@@ -153,6 +180,7 @@ namespace Controllers.UI
 
             AudioSignals.Instance.onPlaySound(AudioSoundEnums.Click);
             UISignals.Instance.onClosePanel?.Invoke(UIPanels.ApprovalPanel);
+            ResetLocalizedDefaults();
             confirmAction?.Invoke();
         }
 
@@ -170,6 +198,7 @@ namespace Controllers.UI
 
             AudioSignals.Instance.onPlaySound(AudioSoundEnums.Click);
             UISignals.Instance.onClosePanel?.Invoke(UIPanels.ApprovalPanel);
+            ResetLocalizedDefaults();
             cancelAction?.Invoke();
         }
 
@@ -184,6 +213,7 @@ namespace Controllers.UI
             _onConfirmCallback = null;
             _onCancelCallback = null;
             UISignals.Instance.onClosePanel?.Invoke(UIPanels.ApprovalPanel);
+            ResetLocalizedDefaults();
         }
     }
 }

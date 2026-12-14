@@ -1,0 +1,634 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Store_Boomerangs_de
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: de
+  m_SharedData: {fileID: 11400000, guid: e94f9895c1b287a4d8eaa9ba090d69ca, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 463011840
+    m_Localized: Klassische V-Kurve
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566272
+    m_Localized: "Hier f\xE4ngt jeder Neuling an. Und selbst Profis haben immer einen
+      griffbereit."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566273
+    m_Localized: Goldene Banane
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566274
+    m_Localized: "Endlich mal ein Snack, der von selbst zur\xFCckkommt."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566275
+    m_Localized: Zuckerstange
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566276
+    m_Localized: Die einzige Zuckerstange, die dir der Weihnachtsmann zum Werfen
+      gibt.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566277
+    m_Localized: Hofnarr-Harlekin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566278
+    m_Localized: "Der K\xF6nig lachte, als der Narr ihn warf. Der Narr lachte, als
+      er zur\xFCckkam."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760576
+    m_Localized: Melonenscheibe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760577
+    m_Localized: "Kernweitspucken war erst das Aufw\xE4rmprogramm."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760578
+    m_Localized: Doppel-Chili
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760579
+    m_Localized: "Diese doppelte Sch\xE4rfe brennt gleich zweimal \u2013 beim Hin-
+      und R\xFCckflug."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760580
+    m_Localized: "Kirschbl\xFCtenzweig"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760581
+    m_Localized: "Der Kleingartenverein h\xE4tte ihn gern unversehrt zur\xFCck."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760582
+    m_Localized: Ur-Kylie-Bumerang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760583
+    m_Localized: "Einer der flinksten W\xFCrfe in der Einstiegsklasse."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760584
+    m_Localized: Streusel-Donut
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760585
+    m_Localized: "Der B\xE4cker nennt die R\xFCckkehr eine Express-Runde durch die
+      Auslage."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760586
+    m_Localized: Klemmbaustein-Bumerang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760587
+    m_Localized: "Entworfen von jemandem, der genau wei\xDF, wie sehr ein Tritt darauf
+      schmerzt."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760588
+    m_Localized: Voxel-Cyber
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760589
+    m_Localized: Irgendwo vermisst gerade ein Arcade-Automat ein paar Pixel.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760590
+    m_Localized: Pastell-Origami
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760591
+    m_Localized: Sein erster Testflug ging haarscharf am Lehrerpult vorbei.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760592
+    m_Localized: Morpho-Falter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760593
+    m_Localized: Ein ganzer Schmetterlingsflug in einem einzigen Wurf.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760594
+    m_Localized: Karten-Ass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760595
+    m_Localized: Mit jedem Wurf spielst du dasselbe Blatt einfach noch mal.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760596
+    m_Localized: Doppel-E-Gitarre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760597
+    m_Localized: "Knallt rein wie ein richtig unversch\xE4mter Powerchord."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760598
+    m_Localized: Salami-Pizza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760599
+    m_Localized: "Der Lieferdienst r\xE4tselt bis heute, warum jede Bestellung wieder
+      zur\xFCckfliegt."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760600
+    m_Localized: Haiflosse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760601
+    m_Localized: "Der Bademeister hat schon wieder das Becken ger\xE4umt."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760602
+    m_Localized: "\xC4gyptischer Skarab\xE4us"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760603
+    m_Localized: "Wer ihn sich zuletzt geliehen hat, hinterlie\xDF per Hieroglyphe
+      das Versprechen, ihn zur\xFCckzubringen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760604
+    m_Localized: Bambuszweig
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760605
+    m_Localized: "Der Panda hat aus v\xF6llig anderen Gr\xFCnden einen R\xFCckruf
+      beantragt."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760606
+    m_Localized: Kosmos-Nebelspirale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760607
+    m_Localized: "Ein Astronom warf sie in den Nachthimmel \u2013 und f\xFCr einen
+      Moment drehten sich die Sterne mit."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760608
+    m_Localized: Cyber-Equalizer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760609
+    m_Localized: "Drop den Beat \u2013 und fang ihn beim Zur\xFCckkommen wieder auf."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760610
+    m_Localized: Delfin-Gleiter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760611
+    m_Localized: Hat den Trick an einem Nachmittag gelernt. Jetzt erwartet er nach
+      jedem Fang einen Fisch.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760612
+    m_Localized: Retro-Schallplatte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760613
+    m_Localized: Jeder Wurf endet damit, dass der DJ dieselbe Platte wieder auflegt.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760614
+    m_Localized: Aero-Kralle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760615
+    m_Localized: "Der Testpilot schw\xE4rmt von den Flugeigenschaften \u2013 und
+      will sie jetzt wieder an seinem Jet."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760616
+    m_Localized: Vierblatt-X-Kreuz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760617
+    m_Localized: "Schneller zur\xFCck, als du \u201AX markiert die Stelle\u2018 sagen
+      kannst."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760618
+    m_Localized: Asymmetrische Sense
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760619
+    m_Localized: "Schl\xE4gt hart ein und l\xE4sst sich beim R\xFCckflug sch\xF6n
+      Zeit."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760620
+    m_Localized: Phantom-Umhang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760621
+    m_Localized: "Der Schneider schw\xF6rt Stein und Bein, die Umkleide sei leer
+      gewesen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760622
+    m_Localized: Tiefer U-Bogen / Omega
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760623
+    m_Localized: "Der Erfinder nannte ihn Omega und ging in Rente. Zum Mittag sa\xDF
+      er schon wieder an der Werkbank."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760624
+    m_Localized: S-Wellen-Kurve
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760625
+    m_Localized: Flutscht blitzschnell aus der Hand und teilt ordentlich aus.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760626
+    m_Localized: Klappschere
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760627
+    m_Localized: "Mit einer Schere darf man nicht rennen, hie\xDF es. Vom Werfen
+      hat niemand was gesagt."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760628
+    m_Localized: "Doppel-Schraubenschl\xFCssel"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760629
+    m_Localized: Ein echtes Schwergewicht vom Mechaniker, der pro Beule abrechnet.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760630
+    m_Localized: Oktopus-Tentakel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760631
+    m_Localized: "Irgendwo z\xE4hlt ein Tintenfisch immer noch bis sieben."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760632
+    m_Localized: Stammes-Steinrelief
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760633
+    m_Localized: "Trifft wie ein Brocken, bei dem jemand \u201ALeg den sofort wieder
+      hin!\u2018 gerufen hat."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760634
+    m_Localized: Stammes-Federschwinge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760635
+    m_Localized: "Der Wind hat sie zum Wettrennen gefordert \u2013 und will jetzt
+      eine Revanche."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760636
+    m_Localized: "Kreiss\xE4geblatt"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760637
+    m_Localized: "Der Schreiner hat es uns \xFCbers Wochenende geliehen. Seine K\xFCche
+      ist immer noch halb fertig."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760638
+    m_Localized: Samurai-Zwillingskatana
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760639
+    m_Localized: "Der Meister feilte sein Leben lang am Wurf. Sein Sch\xFCler \xFCbt
+      immer noch das Fangen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760640
+    m_Localized: "Doppel-Sto\xDFzahn"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760641
+    m_Localized: "Das Mammut h\xE4tte da noch ein W\xF6rtchen zum Leihvertrag zu
+      sagen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760642
+    m_Localized: Piraten-Steuerrad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760643
+    m_Localized: "Der K\xE4pt\u2019n hat es einmal geworfen. Die Crew segelt immer
+      noch im Kreis."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954880
+    m_Localized: Krabbenscheren
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954881
+    m_Localized: Die Krabbe nennt es einen kleinen Zwicker. Die Raketen sehen das
+      anders.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954882
+    m_Localized: Gusseiserne Bratpfanne
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954883
+    m_Localized: "Fr\xFChst\xFCck ist fertig \u2013 mit einer Extraportion Dellen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954884
+    m_Localized: Tarnkappen-Schwinge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954885
+    m_Localized: Die Hangar-Crew hat sie beim Tarnflug-Test verloren. Das Management
+      verbuchte es als vollen Erfolg.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954886
+    m_Localized: Halo-Flugring / Aerobie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954887
+    m_Localized: "Flog so rasant vorbei, dass die komplette Zeitlupe nur aus einem
+      kollektiven \u201AWhoa!\u2018 besteht."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954888
+    m_Localized: Mondsichel-Bogen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954889
+    m_Localized: "Ein Astronom schw\xF6rt, gestern sei der Mond noch voller gewesen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954890
+    m_Localized: Wikinger-Streitaxt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954891
+    m_Localized: "Die Mannschaft h\xF6rte den Einschlag bis auf die andere Seite
+      des Fjords."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954892
+    m_Localized: Ritterschwert-Bumerang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954893
+    m_Localized: Der Hofschmied nennt es ein Schwert, bei dem sich beide Enden streiten.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954894
+    m_Localized: Cyberpunk-Neon-Bumerang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954895
+    m_Localized: "Kommt so schnell zur\xFCck, dass er in derselben Stra\xDFe zweimal
+      geblitzt wird."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954896
+    m_Localized: Flying-V-E-Gitarre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954897
+    m_Localized: "Vor jeder Zugabe br\xFCllt der Roadie erst mal \u201AKopf einziehen!\u2018."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954898
+    m_Localized: Piratenanker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954899
+    m_Localized: "Der K\xE4pt\u2019n warf ihn \xFCber Bord. Seitdem blieb das Schiff
+      kein einziges Mal mehr liegen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954900
+    m_Localized: Wildwest-Hufeisen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954901
+    m_Localized: Die Stallburschen wetten inzwischen nicht mehr dagegen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954902
+    m_Localized: Giftiger Zombieknochen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954903
+    m_Localized: Der Hund hat ihn schon dreimal vergraben. Er buddelt sich einfach
+      selbst wieder aus.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954904
+    m_Localized: Ninja-Kunai-Shuriken
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954905
+    m_Localized: "Kommt so rasend schnell zur\xFCck, dass das Fangen die eigentliche
+      Kunst ist."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954906
+    m_Localized: Steampunk-Zahnradkolben
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954907
+    m_Localized: "Teilt ordentlich aus f\xFCr ein Teil, das aus Restschrauben zusammengeschraubt
+      wurde."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954908
+    m_Localized: Azteken-Jadeschlange
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954909
+    m_Localized: "Bei Sonnenuntergang l\xE4sst der Tempelw\xE4chter immer ein Fenster
+      f\xFCr ihre R\xFCckkehr offen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954910
+    m_Localized: Sci-Fi-Raketentriebwerk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954911
+    m_Localized: Die Bodenkontrolle kommt kaum zum Jubeln, da steht es schon wieder
+      auf der Startrampe.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954912
+    m_Localized: Obsidian-Gargoyle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954913
+    m_Localized: "An der Kathedrale klafft seit Kurzem ein verd\xE4chtig leerer Sims."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954914
+    m_Localized: Mini-UFO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954915
+    m_Localized: Flinker Hinflug, sanfter Treffer. Die Aliens sind nur auf Sightseeing
+      hier.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954916
+    m_Localized: Retro-Arcade-Polygon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954917
+    m_Localized: "Ein Zocker schw\xF6rt, es sei beim Knacken von Level 99 direkt
+      aus dem Bildschirm geflogen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954918
+    m_Localized: Pfeilgiftfrosch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954919
+    m_Localized: "Das Terrarium hat jetzt einen Deckel mit zwei Vorh\xE4ngeschl\xF6ssern."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954920
+    m_Localized: Himmlischer Zorn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954921
+    m_Localized: "Ein blitzschneller R\xFCckflug sorgt f\xFCr eine erstaunlich kurze
+      Umlaufbahn."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954922
+    m_Localized: Amethyst-Kristall
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954923
+    m_Localized: Im Souvenirshop wurde er als Briefbeschwerer verkauft. Der Schreibtisch
+      hielt eine Woche durch.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954924
+    m_Localized: Messing-Kompassrose
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954925
+    m_Localized: Die Nadel zeigt irgendwie immer wieder genau auf deine Hand.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954926
+    m_Localized: "Bionische Cyber-Wirbels\xE4ule"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954927
+    m_Localized: "Der Roboter bewies genau einmal R\xFCckgrat \u2013 dann hat sich
+      jemand seine Wirbels\xE4ule ausgeliehen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954928
+    m_Localized: Batarang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954929
+    m_Localized: "Hat ordentlich Wumms f\xFCr ein Fundst\xFCck vom Dachboden."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954930
+    m_Localized: Vulkan-Magmabrocken
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954931
+    m_Localized: "Der Vulkan h\xE4tte seinen Lieblingsstein gern wieder."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954932
+    m_Localized: Gletscher-Eissplitter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954933
+    m_Localized: "Jemand hat ihn vom Gletscher abgeschlagen und als \u201AReste f\xFCr
+      sp\xE4ter\u2018 beschriftet."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954934
+    m_Localized: Feuer-und-Eis-Ring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954935
+    m_Localized: "Der Streit ums Thermostat ist endg\xFCltig aus dem Ruder gelaufen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954936
+    m_Localized: Goldenes Chakram
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954937
+    m_Localized: "Kommt so schnell zur\xFCck, dass man es selbst mit gutem Willen
+      kaum verschenken kann."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954938
+    m_Localized: "Mythischer Drachenfl\xFCgel"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954939
+    m_Localized: Hundert Jahre lang wagte niemand, ihn zu werfen. Dann wachte der
+      Drache auf.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954940
+    m_Localized: "W\xFCstenskorpion-Stachel"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954941
+    m_Localized: "W\xFCstenf\xFChrer klopfen nach der Landung grunds\xE4tzlich zuerst
+      ihre Stiefel aus."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954942
+    m_Localized: Sternenschild des Helden
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954943
+    m_Localized: "Kehrt viel zu schnell zur\xFCck, um je im Fundb\xFCro zu landen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954944
+    m_Localized: Sturmhammer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954945
+    m_Localized: "Schl\xE4gt so hart ein, dass selbst der Donner zu sp\xE4t kommt."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

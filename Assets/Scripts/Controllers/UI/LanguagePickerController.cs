@@ -14,14 +14,18 @@ namespace Controllers.UI
         private readonly struct OptionRow
         {
             public readonly string LocaleCode;
+            public readonly Locale Locale;
             public readonly Button Button;
             public readonly Image Background;
+            public readonly TextMeshProUGUI Label;
 
-            public OptionRow(string localeCode, Button button, Image background)
+            public OptionRow(string localeCode, Locale locale, Button button, Image background, TextMeshProUGUI label)
             {
                 LocaleCode = localeCode;
+                Locale = locale;
                 Button = button;
                 Background = background;
+                Label = label;
             }
         }
 
@@ -80,6 +84,7 @@ namespace Controllers.UI
         public void Open()
         {
             BuildRowsIfNeeded();
+            RefreshRowFonts();
             RefreshSelectionHighlight(_localizationSignals.onGetCurrentLocale().Identifier.Code);
             popupRoot.SetActive(true);
             LayoutRebuilder.ForceRebuildLayoutImmediate(listContainer);
@@ -111,11 +116,20 @@ namespace Controllers.UI
                 Image background = rowObj.GetComponentInChildren<Image>();
                 TextMeshProUGUI label = rowObj.GetComponentInChildren<TextMeshProUGUI>();
                 label.text = L10n.GetLocaleNativeName(locale);
+                label.font = L10n.GetFontForLocale(locale);
 
                 ButtonClickHaptics.Bind(button);
                 button.onClick.AddListener(() => OnLanguageOptionClicked(localeCode));
 
-                _rows.Add(new OptionRow(localeCode, button, background));
+                _rows.Add(new OptionRow(localeCode, locale, button, background, label));
+            }
+        }
+
+        private void RefreshRowFonts()
+        {
+            for (int i = 0; i < _rows.Count; i++)
+            {
+                _rows[i].Label.font = L10n.GetFontForLocale(_rows[i].Locale);
             }
         }
 

@@ -1,0 +1,175 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: WeeklyTasks_it
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: it
+  m_SharedData: {fileID: 11400000, guid: 64c983b4dba62a545b1d94e935ad68b0, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2372206562759934041
+  m_TableData:
+  - m_Id: 370737152
+    m_Localized: Completa {0} obiettivi
+    m_Metadata:
+      m_Items:
+      - rid: 2372206562759934041
+  - m_Id: 404291584
+    m_Localized: Accedi al gioco per {0} giorni
+    m_Metadata:
+      m_Items:
+      - rid: 2372206562759934041
+  - m_Id: 404291585
+    m_Localized: Completa {0} livelli
+    m_Metadata:
+      m_Items:
+      - rid: 2372206562759934041
+  - m_Id: 404291586
+    m_Localized: Vinci {0} livelli di fila
+    m_Metadata:
+      m_Items:
+      - rid: 2372206562759934041
+  - m_Id: 404291587
+    m_Localized: Gira la Ruota della Fortuna {0} volte
+    m_Metadata:
+      m_Items:
+      - rid: 2372206562759934041
+  - m_Id: 404291588
+    m_Localized: Distruggi {0} missili
+    m_Metadata:
+      m_Items:
+      - rid: 2372206562759934041
+  - m_Id: 404291589
+    m_Localized: Fai esplodere {0} {1}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206562759934041
+  - m_Id: 404291590
+    m_Localized: Spacca {0} corazze dei missili
+    m_Metadata:
+      m_Items:
+      - rid: 2372206562759934041
+  - m_Id: 404291591
+    m_Localized: Raccogli {0} potenziamenti dai missili premio
+    m_Metadata:
+      m_Items:
+      - rid: 2372206562759934041
+  - m_Id: 404291592
+    m_Localized: Ottieni la combo "{1}" {0} volte
+    m_Metadata:
+      m_Items:
+      - rid: 2372206562759934041
+  - m_Id: 404291593
+    m_Localized: Completa {0} livelli senza Richiamo d'Emergenza
+    m_Metadata:
+      m_Items:
+      - rid: 2372206562759934041
+  - m_Id: 404291594
+    m_Localized: Supera {0} livelli con "{1}"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206562759934041
+  - m_Id: 404291595
+    m_Localized: Supera livelli usando {0} boomerang diversi
+    m_Metadata:
+      m_Items:
+      - rid: 2372206562759934041
+  - m_Id: 404291596
+    m_Localized: missili standard
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291597
+    m_Localized: mini missili veloci
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291598
+    m_Localized: missili esplosivi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291599
+    m_Localized: missili corazzati
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291600
+    m_Localized: missili a grappolo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291601
+    m_Localized: mini missili a grappolo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291602
+    m_Localized: missili corazzati pesanti Mk.II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291603
+    m_Localized: missili a grappolo Mk.II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291604
+    m_Localized: missili corazzati Mk.III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291605
+    m_Localized: missili corazzati Juggernaut
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291606
+    m_Localized: missili a zigzag
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291607
+    m_Localized: missili balistici Mk.II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291608
+    m_Localized: missili balistici Mk.III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291609
+    m_Localized: missili balistici Apex
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291610
+    m_Localized: missili con scudo Aegis
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291611
+    m_Localized: missili Aegis Mk.II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291612
+    m_Localized: missili rifornimento premio
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2372206562759934041
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 
+        m_SharedEntries:
+        - id: 370737152
+        - id: 404291584
+        - id: 404291585
+        - id: 404291586
+        - id: 404291587
+        - id: 404291588
+        - id: 404291589
+        - id: 404291590
+        - id: 404291591
+        - id: 404291592
+        - id: 404291593
+        - id: 404291594
+        - id: 404291595

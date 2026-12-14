@@ -6,6 +6,7 @@ using Managers;
 using Signals;
 using TMPro;
 using UnityEngine;
+using UnityEngine.Localization;
 using UnityEngine.UI;
 
 namespace Controllers.UI
@@ -129,6 +130,7 @@ namespace Controllers.UI
         private StatRow _sizeStat;
         private UIPanelAnimator _panelAnimator;
         private LevelSignals _levelSignals;
+        private LocalizationSignals _localizationSignals;
         private BoomerangStoreManager _store;
         private int _inspectedId;
         private int _playerLevel;
@@ -163,6 +165,11 @@ namespace Controllers.UI
             {
                 actionButton.onClick.AddListener(OnActionClicked);
             }
+
+            _store = BoomerangStoreManager.Instance;
+            _playerLevel = _store.GetCurrentPlayerLevel();
+            _inspectedId = _store.SelectedItemId;
+            RefreshInspectorTexts(animate: false);
         }
 
         #region Event Subscription
@@ -175,6 +182,8 @@ namespace Controllers.UI
             UISignals.Instance.onOpenPanel += OnOpenPanel;
             UISignals.Instance.onClosePanel += OnClosePanel;
             UISignals.Instance.onSetChangedText += OnMoneyChanged;
+            _localizationSignals = LocalizationSignals.Instance;
+            _localizationSignals.onLocaleChanged += OnLocaleChanged;
             _panelAnimator.Closed += OnCloseCompleted;
         }
 
@@ -195,6 +204,7 @@ namespace Controllers.UI
                 UISignals.Instance.onClosePanel -= OnClosePanel;
                 UISignals.Instance.onSetChangedText -= OnMoneyChanged;
             }
+            _localizationSignals.onLocaleChanged -= OnLocaleChanged;
             _panelAnimator.Closed -= OnCloseCompleted;
         }
 
@@ -327,6 +337,12 @@ namespace Controllers.UI
             InspectBoomerang(id, true);
         }
 
+        private void OnLocaleChanged(Locale locale)
+        {
+            _grid.RefreshLocalization();
+            RefreshInspectorTexts(animate: false);
+        }
+
         public void InspectBoomerang(int id, bool animate = true)
         {
             if (!_isOpen || (animate && id == _inspectedId))
@@ -341,12 +357,19 @@ namespace Controllers.UI
             }
 
             _inspectedId = id;
-            var availability = _store.GetAvailability(data, _playerLevel);
-
             if (data.Icon != null)
             {
                 _preview.Show(data.Icon, animate);
             }
+
+            RefreshInspectorTexts(animate);
+            _grid.Select(id);
+        }
+
+        private void RefreshInspectorTexts(bool animate)
+        {
+            BoomerangItemData data = _store.GetBoomerangData(_inspectedId);
+            var availability = _store.GetAvailability(data, _playerLevel);
 
             if (inspectorTitleText != null)
             {
@@ -373,7 +396,6 @@ namespace Controllers.UI
 
             UpdateStats(data, animate);
             RefreshInspectorActionButton(data, availability.IsOwned, availability.IsUnlocked);
-            _grid.Select(id);
         }
 
         private void UpdateStats(BoomerangItemData data, bool animate)

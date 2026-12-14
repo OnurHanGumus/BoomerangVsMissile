@@ -62,12 +62,14 @@ namespace Controllers.UI
         private int _priceLabelValue;
         private PriceLabel _priceLabel;
         private bool _hasPriceLabel;
+        private bool _isBound;
         #endregion
 
         #endregion
 
         public int BoomerangId => _data.Id;
         internal BoomerangItemData BoundItem => _data;
+        internal bool IsBound => _isBound;
 
         private void Awake()
         {
@@ -95,10 +97,17 @@ namespace Controllers.UI
             ResetMotion();
             ResetStateMotion();
             _hasPriceLabel = false;
+            _isBound = true;
             _data = data;
             iconImage.sprite = data.Icon;
             iconImage.preserveAspect = true;
             nameText.text = L10n.BoomerangTitle(data.Id);
+        }
+
+        internal void RefreshLocalization()
+        {
+            nameText.text = L10n.BoomerangTitle(_data.Id);
+            _hasPriceLabel = false;
         }
 
         internal void SetSelected(bool isSelected, bool animate = false)

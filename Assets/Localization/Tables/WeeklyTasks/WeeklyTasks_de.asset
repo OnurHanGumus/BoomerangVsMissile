@@ -1,0 +1,175 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: WeeklyTasks_de
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: de
+  m_SharedData: {fileID: 11400000, guid: 64c983b4dba62a545b1d94e935ad68b0, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2372206562759934035
+  m_TableData:
+  - m_Id: 370737152
+    m_Localized: "Schlie\xDFe {0} Ziele ab"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206562759934035
+  - m_Id: 404291584
+    m_Localized: Schau an {0} Tagen im Spiel vorbei
+    m_Metadata:
+      m_Items:
+      - rid: 2372206562759934035
+  - m_Id: 404291585
+    m_Localized: Schaffe {0} Level
+    m_Metadata:
+      m_Items:
+      - rid: 2372206562759934035
+  - m_Id: 404291586
+    m_Localized: Gewinne {0} Level in Folge
+    m_Metadata:
+      m_Items:
+      - rid: 2372206562759934035
+  - m_Id: 404291587
+    m_Localized: "Dreh {0}x am Gl\xFCcksrad"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206562759934035
+  - m_Id: 404291588
+    m_Localized: "Zerst\xF6re {0} Raketen"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206562759934035
+  - m_Id: 404291589
+    m_Localized: Spreng {0} {1}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206562759934035
+  - m_Id: 404291590
+    m_Localized: Knacke {0} Raketen-Panzerungen
+    m_Metadata:
+      m_Items:
+      - rid: 2372206562759934035
+  - m_Id: 404291591
+    m_Localized: Sammle {0} Beute-Raketen-Buffs
+    m_Metadata:
+      m_Items:
+      - rid: 2372206562759934035
+  - m_Id: 404291592
+    m_Localized: "Erreiche {0}x die \u201E{1}\u201C-Kombo"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206562759934035
+  - m_Id: 404291593
+    m_Localized: "Schaffe {0} Level ohne Not-R\xFCckruf"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206562759934035
+  - m_Id: 404291594
+    m_Localized: "Schaffe {0} Level mit \u201E{1}\u201C"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206562759934035
+  - m_Id: 404291595
+    m_Localized: Schaffe Level mit {0} verschiedenen Bumerangs
+    m_Metadata:
+      m_Items:
+      - rid: 2372206562759934035
+  - m_Id: 404291596
+    m_Localized: Standard-Raketen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291597
+    m_Localized: Flink-Mini-Raketen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291598
+    m_Localized: Spreng-Raketen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291599
+    m_Localized: Panzer-Raketen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291600
+    m_Localized: Splitter-Raketen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291601
+    m_Localized: Mini-Splitter-Raketen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291602
+    m_Localized: Schwerpanzer-Raketen Mk.II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291603
+    m_Localized: Splitter-Raketen Mk.II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291604
+    m_Localized: Panzer-Raketen Mk.III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291605
+    m_Localized: Koloss-Panzer-Raketen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291606
+    m_Localized: Zickzack-Raketen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291607
+    m_Localized: Ballistik-Raketen Mk.II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291608
+    m_Localized: Ballistik-Raketen Mk.III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291609
+    m_Localized: Apex-Ballistik-Raketen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291610
+    m_Localized: "\xC4gis-Schild-Raketen"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291611
+    m_Localized: "\xC4gis-Raketen Mk.II"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291612
+    m_Localized: Beute-Raketen
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2372206562759934035
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 
+        m_SharedEntries:
+        - id: 370737152
+        - id: 404291584
+        - id: 404291585
+        - id: 404291586
+        - id: 404291587
+        - id: 404291588
+        - id: 404291589
+        - id: 404291590
+        - id: 404291591
+        - id: 404291592
+        - id: 404291593
+        - id: 404291594
+        - id: 404291595

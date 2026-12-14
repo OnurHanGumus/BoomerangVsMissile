@@ -80,6 +80,14 @@ namespace Localization
                 LocalizationTables.PrimaryFontKey);
         }
 
+        public static TMP_FontAsset GetFontForLocale(Locale locale)
+        {
+            return LocalizationSettings.AssetDatabase.GetLocalizedAsset<TMP_FontAsset>(
+                LocalizationTables.UIFonts,
+                LocalizationTables.PrimaryFontKey,
+                locale);
+        }
+
         public static CultureInfo GetCurrentCulture()
         {
             return LocalizationSettings.SelectedLocale.Identifier.CultureInfo;

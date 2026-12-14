@@ -60,6 +60,13 @@ namespace Controllers.UI
             SubscribeEvents();
         }
 
+        private void Start()
+        {
+            _maxReachedLevelId = LevelSignals.Instance.onGetMaxReachedLevelId();
+            int unlockedDisplayCount = Mathf.Clamp(_maxReachedLevelId + 1, 1, totalLevels);
+            progressSubtitleText.text = L10n.UI("level_select.unlocked", unlockedDisplayCount, totalLevels);
+        }
+
         private void Init()
         {
             _totalPages = Mathf.Max(1, Mathf.CeilToInt((float)totalLevels / levelsPerPage));
