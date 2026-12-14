@@ -15,10 +15,17 @@ MonoBehaviour:
   m_GroupName: Default Local Group
   m_GUID: 034017eb5163aa648b3ccfed84ac05eb
   m_SerializeEntries:
+  - m_GUID: 25bcccc83a0c5f046ad8962676c9b16e
+    m_Address: Assets/Localization/Fonts/NotoSansTC/NotoSansTC_Dynamic SDF.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-zh-Hant
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 29aa4d3468e3e2844a67013126802ad1
     m_Address: Assets/Localization/Fonts/ChakraPetch/ChakraPetch_Dynamic SDF.asset
     m_ReadOnly: 0
-    m_SerializedLabels: []
+    m_SerializedLabels:
+    - Locale-pt
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 931f5745fa6b67b4f90d8a6794a03bcb
     m_Address: Assets/Localization/Fonts/Tektur/Tektur_Dynamic SDF.asset
@@ -29,6 +36,18 @@ MonoBehaviour:
     m_Address: Assets/Art/Orbitron/Orbitron-VariableFont_wght SDF.asset
     m_ReadOnly: 0
     m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ea4e0b2af13ae0949ac328bf7479e147
+    m_Address: Assets/Localization/Fonts/NotoSansSC/NotoSansSC_Dynamic SDF.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-zh-Hans
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f4de2b4fa590acd4d9ad76c51ac85e66
+    m_Address: Assets/Localization/Fonts/NotoSansKR/NotoSansKR_Dynamic SDF.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Locale-ko
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: fbb2507aa31f277498409034631764d7
     m_Address: Assets/Localization/Fonts/MPlus1/MPlus1_Dynamic SDF.asset

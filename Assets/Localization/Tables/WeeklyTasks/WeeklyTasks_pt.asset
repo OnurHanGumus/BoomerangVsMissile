@@ -1,0 +1,175 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: WeeklyTasks_pt
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: pt
+  m_SharedData: {fileID: 11400000, guid: 64c983b4dba62a545b1d94e935ad68b0, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2372206565517688925
+  m_TableData:
+  - m_Id: 370737152
+    m_Localized: Conclua {0} objetivos
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688925
+  - m_Id: 404291584
+    m_Localized: Entre no jogo em {0} dias
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688925
+  - m_Id: 404291585
+    m_Localized: "Conclua {0} n\xEDveis"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688925
+  - m_Id: 404291586
+    m_Localized: "Ven\xE7a {0} n\xEDveis seguidos"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688925
+  - m_Id: 404291587
+    m_Localized: Gire a Roleta da Sorte {0} vezes
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688925
+  - m_Id: 404291588
+    m_Localized: "Destrua {0} m\xEDsseis"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688925
+  - m_Id: 404291589
+    m_Localized: Exploda {0} {1}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688925
+  - m_Id: 404291590
+    m_Localized: "Quebre {0} blindagens de m\xEDsseis"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688925
+  - m_Id: 404291591
+    m_Localized: "Colete {0} b\xF4nus de M\xEDssil de Recompensa"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688925
+  - m_Id: 404291592
+    m_Localized: Alcance o combo "{1}" {0} vezes
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688925
+  - m_Id: 404291593
+    m_Localized: "Conclua {0} n\xEDveis sem Recolher"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688925
+  - m_Id: 404291594
+    m_Localized: "Passe {0} n\xEDveis com \"{1}\""
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688925
+  - m_Id: 404291595
+    m_Localized: "Passe n\xEDveis usando {0} bumerangues diferentes"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688925
+  - m_Id: 404291596
+    m_Localized: "m\xEDsseis padr\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291597
+    m_Localized: "mini m\xEDsseis velozes"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291598
+    m_Localized: "m\xEDsseis explosivos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291599
+    m_Localized: "m\xEDsseis blindados"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291600
+    m_Localized: "m\xEDsseis de fragmenta\xE7\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291601
+    m_Localized: "mini m\xEDsseis de fragmenta\xE7\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291602
+    m_Localized: "m\xEDsseis blindados pesados Mk.II"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291603
+    m_Localized: "m\xEDsseis de fragmenta\xE7\xE3o Mk.II"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291604
+    m_Localized: "m\xEDsseis blindados Mk.III"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291605
+    m_Localized: "m\xEDsseis blindados colossais"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291606
+    m_Localized: "m\xEDsseis zigue-zague"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291607
+    m_Localized: "m\xEDsseis bal\xEDsticos Mk.II"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291608
+    m_Localized: "m\xEDsseis bal\xEDsticos Mk.III"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291609
+    m_Localized: "m\xEDsseis bal\xEDsticos de elite"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291610
+    m_Localized: "m\xEDsseis com escudo \xC9gide"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291611
+    m_Localized: "m\xEDsseis \xC9gide Mk.II"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291612
+    m_Localized: "m\xEDsseis de suprimentos"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2372206565517688925
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 
+        m_SharedEntries:
+        - id: 370737152
+        - id: 404291584
+        - id: 404291585
+        - id: 404291586
+        - id: 404291587
+        - id: 404291588
+        - id: 404291589
+        - id: 404291590
+        - id: 404291591
+        - id: 404291592
+        - id: 404291593
+        - id: 404291594
+        - id: 404291595

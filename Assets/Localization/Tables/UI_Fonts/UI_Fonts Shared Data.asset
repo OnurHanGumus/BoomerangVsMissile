@@ -20,7 +20,8 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   m_Metadata:
-    m_Items: []
+    m_Items:
+    - rid: 2372206565517688916
   m_KeyGenerator:
     rid: 2372206557720477802
   references:
@@ -30,3 +31,15 @@ MonoBehaviour:
       type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
       data:
         m_CustomEpoch: 1797237718436
+    - rid: 2372206565517688916
+      type: {class: AssetTypeMetadata, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        - m_KeyId: 1629028352
+          m_TableCodes:
+          - pt
+          - ko
+          - zh-Hans
+          - zh-Hant
+        m_TypeString: TMPro.TMP_FontAsset, Unity.TextMeshPro, Version=0.0.0.0, Culture=neutral,
+          PublicKeyToken=null

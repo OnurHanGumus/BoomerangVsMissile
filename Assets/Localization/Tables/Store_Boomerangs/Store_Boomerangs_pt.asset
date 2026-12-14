@@ -1,0 +1,619 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Store_Boomerangs_pt
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: pt
+  m_SharedData: {fileID: 11400000, guid: e94f9895c1b287a4d8eaa9ba090d69ca, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 463011840
+    m_Localized: "Curva em V Cl\xE1ssica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566272
+    m_Localized: "Todo novato come\xE7a por aqui. E at\xE9 os veteranos guardam um
+      na manga."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566273
+    m_Localized: Banana Dourada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566274
+    m_Localized: "Finalmente, um lanchinho que volta pra sua m\xE3o."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566275
+    m_Localized: Bengala Doce
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566276
+    m_Localized: "O \xFAnico doce natalino que o Papai Noel faz quest\xE3o que voc\xEA
+      jogue longe."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566277
+    m_Localized: Bobo da Corte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566278
+    m_Localized: "O rei riu quando o bobo jogou. Quem riu por \xFAltimo foi o bobo
+      quando voltou."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760576
+    m_Localized: Fatia de Melancia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760577
+    m_Localized: "Guerra de caro\xE7o era s\xF3 o aquecimento."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760578
+    m_Localized: Pimenta em Dobro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760579
+    m_Localized: "Dose dupla bem ardida, e ainda volta com press\xE3o!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760580
+    m_Localized: Galho de Cerejeira
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760581
+    m_Localized: "O pessoal da jardinagem j\xE1 pediu pra devolver."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760582
+    m_Localized: Kylie Tradicional
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760583
+    m_Localized: "Um dos arremessos mais \xE1geis da linha inicial."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760584
+    m_Localized: Rosquinha Rosa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760585
+    m_Localized: "O padeiro diz que ela s\xF3 foi dar uma voltinha, e sempre volta
+      quentinha."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760586
+    m_Localized: Bloco de Montar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760587
+    m_Localized: Projetado por quem sabe exatamente a dor de pisar numa pecinha dessas.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760588
+    m_Localized: Cyber Voxel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760589
+    m_Localized: "Em algum lugar, um fliperama est\xE1 sentindo falta de uns pixels."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760590
+    m_Localized: Origami Pastel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760591
+    m_Localized: O primeiro voo de teste passou raspando na mesa da professora.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760592
+    m_Localized: Borboleta Morpho
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760593
+    m_Localized: "Uma migra\xE7\xE3o inteira em um s\xF3 lan\xE7amento."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760594
+    m_Localized: "\xC1s do Baralho"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760595
+    m_Localized: "Cada jogada \xE9 a chance de apostar o mesmo trunfo duas vezes."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760596
+    m_Localized: Guitarra Dupla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760597
+    m_Localized: Bate mais pesado que solo de guitarra no talo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760598
+    m_Localized: Pizza de Pepperoni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760599
+    m_Localized: "O entregador at\xE9 hoje tenta entender por que todo pedido volta
+      pra cozinha."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760600
+    m_Localized: "Barbatana de Tubar\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760601
+    m_Localized: O salva-vidas mandou todo mundo sair da piscina. De novo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760602
+    m_Localized: "Escaravelho Eg\xEDpcio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760603
+    m_Localized: "O \xFAltimo que pegou emprestado deixou um bilhete em hier\xF3glifos
+      jurando que ia devolver."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760604
+    m_Localized: Ramo de Bambu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760605
+    m_Localized: O panda pediu recolhimento imediato por motivos nada suspeitos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760606
+    m_Localized: Espiral Nebulosa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760607
+    m_Localized: "Um astr\xF4nomo lan\xE7ou pro c\xE9u noturno. Por um instante,
+      at\xE9 as estrelas giraram junto."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760608
+    m_Localized: Equalizador Cyber
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760609
+    m_Localized: "Solta o batid\xE3o e pega no retorno!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760610
+    m_Localized: Golfinho Planador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760611
+    m_Localized: Aprendeu o truque numa tarde. Agora cobra um peixinho a cada pegada.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760612
+    m_Localized: "Disco de Vinil Retr\xF4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760613
+    m_Localized: "Todo lan\xE7amento termina com o DJ botando o mesmo som pra tocar
+      de novo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760614
+    m_Localized: "Garra A\xE9rea"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760615
+    m_Localized: "O piloto de testes garantiu que voa liso. Agora quer a pe\xE7a
+      de volta no avi\xE3o."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760616
+    m_Localized: "Cruz-X Qu\xE1drupla"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760617
+    m_Localized: "Volta t\xE3o r\xE1pido que mal d\xE1 tempo de falar 'o X marca
+      o local'."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760618
+    m_Localized: "Foice Assim\xE9trica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760619
+    m_Localized: Chega rasgando e volta sem nenhuma pressa.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760620
+    m_Localized: Manto Fantasma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760621
+    m_Localized: "O alfaiate jura de p\xE9 junto que o provador estava vazio."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760622
+    m_Localized: "Arco \xD4mega"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760623
+    m_Localized: "O inventor batizou de \xD4mega e se aposentou. Na hora do almo\xE7o
+      j\xE1 estava na bancada de novo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760624
+    m_Localized: Onda-S Reversa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760625
+    m_Localized: "Sai da m\xE3o feito raio e acerta com for\xE7a total."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760626
+    m_Localized: "Tesoura Dobr\xE1vel"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760627
+    m_Localized: "Mandaram n\xE3o correr com tesoura na m\xE3o. Ningu\xE9m falou
+      nada sobre arremessar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760628
+    m_Localized: Chave Inglesa Dupla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760629
+    m_Localized: "Pancada pesada direto da oficina, e o mec\xE2nico cobra por amassado."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760630
+    m_Localized: "Tent\xE1culo de Polvo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760631
+    m_Localized: "Em algum lugar do oceano, tem um polvo ainda contando at\xE9 sete."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760632
+    m_Localized: Pedra Tribal Entalhada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760633
+    m_Localized: "Bate pesado igual pedra que mandaram voc\xEA largar no ch\xE3o."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760634
+    m_Localized: Asa de Pena Tribal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760635
+    m_Localized: O vento apostou corrida com ela. Agora o vento quer revanche.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760636
+    m_Localized: "L\xE2mina de Serra"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760637
+    m_Localized: "O marceneiro emprestou s\xF3 pro fim de semana. A cozinha dele
+      t\xE1 parada at\xE9 hoje."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760638
+    m_Localized: "Katanas G\xEAmeas"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760639
+    m_Localized: "O mestre levou uma vida pra dominar o arremesso. O aprendiz ainda
+      t\xE1 treinando como pegar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760640
+    m_Localized: Presas de Mamute
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760641
+    m_Localized: "O mamute queria bater um papinho sobre os termos do empr\xE9stimo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760642
+    m_Localized: "Tim\xE3o Pirata"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760643
+    m_Localized: "O capit\xE3o lan\xE7ou uma vez s\xF3. A tripula\xE7\xE3o t\xE1
+      rodando em c\xEDrculos at\xE9 agora."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954880
+    m_Localized: Garras de Caranguejo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954881
+    m_Localized: "Pro siri \xE9 s\xF3 um belisc\xE3ozinho. Os m\xEDsseis t\xEAm outra
+      opini\xE3o."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954882
+    m_Localized: Frigideira de Ferro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954883
+    m_Localized: "Caf\xE9 da manh\xE3 caprichado com acompanhamento de amassados."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954884
+    m_Localized: Asa Furtiva
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954885
+    m_Localized: A equipe perdeu de vista no teste furtivo. A chefia aprovou na hora.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954886
+    m_Localized: Anel Voador Halo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954887
+    m_Localized: "Passou t\xE3o r\xE1pido que os melhores momentos s\xE3o s\xF3 a
+      plateia gritando 'Eita!'."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954888
+    m_Localized: Lua Crescente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954889
+    m_Localized: "Um astr\xF4nomo jura que ontem a lua estava mais cheia."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954890
+    m_Localized: Machado Viking
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954891
+    m_Localized: Dava pra ouvir o estrondo do outro lado do fiorde.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954892
+    m_Localized: Espada de Cavaleiro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954893
+    m_Localized: "O ferreiro real diz que \xE9 uma espada com duas pontas brigando
+      pra ver quem corta primeiro."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954894
+    m_Localized: Neon Cyberpunk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954895
+    m_Localized: "Volta t\xE3o voado que toma duas multas no mesmo radar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954896
+    m_Localized: Guitarra Flying-V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954897
+    m_Localized: "O roadie j\xE1 grita 'Abaixa!' antes de cada bis."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954898
+    m_Localized: "\xC2ncora Pirata"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954899
+    m_Localized: "O capit\xE3o jogou no mar, e foi a \xFAltima vez que o navio ficou
+      parado."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954900
+    m_Localized: Ferradura do Velho Oeste
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954901
+    m_Localized: "Os pe\xF5es pararam de apostar contra ela. D\xE1 muita sorte...
+      pro dono."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954902
+    m_Localized: "Osso T\xF3xico Zumbi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954903
+    m_Localized: "O cachorro enterrou tr\xEAs vezes. Ele desenterra sozinho e volta."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954904
+    m_Localized: Kunai Shuriken Ninja
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954905
+    m_Localized: "Volta num piscar de olhos. O dif\xEDcil mesmo \xE9 segurar sem
+      se cortar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954906
+    m_Localized: Engrenagem Steampunk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954907
+    m_Localized: Faz um estrago danado pra algo montado com sobra de parafuso.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954908
+    m_Localized: Serpente de Jade Asteca
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954909
+    m_Localized: "Todo p\xF4r do sol, o guardi\xE3o do templo deixa a janela aberta
+      pra ela entrar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954910
+    m_Localized: Propulsor Espacial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954911
+    m_Localized: "A base mal comemora o lan\xE7amento e ele j\xE1 pousou de volta
+      na rampa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954912
+    m_Localized: "G\xE1rgula de Obsidiana"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954913
+    m_Localized: Tem uma beirada suspeitamente vazia no alto da catedral.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954914
+    m_Localized: Mini Disco Voador (OVNI)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954915
+    m_Localized: "Ida veloz, batida de leve. Os ETs s\xF3 vieram passear mesmo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954916
+    m_Localized: "Pol\xEDgono Arcade Retr\xF4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954917
+    m_Localized: Um garoto jura que isso saiu voando da tela quando ele zerou a fase
+      99.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954918
+    m_Localized: Sapo Venenoso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954919
+    m_Localized: "Agora o terr\xE1rio tem tampa com dois cadeados."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954920
+    m_Localized: Ira Celestial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954921
+    m_Localized: "Volta t\xE3o r\xE1pido que faz a \xF3rbita mais curta da gal\xE1xia."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954922
+    m_Localized: Cristal de Ametista
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954923
+    m_Localized: A lojinha vendeu como peso de papel. A mesa durou uma semana.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954924
+    m_Localized: Rosa dos Ventos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954925
+    m_Localized: "A agulha sempre aponta pro mesmo norte: a palma da sua m\xE3o."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954926
+    m_Localized: "Espinha Bi\xF4nica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954927
+    m_Localized: "O rob\xF4 at\xE9 tentou bater de frente uma vez. A\xED algu\xE9m
+      pegou a coluna dele emprestada."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954928
+    m_Localized: Batarangue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954929
+    m_Localized: "D\xE1 uma pancada respeit\xE1vel pra algo achado num s\xF3t\xE3o
+      escuro."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954930
+    m_Localized: Rocha de Magma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954931
+    m_Localized: "O vulc\xE3o t\xE1 exigindo a pedrinha favorita dele de volta."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954932
+    m_Localized: "Estilha\xE7o Glacial"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954933
+    m_Localized: Arrancaram de uma geleira e colaram etiqueta de 'sobra do freezer'.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954934
+    m_Localized: Anel Fogo e Gelo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954935
+    m_Localized: A briga pelo controle do ar-condicionado finalmente saiu do controle.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954936
+    m_Localized: Chakram Dourado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954937
+    m_Localized: "Volta t\xE3o depressa que d\xE1 trabalho tentar se livrar dele."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954938
+    m_Localized: "Asa de Drag\xE3o M\xEDtica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954939
+    m_Localized: "Por cem anos, ningu\xE9m teve coragem de jogar. A\xED o drag\xE3o
+      acordou."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954940
+    m_Localized: "Ferr\xE3o de Escorpi\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954941
+    m_Localized: "Os guias do deserto sempre d\xE3o uma conferida na bota depois
+      que ele pousa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954942
+    m_Localized: "Escudo Estelar do Her\xF3i"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954943
+    m_Localized: "Volta r\xE1pido demais pra ir parar nos achados e perdidos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954944
+    m_Localized: Martelo da Tempestade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954945
+    m_Localized: "Bate com tanta for\xE7a que at\xE9 o trov\xE3o chega atrasado."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

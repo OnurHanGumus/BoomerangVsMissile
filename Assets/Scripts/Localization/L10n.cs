@@ -1,3 +1,4 @@
+using System;
 using System.Globalization;
 using Enums;
 using TMPro;
@@ -100,6 +101,17 @@ namespace Localization
 
         public static string GetLocaleNativeName(Locale locale)
         {
+            string code = locale.Identifier.Code;
+            if (string.Equals(code, "zh-Hans", StringComparison.OrdinalIgnoreCase))
+            {
+                return "简体中文";
+            }
+
+            if (string.Equals(code, "zh-Hant", StringComparison.OrdinalIgnoreCase))
+            {
+                return "繁體中文";
+            }
+
             CultureInfo culture = locale.Identifier.CultureInfo;
             return culture.TextInfo.ToTitleCase(culture.NativeName);
         }
