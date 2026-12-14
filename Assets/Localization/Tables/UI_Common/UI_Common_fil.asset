@@ -1,0 +1,361 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_Common_fil
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: fil
+  m_SharedData: {fileID: 11400000, guid: 1175993c976c9354b904fe8655a9d07c, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2372206565517688970
+  m_TableData:
+  - m_Id: 1058603011
+    m_Localized: Level {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688970
+  - m_Id: 1066991618
+    m_Localized: '{0} Energy'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688970
+  - m_Id: 1071185940
+    m_Localized: '{0}  <b>x{1} COINS</b>'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688970
+  - m_Id: 1071185941
+    m_Localized: <b>NAKUHA NA ANG x{0} BONUS</b>
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688970
+  - m_Id: 1071185942
+    m_Localized: Manood ng ad para makakuha ng {0} coins lahat?
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688970
+  - m_Id: 1071185949
+    m_Localized: 'NABUKSAN: {0} / {1}'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688970
+  - m_Id: 1071185954
+    m_Localized: SUSUNOD SA {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688970
+  - m_Id: 1071185956
+    m_Localized: Nanalo ka ng {0} Coins!
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688970
+  - m_Id: 1071185957
+    m_Localized: Nanalo ka ng +{0} Buhay!
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688970
+  - m_Id: 1071185962
+    m_Localized: '{0:0} DMG'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688970
+  - m_Id: 1071185963
+    m_Localized: TIER {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688970
+  - m_Id: 1071185964
+    m_Localized: "TIER {0}  \u2022  <color=#FF6666>SARADO (LV {1})</color>"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688970
+  - m_Id: 1071185970
+    m_Localized: BILHIN  {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688970
+  - m_Id: 1071185972
+    m_Localized: Bilhin ang {0} sa halagang {1} coins?
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688970
+  - m_Id: 1071185973
+    m_Localized: LV {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688970
+  - m_Id: 1071185978
+    m_Localized: 'MAGRE-RESET SA: {0}d {1:D2}h {2:D2}m'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688970
+  - m_Id: 1071185979
+    m_Localized: 'PROGRESO SA GRAND PRIZE: {0:0}/{1:0}'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688970
+  - m_Id: 1004077056
+    m_Localized: Oo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1050214400
+    m_Localized: Hindi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1058603008
+    m_Localized: Sigurado ka ba?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1058603009
+    m_Localized: Lumabas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1058603010
+    m_Localized: High Score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1066991616
+    m_Localized: I-hold para magsimula
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1066991617
+    m_Localized: Tuloy lang sa pag-hold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185920
+    m_Localized: Libreng Start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185921
+    m_Localized: MGA OPSYON
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185922
+    m_Localized: Pag-vibrate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185923
+    m_Localized: Musika
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185924
+    m_Localized: Wika
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185925
+    m_Localized: WIKA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185926
+    m_Localized: Mga Source
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185927
+    m_Localized: MGA SOURCE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185928
+    m_Localized: 'MGA SOURCE:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185929
+    m_Localized: 3D Model ng Boomerang 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185930
+    m_Localized: 3D Model ng Boomerang 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185931
+    m_Localized: Mga Missile
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185932
+    m_Localized: Mga Particle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185933
+    m_Localized: Mga Tunog
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185934
+    m_Localized: 3D Model ng Stickman
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185935
+    m_Localized: PANALO!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185936
+    m_Localized: 'Tapos ang
+
+      Level!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185937
+    m_Localized: Magpatuloy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185938
+    m_Localized: MANOOD NG AD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185939
+    m_Localized: I-LOAD ANG AD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185943
+    m_Localized: Manood ng Ad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185944
+    m_Localized: Huwag Na
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185945
+    m_Localized: 'Natalo sa
+
+      Level!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185946
+    m_Localized: Subukan Ulit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185947
+    m_Localized: 'Ubos na ang Energy!
+
+      Manood ng 1 ad para sa +1 Energy?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185948
+    m_Localized: PUMILI NG LEVEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185950
+    m_Localized: GULONG NG SUWERTE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185951
+    m_Localized: LIBRENG IKOT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185952
+    m_Localized: UMIIKOT...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185953
+    m_Localized: KUNIN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185955
+    m_Localized: Paikutin para manalo ng Coins at Buhay!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185958
+    m_Localized: BILIS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185959
+    m_Localized: BALIK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185960
+    m_Localized: LAKAS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185961
+    m_Localized: SAKOP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185965
+    m_Localized: GAMIT NA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185966
+    m_Localized: GAMITIN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185967
+    m_Localized: SARADO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185968
+    m_Localized: Binubuksan ang ad...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185969
+    m_Localized: Manood ng 1 ad para mabuksan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185971
+    m_Localized: KUNIN NANG LIBRE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185974
+    m_Localized: 1 AD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185975
+    m_Localized: MERON NA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185976
+    m_Localized: LIBRE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185977
+    m_Localized: LINGGUHANG MISYON
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185980
+    m_Localized: NAKUHA NA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185981
+    m_Localized: KUNIN ANG PREMYO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185982
+    m_Localized: KUNIN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185983
+    m_Localized: NAKUHA
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2372206565517688970
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 
+        m_SharedEntries:
+        - id: 1058603011
+        - id: 1066991618
+        - id: 1071185940
+        - id: 1071185941
+        - id: 1071185942
+        - id: 1071185949
+        - id: 1071185954
+        - id: 1071185956
+        - id: 1071185957
+        - id: 1071185962
+        - id: 1071185963
+        - id: 1071185964
+        - id: 1071185970
+        - id: 1071185972
+        - id: 1071185973
+        - id: 1071185978
+        - id: 1071185979

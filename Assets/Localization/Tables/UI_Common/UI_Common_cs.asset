@@ -1,0 +1,356 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_Common_cs
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: cs
+  m_SharedData: {fileID: 11400000, guid: 1175993c976c9354b904fe8655a9d07c, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2372206565517688971
+  m_TableData:
+  - m_Id: 1058603011
+    m_Localized: "\xDArove\u0148 {0}"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688971
+  - m_Id: 1066991618
+    m_Localized: '{0} energie'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688971
+  - m_Id: 1071185940
+    m_Localized: "{0}  <b>x{1} MINC\xCD</b>"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688971
+  - m_Id: 1071185941
+    m_Localized: "<b>x{0} BONUS P\u0158IPS\xC1N</b>"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688971
+  - m_Id: 1071185942
+    m_Localized: "Pustit reklamu a z\xEDskat celkem {0} minc\xED?"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688971
+  - m_Id: 1071185949
+    m_Localized: "ODEM\u010CENO: {0} / {1}"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688971
+  - m_Id: 1071185954
+    m_Localized: "DAL\u0160\xCD ZA {0}"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688971
+  - m_Id: 1071185956
+    m_Localized: "Vyhr\xE1v\xE1\u0161 {0} minc\xED!"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688971
+  - m_Id: 1071185957
+    m_Localized: "Vyhr\xE1v\xE1\u0161 +{0} \u017Eivot!"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688971
+  - m_Id: 1071185962
+    m_Localized: '{0:0} DMG'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688971
+  - m_Id: 1071185963
+    m_Localized: "T\u0158\xCDDA {0}"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688971
+  - m_Id: 1071185964
+    m_Localized: "T\u0158\xCDDA {0}  \u2022  <color=#FF6666>ZAM\u010CENO (\xDAR.
+      {1})</color>"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688971
+  - m_Id: 1071185970
+    m_Localized: KOUPIT  {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688971
+  - m_Id: 1071185972
+    m_Localized: "Koupit {0} za {1} minc\xED?"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688971
+  - m_Id: 1071185973
+    m_Localized: "\xDAR. {0}"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688971
+  - m_Id: 1071185978
+    m_Localized: "OBNOVEN\xCD ZA: {0}d {1:D2}h {2:D2}m"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688971
+  - m_Id: 1071185979
+    m_Localized: "HLAVN\xCD ODM\u011ANA: {0:0}/{1:0}"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688971
+  - m_Id: 1004077056
+    m_Localized: Ano
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1050214400
+    m_Localized: Ne
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1058603008
+    m_Localized: Opravdu?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1058603009
+    m_Localized: "Odej\xEDt"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1058603010
+    m_Localized: "Nejlep\u0161\xED sk\xF3re"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1066991616
+    m_Localized: "Podr\u017E pro start"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1066991617
+    m_Localized: "Dr\u017E d\xE1l pro start"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185920
+    m_Localized: Start zdarma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185921
+    m_Localized: "NASTAVEN\xCD"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185922
+    m_Localized: Vibrace
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185923
+    m_Localized: Hudba
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185924
+    m_Localized: Jazyk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185925
+    m_Localized: JAZYK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185926
+    m_Localized: Zdroje
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185927
+    m_Localized: ZDROJE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185928
+    m_Localized: 'ZDROJE:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185929
+    m_Localized: 3D model bumerangu 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185930
+    m_Localized: 3D model bumerangu 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185931
+    m_Localized: Rakety
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185932
+    m_Localized: "\u010C\xE1stice"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185933
+    m_Localized: Zvuky
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185934
+    m_Localized: 3D model stickmana
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185935
+    m_Localized: "V\xDDHRA!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185936
+    m_Localized: "\xDArove\u0148\ndokon\u010Dena!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185937
+    m_Localized: "Pokra\u010Dovat"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185938
+    m_Localized: PUSTIT REKLAMU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185939
+    m_Localized: "NA\u010C\xCDST REKLAMU"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185943
+    m_Localized: Pustit reklamu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185944
+    m_Localized: "Ne, d\xEDky"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185945
+    m_Localized: "\xDArove\u0148\nnespln\u011Bna!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185946
+    m_Localized: Zkusit znovu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185947
+    m_Localized: "Do\u0161la energie!\nPustit 1 reklamu za +1 energii?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185948
+    m_Localized: "V\xDDB\u011AR \xDAROVN\u011A"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185950
+    m_Localized: "DENN\xCD KOLO \u0160T\u011AST\xCD"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185951
+    m_Localized: "TO\u010C ZDARMA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185952
+    m_Localized: "TO\u010C\xCD SE..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185953
+    m_Localized: VYZVEDNOUT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185955
+    m_Localized: "Zato\u010D a vyhraj mince i \u017Eivoty!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185958
+    m_Localized: RYCHLOST
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185959
+    m_Localized: "N\xC1VRAT"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185960
+    m_Localized: "PO\u0160KOZEN\xCD"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185961
+    m_Localized: DOSAH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185965
+    m_Localized: NASAZENO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185966
+    m_Localized: NASADIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185967
+    m_Localized: "ZAM\u010CENO"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185968
+    m_Localized: "Spou\u0161t\xEDm reklamu..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185969
+    m_Localized: Odemkni za 1 reklamu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185971
+    m_Localized: "VZ\xCDT ZDARMA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185974
+    m_Localized: 1 REKLAMA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185975
+    m_Localized: "VLASTN\xCD\u0160"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185976
+    m_Localized: ZDARMA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185977
+    m_Localized: "T\xDDDENN\xCD \xDAKOLY"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185980
+    m_Localized: VYZVEDNUTO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185981
+    m_Localized: "VYZVEDNOUT ODM\u011ANU"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185982
+    m_Localized: VYZVEDNOUT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185983
+    m_Localized: "VYBR\xC1NO"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2372206565517688971
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 
+        m_SharedEntries:
+        - id: 1058603011
+        - id: 1066991618
+        - id: 1071185940
+        - id: 1071185941
+        - id: 1071185942
+        - id: 1071185949
+        - id: 1071185954
+        - id: 1071185956
+        - id: 1071185957
+        - id: 1071185962
+        - id: 1071185963
+        - id: 1071185964
+        - id: 1071185970
+        - id: 1071185972
+        - id: 1071185973
+        - id: 1071185978
+        - id: 1071185979

@@ -1,0 +1,644 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Store_Boomerangs_ro
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: ro
+  m_SharedData: {fileID: 11400000, guid: e94f9895c1b287a4d8eaa9ba090d69ca, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 463011840
+    m_Localized: "Clasicul \xEEn V"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566272
+    m_Localized: "De aici porne\u0219te orice \xEEncep\u0103tor. Dar \u0219i veteranii
+      \xEEl \u021Bin mereu la \xEEndem\xE2n\u0103."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566273
+    m_Localized: Banana de Aur
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566274
+    m_Localized: "\xCEn sf\xE2r\u0219it, o gustare care vine singur\u0103 \xEEnapoi."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566275
+    m_Localized: "Acadea Bastona\u0219"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566276
+    m_Localized: "Singura acadea pe care Mo\u0219 Cr\u0103ciun te roag\u0103 s-o
+      arunci din m\xE2n\u0103."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566277
+    m_Localized: Arlechinul Bufon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566278
+    m_Localized: "Regele a r\xE2s c\xE2nd l-a aruncat bufonul. Bufonul a r\xE2s c\xE2nd
+      s-a \xEEntors."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760576
+    m_Localized: Felie de Pepene
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760577
+    m_Localized: "Concursurile de scuipat s\xE2mburi au fost doar \xEEnc\u0103lzirea."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760578
+    m_Localized: "Ardei Iu\u021Bi Gemeni"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760579
+    m_Localized: "O por\u021Bie dubl\u0103 care arde \u0219i la dus, \u0219i la \xEEntors."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760580
+    m_Localized: "Crengu\u021B\u0103 de Cire\u0219"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760581
+    m_Localized: "Cei de la clubul de gr\u0103din\u0103rit tot insist\u0103 s\u0103
+      le-o d\u0103m \xEEnapoi."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760582
+    m_Localized: "Bumerang Tradi\u021Bional Kylie"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760583
+    m_Localized: "Una dintre cele mai iu\u021Bi arunc\u0103ri din liga de start."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760584
+    m_Localized: "Gogoa\u0219\u0103 Glazurat\u0103"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760585
+    m_Localized: "Brutarul zice c\u0103 asta e singura gogoa\u0219\u0103 care face
+      tur-retur."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760586
+    m_Localized: Bumerang din Piese
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760587
+    m_Localized: "F\u0103cut de cineva care \u0219tie exact c\xE2t doare c\xE2nd
+      calci pe o pies\u0103 din asta."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760588
+    m_Localized: Voxel Cyber
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760589
+    m_Localized: "Undeva, un aparat arcade a r\u0103mas f\u0103r\u0103 c\xE2\u021Biva
+      pixeli."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760590
+    m_Localized: Origami Pastel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760591
+    m_Localized: Primul lui zbor de test a trecut fix pe deasupra catedrei.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760592
+    m_Localized: Fluture Morpho
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760593
+    m_Localized: "O migra\u021Bie \xEEntreag\u0103 dintr-o singur\u0103 aruncare."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760594
+    m_Localized: "Asul din M\xE2nec\u0103"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760595
+    m_Localized: "Fiecare aruncare e \u0219ansa s\u0103 joci aceea\u0219i carte de
+      dou\u0103 ori."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760596
+    m_Localized: "Chitar\u0103 Electric\u0103 Dubl\u0103"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760597
+    m_Localized: "Love\u0219te ca un riff dat la maximum pe boxele vecinilor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760598
+    m_Localized: Pizza Pepperoni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760599
+    m_Localized: "Curierul tot \xEEncearc\u0103 s\u0103 \xEEn\u021Beleag\u0103 de
+      ce fiecare comand\u0103 se \xEEntoarce la pizzerie."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760600
+    m_Localized: "\xCEnot\u0103toare de Rechin"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760601
+    m_Localized: Salvamarul a golit piscina. Din nou.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760602
+    m_Localized: Scarab Egiptean
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760603
+    m_Localized: "Ultimul care l-a \xEEmprumutat a l\u0103sat \xEEn hieroglife c\u0103-l
+      aduce m\xE2ine \xEEnapoi."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760604
+    m_Localized: "Tulpin\u0103 de Bambus"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760605
+    m_Localized: "Ursul panda a cerut rechemarea \xEEn service din motive personale."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760606
+    m_Localized: Spirala Nebuloasei
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760607
+    m_Localized: "Un astronom l-a azv\xE2rlit spre cerul nop\u021Bii. O clip\u0103,
+      p\xE2n\u0103 \u0219i stelele s-au \xEEnv\xE2rtit dup\u0103 el."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760608
+    m_Localized: Egalizator Cyber
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760609
+    m_Localized: "D\u0103 drumul la bas. Prinde-l la \xEEntoarcere."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760610
+    m_Localized: Delfin Planor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760611
+    m_Localized: "A \xEEnv\u0103\u021Bat figura \xEEntr-o dup\u0103-amiaz\u0103.
+      Acum a\u0219teapt\u0103 un pe\u0219te dup\u0103 fiecare prindere."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760612
+    m_Localized: Disc de Vinil Retro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760613
+    m_Localized: "La finalul fiec\u0103rei arunc\u0103ri, DJ-ul pune din nou acela\u0219i
+      disc pe platan."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760614
+    m_Localized: "Ghear\u0103 Aero"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760615
+    m_Localized: "Pilotul de teste zice c\u0103 zboar\u0103 impecabil. Acum o vrea
+      \xEEnapoi pe avion."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760616
+    m_Localized: Cruce X cu Patru Lame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760617
+    m_Localized: "Se \xEEntoarce \xEEnainte s\u0103 apuci s\u0103 spui 'X marcheaz\u0103
+      locul'."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760618
+    m_Localized: "C\xE2rlig / Coas\u0103 Asimetric\u0103"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760619
+    m_Localized: "Love\u0219te zdrav\u0103n \u0219i se \xEEntoarce agale, f\u0103r\u0103
+      nicio grab\u0103."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760620
+    m_Localized: Mantia Fantomei
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760621
+    m_Localized: "Croitorul jur\u0103 c\u0103 cabina de prob\u0103 era goal\u0103."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760622
+    m_Localized: "Arc U Ad\xE2nc / Omega"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760623
+    m_Localized: "Inventatorul l-a botezat Omega \u0219i s-a pensionat. P\xE2n\u0103
+      la pr\xE2nz era iar la bancul de lucru."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760624
+    m_Localized: "Curb\u0103 Invers\u0103 \xEEn S"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760625
+    m_Localized: "Pleac\u0103 glon\u021B din m\xE2n\u0103 \u0219i love\u0219te f\u0103r\u0103
+      mil\u0103."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760626
+    m_Localized: "Foarfec\u0103 Pliabil\u0103"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760627
+    m_Localized: "\xCEnv\u0103\u021B\u0103toarea a zis s\u0103 nu alerg\u0103m cu
+      foarfeca. Despre zburat n-a zis nimic."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760628
+    m_Localized: "Cheie Fix\u0103 Dubl\u0103"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760629
+    m_Localized: "O lovitur\u0103 grea de la un mecanic care taxeaz\u0103 la \xEEndoitur\u0103."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760630
+    m_Localized: "Tentacul de Caracati\u021B\u0103"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760631
+    m_Localized: "Undeva, o caracati\u021B\u0103 \xEEnc\u0103 num\u0103r\u0103 p\xE2n\u0103
+      la \u0219apte \u0219i nu-i ies socotelile."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760632
+    m_Localized: "Piatr\u0103 Tribal\u0103 Sculptat\u0103"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760633
+    m_Localized: "Love\u0219te ca un bolovan pe care cineva a fost rugat frumos s\u0103-l
+      lase jos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760634
+    m_Localized: "Arip\u0103 Tribal\u0103 cu Pene"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760635
+    m_Localized: "V\xE2ntul a provocat-o la \xEEntrecere. Acum v\xE2ntul cere revan\u0219a."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760636
+    m_Localized: "Lam\u0103 de Circular"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760637
+    m_Localized: "T\xE2mplarul ne-a \xEEmprumutat-o pe weekend. Buc\u0103t\u0103ria
+      lui tot pe jum\u0103tate e f\u0103cut\u0103."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760638
+    m_Localized: "Katana Dubl\u0103 de Samurai"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760639
+    m_Localized: "Maestrul \u0219i-a petrecut o via\u021B\u0103 perfec\u021Bion\xE2nd
+      aruncarea. Ucenicul \xEEnc\u0103 exerseaz\u0103 prinderea."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760640
+    m_Localized: "Col\u021Bi Gemeni de Mamut"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760641
+    m_Localized: "Mamutul ar vrea s\u0103 discuta\u021Bi pu\u021Bin despre contractul
+      de \xEEmprumut."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760642
+    m_Localized: "C\xE2rm\u0103 de Corabie Pirat"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760643
+    m_Localized: "C\u0103pitanul a aruncat-o o singur\u0103 dat\u0103. Echipajul
+      \xEEnc\u0103 se \xEEnv\xE2rte \xEEn cerc pe mare."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954880
+    m_Localized: "Cle\u0219ti de Crab"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954881
+    m_Localized: "Crabul \xEEi zice o mic\u0103 ciupitur\u0103. Rachetele au alt\u0103
+      p\u0103rere."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954882
+    m_Localized: "Tigaie de Font\u0103"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954883
+    m_Localized: "Micul dejun se serve\u0219te cu garnitur\u0103 de cucuie."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954884
+    m_Localized: "Arip\u0103 Stealth Fa\u021Betat\u0103"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954885
+    m_Localized: "Echipa din hangar a pierdut-o la testul de invizibilitate. \u0218efii
+      au trecut-o ca reu\u0219it\u0103."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954886
+    m_Localized: "Inel Zbur\u0103tor Halo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954887
+    m_Localized: "A trecut at\xE2t de repede \xEEnc\xE2t toat\u0103 reluarea e doar
+      publicul exclam\xE2nd 'Uau!'"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954888
+    m_Localized: "Arc de Semilun\u0103"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954889
+    m_Localized: "Un astronom jur\u0103 pe to\u021Bi a\u0219trii c\u0103 ieri luna
+      era mai plin\u0103."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954890
+    m_Localized: "Secure Viking\u0103"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954891
+    m_Localized: "Echipajul \xEEi auzea izbitura tocmai de pe cel\u0103lalt mal al
+      fiordului."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954892
+    m_Localized: Sabie de Cavaler
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954893
+    m_Localized: "Fierarul regal \xEEi spune sabia cu dou\u0103 capete care nu se
+      pun de acord."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954894
+    m_Localized: Neon Cyberpunk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954895
+    m_Localized: "Se \xEEntoarce at\xE2t de tare \xEEnc\xE2t ia dou\u0103 amenzi
+      de radar pe aceea\u0219i strad\u0103."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954896
+    m_Localized: "Chitar\u0103 Flying-V"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954897
+    m_Localized: "Tehnicianul strig\u0103 'Capul la cutie!' \xEEnainte de fiecare
+      bis."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954898
+    m_Localized: "Ancor\u0103 de Pirat"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954899
+    m_Localized: "C\u0103pitanul a aruncat-o peste bord. A fost ultima oar\u0103
+      c\xE2nd corabia a stat pe loc."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954900
+    m_Localized: "Potcoav\u0103 din Vestul S\u0103lbatic"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954901
+    m_Localized: "Gr\u0103jdarii nu mai pariaz\u0103 niciodat\u0103 \xEEmpotriva
+      ei."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954902
+    m_Localized: Os Toxic de Zombie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954903
+    m_Localized: "C\xE2inele l-a \xEEngropat de trei ori. De fiecare dat\u0103 iese
+      singur la suprafa\u021B\u0103."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954904
+    m_Localized: Kunai Shuriken Ninja
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954905
+    m_Localized: "Se \xEEntoarce a\u0219a iute \xEEnc\xE2t adev\u0103rata schem\u0103
+      e s\u0103-l prinzi \xEEntreg."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954906
+    m_Localized: "Roat\u0103 \u0219i Piston Steampunk"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954907
+    m_Localized: "D\u0103 ni\u0219te lovituri serioase pentru ceva me\u0219terit
+      din \u0219uruburi r\u0103mase prin sertar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954908
+    m_Localized: "\u0218arpe Aztec din Jad"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954909
+    m_Localized: "La fiecare apus, paznicul templului las\u0103 fereastra deschis\u0103
+      ca s\u0103 se \xEEntoarc\u0103 acas\u0103."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954910
+    m_Localized: "Propulsor SF de Rachet\u0103"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954911
+    m_Localized: "Centrul de control abia apuc\u0103 s\u0103 aplaude \u0219i e deja
+      \xEEnapoi pe rampa de lansare."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954912
+    m_Localized: Gargui cu Coarne din Obsidian
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954913
+    m_Localized: "Catedrala are acum o corni\u0219\u0103 suspect de goal\u0103."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954914
+    m_Localized: "Mini-Farfurie Zbur\u0103toare (OZN)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954915
+    m_Localized: "Zbor iute la dus, lovituri u\u0219oare. Extratere\u0219trii au
+      venit doar \xEEn vacan\u021B\u0103."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954916
+    m_Localized: Poligon Arcade Retro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954917
+    m_Localized: "Un pu\u0219ti jur\u0103 c\u0103 a s\u0103rit din ecran fix c\xE2nd
+      a terminat nivelul 99."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954918
+    m_Localized: "Broasc\u0103 Veninoas\u0103"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954919
+    m_Localized: "Terariul are acum capac cu dou\u0103 lac\u0103te."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954920
+    m_Localized: "M\xE2nie Celest\u0103"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954921
+    m_Localized: "Un retur fulger\u0103tor \xEEnseamn\u0103 o orbit\u0103 nea\u0219teptat
+      de scurt\u0103."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954922
+    m_Localized: Cristal de Ametist
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954923
+    m_Localized: "Magazinul de suveniruri l-a v\xE2ndut drept prespapier. Biroul
+      a rezistat o s\u0103pt\u0103m\xE2n\u0103."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954924
+    m_Localized: "Roz\u0103 a V\xE2nturilor din Alam\u0103"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954925
+    m_Localized: "Acul ei pare s\u0103 arate mereu drumul \xEEnapoi spre palma ta."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954926
+    m_Localized: "Coloan\u0103 Bionic\u0103 Cyber"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954927
+    m_Localized: "Robotul a avut coloan\u0103 vertebral\u0103 o singur\u0103 dat\u0103.
+      Apoi i-a \xEEmprumutat-o cineva."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954928
+    m_Localized: Batarang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954929
+    m_Localized: "Love\u0219te surprinz\u0103tor de tare pentru ceva g\u0103sit prin
+      podul casei."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954930
+    m_Localized: "Roc\u0103 Vulcanic\u0103 de Magm\u0103"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954931
+    m_Localized: "Vulcanul \xEE\u0219i cere pietricica preferat\u0103 \xEEnapoi."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954932
+    m_Localized: "Ciob de Ghea\u021B\u0103 Glacial\u0103"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954933
+    m_Localized: "Cineva l-a spart dintr-un ghe\u021Bar \u0219i a scris pe el 'resturi
+      de ieri'."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954934
+    m_Localized: "Inel de Foc \u0219i Ghea\u021B\u0103"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954935
+    m_Localized: "Cearta pe termostat a sc\u0103pat \xEEn sf\xE2r\u0219it de sub
+      control."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954936
+    m_Localized: Chakram de Aur
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954937
+    m_Localized: "Se \xEEntoarce at\xE2t de repede \xEEnc\xE2t e aproape imposibil
+      s\u0103-l faci cadou."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954938
+    m_Localized: "Arip\u0103 Mitic\u0103 de Dragon"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954939
+    m_Localized: "O sut\u0103 de ani n-a \xEEndr\u0103znit nimeni s-o arunce. Apoi
+      s-a trezit dragonul."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954940
+    m_Localized: "Ac de Scorpion de De\u0219ert"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954941
+    m_Localized: "Ghizii din de\u0219ert \xEE\u0219i scutur\u0103 mereu bocancii
+      dup\u0103 ce aterizeaz\u0103 \u0103sta."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954942
+    m_Localized: Scutul Stelar al Eroului
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954943
+    m_Localized: "Se \xEEntoarce prea repede ca s\u0103 ajung\u0103 vreodat\u0103
+      la obiecte pierdute."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954944
+    m_Localized: Ciocanul Furtunii
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954945
+    m_Localized: "Love\u0219te at\xE2t de tare \xEEnc\xE2t \u0219i tunetul ajunge
+      cu \xEEnt\xE2rziere."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

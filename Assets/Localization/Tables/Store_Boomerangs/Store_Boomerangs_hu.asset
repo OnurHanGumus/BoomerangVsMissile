@@ -1,0 +1,640 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Store_Boomerangs_hu
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: hu
+  m_SharedData: {fileID: 11400000, guid: e94f9895c1b287a4d8eaa9ba090d69ca, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 463011840
+    m_Localized: "Klasszikus V-\xCDv"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566272
+    m_Localized: "Minden \xFAjonc ezzel kezd, de m\xE9g a profik is tartanak egyet
+      a zseb\xFCkben."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566273
+    m_Localized: "Aranyban\xE1n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566274
+    m_Localized: "V\xE9gre egy nasi, ami mag\xE1t\xF3l visszaj\xF6n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566275
+    m_Localized: "Cukorp\xE1lca"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566276
+    m_Localized: "Az egyetlen \xE9dess\xE9g, amit m\xE9g a Mikul\xE1s is sz\xEDvesen
+      eldobatna veled."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566277
+    m_Localized: Udvari Bolond
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566278
+    m_Localized: "A kir\xE1ly j\xF3t nevetett, amikor eldobta. A bolond meg akkor,
+      amikor visszaj\xF6tt."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760576
+    m_Localized: Dinnyeszelet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760577
+    m_Localized: "A magk\xF6pk\xF6d\u0151 verseny csak a bemeleg\xEDt\xE9s volt."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760578
+    m_Localized: Iker Csili
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760579
+    m_Localized: "Ez a dupla adag k\xE9tszer is cs\xEDp: odafel\xE9 \xE9s visszafel\xE9
+      is."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760580
+    m_Localized: "Cseresznyevir\xE1g-\xE1g"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760581
+    m_Localized: "A kertbar\xE1tk\xF6r m\xE1r \xFCzent, hogy szeretn\xE9k visszakapni."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760582
+    m_Localized: "\u0150si Vad\xE1szbumer\xE1ng"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760583
+    m_Localized: "A kezd\u0151 kateg\xF3ria egyik leggyorsabb darabja."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760584
+    m_Localized: "R\xF3zsasz\xEDn Sz\xF3r\xE1sos F\xE1nk"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760585
+    m_Localized: "A p\xE9k csak egy gyors k\xF6rre ugrott ki vele - az\xF3ta is visszaj\xE1r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760586
+    m_Localized: "\xC9p\xEDt\u0151kocka Bumer\xE1ng"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760587
+    m_Localized: "Olyan m\xE9rn\xF6k tervezte, aki pontosan tudja, mennyire f\xE1j
+      mez\xEDtl\xE1b r\xE1l\xE9pni."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760588
+    m_Localized: Kibervoxel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760589
+    m_Localized: "Valahol egy r\xE9gi j\xE1t\xE9ktermi g\xE9pb\u0151l \xE9pp hi\xE1nyzik
+      p\xE1r pixel."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760590
+    m_Localized: Pasztell Origami
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760591
+    m_Localized: "Az els\u0151 pr\xF3barep\xFCl\xE9se pont a tan\xE1ri asztal f\xF6l\xF6tt
+      vezetett el."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760592
+    m_Localized: "Az\xFArlepke"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760593
+    m_Localized: "Egy eg\xE9sz v\xE1ndorl\xE1s, egyetlen dob\xE1sba s\u0171r\xEDtve."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760594
+    m_Localized: "K\xE1rtya \xC1sz"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760595
+    m_Localized: "Minden dob\xE1s egy es\xE9ly, hogy ugyanazzal a lappal nyerj k\xE9tszer."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760596
+    m_Localized: "Duplanyak\xFA Git\xE1r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760597
+    m_Localized: "Akkor\xE1t sz\xF3l, mint egy kifejezetten bunk\xF3 git\xE1rriff."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760598
+    m_Localized: "Szal\xE1mis Pizza"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760599
+    m_Localized: "A fut\xE1r m\xE9g mindig nem \xE9rti, mi\xE9rt j\xF6n vissza hozz\xE1
+      minden rendel\xE9s."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760600
+    m_Localized: "C\xE1pauszony"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760601
+    m_Localized: "Az \xFAsz\xF3mester megint ki\xFCr\xEDtette a medenc\xE9t."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760602
+    m_Localized: Egyiptomi Szkarabeusz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760603
+    m_Localized: "Aki utolj\xE1ra k\xF6lcs\xF6nk\xE9rte, hieroglif\xE1kkal \xEDrta
+      meg, hogy biztosan visszahozza."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760604
+    m_Localized: "Bambusz\xE1g"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760605
+    m_Localized: "A panda teljesen m\xE1s okb\xF3l k\xE9rte az azonnali visszah\xEDv\xE1st."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760606
+    m_Localized: "Kozmikus K\xF6dspir\xE1l"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760607
+    m_Localized: "Egy csillag\xE1sz feldobta az \xE9jszakai \xE9gre - egy pillanatra
+      a csillagok is vele forogtak."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760608
+    m_Localized: Kiber Ekvalizer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760609
+    m_Localized: "Dobd be a basszust, azt\xE1n kapd el a refr\xE9nre!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760610
+    m_Localized: "\xD3ce\xE1ni Delfin"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760611
+    m_Localized: "Egy d\xE9lut\xE1n alatt megtanulta a tr\xFCkk\xF6t. Az\xF3ta minden
+      elkap\xE1s ut\xE1n halat k\xF6vetel."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760612
+    m_Localized: "Retr\xF3 Bakelitlemez"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760613
+    m_Localized: "Minden dob\xE1s \xFAgy \xE9r v\xE9get, hogy a DJ megint felteszi
+      ugyanazt a lemezt."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760614
+    m_Localized: Aero Karom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760615
+    m_Localized: "A berep\xFCl\u0151pil\xF3ta szerint remek\xFCl siklik. Most m\xE1r
+      csak vissza szeretn\xE9 kapni a g\xE9p\xE9re."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760616
+    m_Localized: "N\xE9gypeng\xE9s X-Kereszt"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760617
+    m_Localized: "Miel\u0151tt kimondhatn\xE1d, hogy iksz jel\xF6li a helyet, m\xE1r
+      vissza is \xE9rt."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760618
+    m_Localized: Aszimmetrikus Kasza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760619
+    m_Localized: "Nagyot \xFCt, cser\xE9be r\xE1\xE9r\u0151sen s\xE9t\xE1l vissza."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760620
+    m_Localized: "Fantomk\xF6peny"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760621
+    m_Localized: "A szab\xF3 esk\xFCszik r\xE1, hogy a pr\xF3baf\xFClke teljesen
+      \xFCres volt."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760622
+    m_Localized: "M\xE9ly U-\xCDv / Omega"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760623
+    m_Localized: "A feltal\xE1l\xF3 elnevezte Omeg\xE1nak \xE9s nyugd\xEDjba vonult.
+      Eb\xE9dre m\xE1r \xFAjra a m\u0171helyben volt."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760624
+    m_Localized: "S-Hull\xE1m Ford\xEDtott \xCDv"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760625
+    m_Localized: "Vill\xE1mgyorsan kirep\xFCl a kezedb\u0151l, \xE9s k\xEDm\xE9letlen\xFCl
+      odacsap."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760626
+    m_Localized: "\xD6sszecsukhat\xF3 Oll\xF3"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760627
+    m_Localized: "A tan\xE1r csak annyit mondott, hogy oll\xF3val nem szaladunk.
+      A rep\xFCl\xE9sr\u0151l sz\xF3 sem volt."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760628
+    m_Localized: "Dupla Vill\xE1skulcs"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760629
+    m_Localized: "Egy szerel\u0151 neh\xE9zbomb\xE1z\xF3ja, aki horpad\xE1sonk\xE9nt
+      sz\xE1ml\xE1z."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760630
+    m_Localized: "Polipcs\xE1p"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760631
+    m_Localized: "Valahol egy polip m\xE9g mindig csak h\xE9tig tud sz\xE1molni."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760632
+    m_Localized: "Faragott T\xF6rzsi K\u0151"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760633
+    m_Localized: "\xDAgy csap\xF3dik be, mint egy k\u0151, amire r\xE1sz\xF3ltak,
+      hogy tedd m\xE1r le."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760634
+    m_Localized: "T\xF6rzsi Tollassz\xE1rny"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760635
+    m_Localized: "A sz\xE9l kih\xEDvta egy versenyre. Az\xF3ta visszav\xE1g\xF3t
+      k\xF6vetel."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760636
+    m_Localized: "K\xF6rf\u0171r\xE9szt\xE1rcsa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760637
+    m_Localized: "Az asztalos csak h\xE9tv\xE9g\xE9re adta k\xF6lcs\xF6n. A konyh\xE1ja
+      az\xF3ta is f\xE9lk\xE9sz."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760638
+    m_Localized: "Iker Szamur\xE1j Katana"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760639
+    m_Localized: "A mester egy \xE9leten \xE1t t\xF6k\xE9letes\xEDtette a dob\xE1st.
+      A tan\xEDtv\xE1nya m\xE9g mindig az elkap\xE1st gyakorolja."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760640
+    m_Localized: Iker Agyar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760641
+    m_Localized: "A mamut szeretne p\xE1r sz\xF3t v\xE1ltani a k\xF6lcs\xF6nszerz\u0151d\xE9sr\u0151l."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760642
+    m_Localized: "Kal\xF3zhaj\xF3 Korm\xE1nyker\xE9k"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760643
+    m_Localized: "A kapit\xE1ny egyszer eldobta. A leg\xE9nys\xE9g az\xF3ta is k\xF6rbe-k\xF6rbe
+      haj\xF3zik."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954880
+    m_Localized: "R\xE1koll\xF3"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954881
+    m_Localized: "A r\xE1k szerint csak egy kis cs\xEDp\xE9s. A rak\xE9t\xE1k m\xE1sk\xE9pp
+      l\xE1tj\xE1k."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954882
+    m_Localized: "\xD6nt\xF6ttvas Serpeny\u0151"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954883
+    m_Localized: "A reggeli mell\xE9 ma extra horpad\xE1s is j\xE1r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954884
+    m_Localized: "Lopakod\xF3 Denev\xE9rsz\xE1rny"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954885
+    m_Localized: "A hang\xE1rban szem el\u0151l t\xE9vesztett\xE9k a teszten. A vezet\u0151s\xE9g
+      szerint: sikeres vizsga!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954886
+    m_Localized: "Gl\xF3ria Rep\xFCl\u0151gy\u0171r\u0171"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954887
+    m_Localized: "Olyan gyorsan h\xFAzott el, hogy a k\xF6z\xF6ns\xE9gb\u0151l csak
+      egy k\xF3rusnyi 'H\u0171ha!' maradt."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954888
+    m_Localized: "F\xE9lhold \xCDv"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954889
+    m_Localized: "Egy csillag\xE1sz esk\xFCszik r\xE1, hogy tegnap m\xE9g kerekebb
+      volt a Hold."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954890
+    m_Localized: "Viking Csatab\xE1rd"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954891
+    m_Localized: "A csattan\xE1st m\xE9g a fjord t\xFAloldal\xE1n is tiszt\xE1n hallotta
+      a leg\xE9nys\xE9g."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954892
+    m_Localized: "Lovagi Kardbumer\xE1ng"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954893
+    m_Localized: "A kir\xE1lyi kov\xE1cs szerint ez egy olyan kard, aminek mindk\xE9t
+      v\xE9ge vitatkozik."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954894
+    m_Localized: Cyberpunk Neon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954895
+    m_Localized: "Annyira gyorsan fordul vissza, hogy k\xE9tszer is lefot\xF3zza
+      a traffipax ugyanabban az utc\xE1ban."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954896
+    m_Localized: "Flying-V Elektromos Git\xE1r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954897
+    m_Localized: "A technikus minden r\xE1ad\xE1s el\u0151tt azt \xFCv\xF6lti: 'Fejeket
+      beh\xFAzni!'"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954898
+    m_Localized: "Kal\xF3zhorgony"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954899
+    m_Localized: "A kapit\xE1ny kihaj\xEDtotta a fed\xE9lzetr\u0151l. Az\xF3ta a
+      haj\xF3 egy helyben sem marad."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954900
+    m_Localized: "Vadnyugati Patk\xF3"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954901
+    m_Localized: "Az ist\xE1ll\xF3fi\xFAk m\xE1r leszoktak r\xF3la, hogy ellene fogadjanak."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954902
+    m_Localized: "M\xE9rgez\u0151 Zombicsont"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954903
+    m_Localized: "A kutya m\xE1r h\xE1romszor el\xE1sta, de mindig ki\xE1ssa mag\xE1t."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954904
+    m_Localized: Nindzsa Kunai Suriken
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954905
+    m_Localized: "Olyan gyorsan sz\xE1guld vissza, hogy az elkap\xE1s az igazi nindzsatr\xFCkk."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954906
+    m_Localized: "Steampunk Fogasker\xE9k"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954907
+    m_Localized: "Ahhoz k\xE9pest, hogy marad\xE9k csavarokb\xF3l rakt\xE1k \xF6ssze,
+      meglep\u0151en nagyot sz\xF3l."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954908
+    m_Localized: "Azt\xE9k J\xE1dek\xEDgy\xF3"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954909
+    m_Localized: "Naplementekor a templom\u0151r mindig nyitva hagy egy ablakot,
+      hogy hazatal\xE1ljon."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954910
+    m_Localized: "Sci-Fi Rak\xE9tahajt\xF3m\u0171"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954911
+    m_Localized: "Az ir\xE1ny\xEDt\xF3k\xF6zpont m\xE9g fel sem ocs\xFAdik az \xFCdvrivalg\xE1sb\xF3l,
+      m\xE1r \xFAjra a kil\xF6v\u0151\xE1ll\xE1son van."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954912
+    m_Localized: "Obszidi\xE1n V\xEDzk\xF6p\u0151"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954913
+    m_Localized: "A katedr\xE1lis p\xE1rk\xE1ny\xE1n van egy felt\u0171n\u0151en
+      \xFCres hely."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954914
+    m_Localized: "Mini Rep\xFCl\u0151 Cs\xE9szealj (UFO)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954915
+    m_Localized: "Vill\xE1mgyors rajt, k\xF6nnyed tal\xE1latok - az idegenek csak
+      v\xE1rosn\xE9zni ugrottak be."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954916
+    m_Localized: "Retr\xF3 J\xE1t\xE9ktermi Poligon"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954917
+    m_Localized: "Egy k\xF6ly\xF6k megesk\xFCd\xF6tt, hogy a 99. p\xE1lya ut\xE1n
+      egyszer\u0171en kirep\xFClt a k\xE9perny\u0151b\u0151l."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954918
+    m_Localized: "Ny\xEDlm\xE9regb\xE9ka"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954919
+    m_Localized: "A terr\xE1rium tetej\xE9n az\xF3ta k\xE9t lakat is van."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954920
+    m_Localized: "\xC9gi Harag"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954921
+    m_Localized: "A vill\xE1mgyors visszat\xE9r\xE9s miatt meglep\u0151en r\xF6vid
+      a kering\xE9si p\xE1ly\xE1ja."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954922
+    m_Localized: "Ametiszt Krist\xE1lycsoport"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954923
+    m_Localized: "Az aj\xE1nd\xE9kboltban lev\xE9lnehez\xE9kk\xE9nt \xE1rult\xE1k.
+      Az \xEDr\xF3asztal egy h\xE9tig b\xEDrta."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954924
+    m_Localized: "R\xE9z Sz\xE9lr\xF3zsa Ir\xE1nyt\u0171"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954925
+    m_Localized: "A t\u0171je valahogy mindig a tenyered fel\xE9 mutat."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954926
+    m_Localized: Bionikus Kibergerinc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954927
+    m_Localized: "A robot pontosan egyszer \xE1llt ki mag\xE1\xE9rt. Azt\xE1n valaki
+      k\xF6lcs\xF6nvette a gerinc\xE9t."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954928
+    m_Localized: "Batar\xE1ng"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954929
+    m_Localized: "Ahhoz k\xE9pest, hogy a padl\xE1son tal\xE1lt\xE1k, el\xE9g \xFCt\u0151s
+      darab."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954930
+    m_Localized: "Vulk\xE1ni Magmak\u0151"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954931
+    m_Localized: "A vulk\xE1n visszak\xF6veteli a kedvenc kavics\xE1t."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954932
+    m_Localized: "Gleccser J\xE9gszil\xE1nk"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954933
+    m_Localized: "Valaki lepattintotta egy gleccserr\u0151l, \xE9s r\xE1\xEDrta:
+      marad\xE9k."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954934
+    m_Localized: "T\u0171z \xE9s J\xE9g Gy\u0171r\u0171"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954935
+    m_Localized: "A termoszt\xE1tr\xF3l sz\xF3l\xF3 vita v\xE9gleg elszabadult."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954936
+    m_Localized: Arany Csakram
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954937
+    m_Localized: "Olyan gyorsan visszat\xE9r, hogy komoly munka v\xE9gre t\xFAladni
+      rajta."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954938
+    m_Localized: "Mitikus S\xE1rk\xE1nysz\xE1rny"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954939
+    m_Localized: "Sz\xE1z \xE9vig senki sem merte eldobni. Azt\xE1n fel\xE9bredt
+      a s\xE1rk\xE1ny."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954940
+    m_Localized: "Sivatagi Skorpi\xF3full\xE1nk"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954941
+    m_Localized: "Miut\xE1n ez f\xF6ldet \xE9r, a sivatagi vezet\u0151k mindig belen\xE9znek
+      a csizm\xE1jukba."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954942
+    m_Localized: "H\u0151s Csillagpajzsa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954943
+    m_Localized: "T\xFAl gyorsan visszaj\xF6n ahhoz, hogy valaha is a tal\xE1lt t\xE1rgyak
+      oszt\xE1ly\xE1ra ker\xFClj\xF6n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954944
+    m_Localized: "Viharp\xF6r\xF6ly"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954945
+    m_Localized: "Akkor\xE1t csattan, hogy m\xE9g a mennyd\xF6rg\xE9s is elk\xE9sve
+      \xE9r ut\xE1na."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

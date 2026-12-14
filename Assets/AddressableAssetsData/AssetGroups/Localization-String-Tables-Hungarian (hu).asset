@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-String-Tables-Hungarian (hu)
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Localization-String-Tables-Hungarian (hu)
+  m_GUID: eaf2eacb454fa494cb6e3d10ab6bacd9
+  m_SerializeEntries:
+  - m_GUID: 14503cd91cac9a044a17c1f76efb3651
+    m_Address: Gameplay_hu
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-hu
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 73a658c260a46724bbd52d475e8e3a26
+    m_Address: Store_Boomerangs_hu
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-hu
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bee32957699c6314f84fc8175d7984bf
+    m_Address: WeeklyTasks_hu
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-hu
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fdb0ddf47edc921439a9fb75b10cc071
+    m_Address: UI_Common_hu
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-hu
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: e95a1fbec3759b145a188fe363235df0, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 176a237a5a2a59a4e893f3ef976e728f, type: 2}
+    - {fileID: 11400000, guid: 793e1a2f2e1bdc54eb2b30f2e06be8c8, type: 2}
+    - {fileID: 11400000, guid: b496072027b83c04caa6d1c6fc4157c8, type: 2}

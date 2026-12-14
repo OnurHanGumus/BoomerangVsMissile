@@ -1,0 +1,623 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Store_Boomerangs_fil
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: fil
+  m_SharedData: {fileID: 11400000, guid: e94f9895c1b287a4d8eaa9ba090d69ca, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 463011840
+    m_Localized: Klasikong V-Curve
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566272
+    m_Localized: Dito nagsisimula ang lahat ng baguhan. Kahit mga beterano, may baon
+      pa ring ganito.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566273
+    m_Localized: Gintong Saging
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566274
+    m_Localized: Sa wakas, meryendang hindi nang-iiwan - kusang bumabalik!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566275
+    m_Localized: Candy Cane
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566276
+    m_Localized: Ang nag-iisang candy cane na si Santa mismo ang magsasabing ihagis
+      mo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566277
+    m_Localized: Payasong Harlequin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566278
+    m_Localized: Tumawa ang hari nang ihagis ito ng payaso. Ang payaso naman ang
+      humalakhak pagbalik nito.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760576
+    m_Localized: Hiwang Pakwan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760577
+    m_Localized: Patalbugan lang ng buto dati, ngayon buong hiwa na ang lumilipad.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760578
+    m_Localized: Kambal na Sili
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760579
+    m_Localized: Doble ang anghang, doble ang sipa pagbalik.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760580
+    m_Localized: Sangang Sakura
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760581
+    m_Localized: Hinahanap na ito ng mga nagtanim - ibalik na raw pagkatapos ng laban.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760582
+    m_Localized: Tradisyonal na Kylie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760583
+    m_Localized: Isa sa pinakamabilis ihagis sa mga panimulang boomerang.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760584
+    m_Localized: Pink Sprinkle Donut
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760585
+    m_Localized: May libreng delivery pabalik, kahit hindi ka umorder ng pangalawa.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760586
+    m_Localized: Toy Brick Boomerang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760587
+    m_Localized: Gawa ng taong alam na alam kung gaano kasakit kapag naapakan mo
+      'to.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760588
+    m_Localized: Voxel Cyber
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760589
+    m_Localized: May isang arcade machine sa kanto na nawawalan ng ilang pixel.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760590
+    m_Localized: Pastel Origami
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760591
+    m_Localized: Ang unang test flight nito? Diretso sa ibabaw ng mesa ni Ma'am.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760592
+    m_Localized: Paruparong Morpho
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760593
+    m_Localized: Isang hagisan lang, parang buong kawan na ang lumilipad.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760594
+    m_Localized: Alas na Baraha
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760595
+    m_Localized: Sa bawat hagis, parang dalawang beses mong nilalaro ang pinakamagandang
+      baraha.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760596
+    m_Localized: Kambal na Electric Guitar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760597
+    m_Localized: Sumasapak nang mas malakas pa sa todo-volume na rakrakan.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760598
+    m_Localized: Pepperoni Pizza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760599
+    m_Localized: Kamot-ulo pa rin si Kuya Rider kung bakit bumabalik sa kanya ang
+      bawat order.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760600
+    m_Localized: Palikpik ng Pating
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760601
+    m_Localized: Pinatigil na naman ng lifeguard ang swimming. Pang-apat na beses
+      na ngayon.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760602
+    m_Localized: Scarab ng Ehipto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760603
+    m_Localized: Ang huling nanghiram nito, nag-iwan pa ng hieroglyph na pangakong
+      ibabalik niya.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760604
+    m_Localized: Sangang Kawayan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760605
+    m_Localized: Nag-request ang panda na bawiin na ito; gutom na raw kasi siya.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760606
+    m_Localized: Buhawi ng Nebula
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760607
+    m_Localized: Inihagis ito ng isang astronomo sa langit. Saglit na umikot pati
+      mga bituin.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760608
+    m_Localized: Cyber Audio Equalizer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760609
+    m_Localized: Bagsak ang beat, salo pagbalik!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760610
+    m_Localized: Dolphin Glider
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760611
+    m_Localized: Isang hapon lang nito natutunan ang trick. Ngayon humihingi na ng
+      isda kada salo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760612
+    m_Localized: Retro Vinyl Plaka
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760613
+    m_Localized: Sa dulo ng bawat hagis, ibinabalik lang ng DJ ang parehong tugtog.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760614
+    m_Localized: Aero Talon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760615
+    m_Localized: Swabe raw lumipad, sabi ng piloto. Ngayon gusto na niyang ibalik
+      sa pakpak ng eroplano niya.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760616
+    m_Localized: Quad-Blade X-Cross
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760617
+    m_Localized: Nasa kamay mo na ulit bago mo pa matapos sabihing 'X marks the spot.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760618
+    m_Localized: Kalawit na Karit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760619
+    m_Localized: Mabigat manakit, pero chill lang at pa-easy-easy kung bumalik.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760620
+    m_Localized: Kapa ng Multo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760621
+    m_Localized: Sumusumpa ang sastre na walang tao sa fitting room nang mawala ito.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760622
+    m_Localized: Malalim na U-Arc / Omega
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760623
+    m_Localized: Pinangalanang Omega ng imbentor sabay retiro. Pagsapit ng tanghalian,
+      balik-trabaho na naman siya.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760624
+    m_Localized: S-Wave na Pakurba
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760625
+    m_Localized: Mabilis humagibis mula sa kamay at solid ang tama.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760626
+    m_Localized: Tiklop na Gunting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760627
+    m_Localized: Bawal daw tumakbo nang may hawak na gunting, sabi ni Titser. Wala
+      namang sinabing bawal paliparin.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760628
+    m_Localized: Kambal na Liyabe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760629
+    m_Localized: Mabigat humampas - galing sa mekanikong naniningil kada yupi.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760630
+    m_Localized: Galamay ng Pugita
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760631
+    m_Localized: Sa ilalim ng dagat, may pugitang hanggang pito lang ang nabibilang.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760632
+    m_Localized: Inukit na Bato
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760633
+    m_Localized: Ang bigat ng tama - parang batong pinapabitaw sa'yo pero inihagis
+      mo pa rin.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760634
+    m_Localized: Pakpak ng Balahibo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760635
+    m_Localized: Hinamon ito ng hangin sa karera. Gusto ng hangin ng rematch.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760636
+    m_Localized: Talim ng Lagari
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760637
+    m_Localized: Pinahiram lang ng karpintero para sa weekend. Kalahati pa rin hanggang
+      ngayon ang kusina niya.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760638
+    m_Localized: Kambal na Katana
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760639
+    m_Localized: Isang buhay inaral ng master ang paghagis. Hanggang ngayon, pag-salo
+      pa rin ang problema ng disipulo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760640
+    m_Localized: Kambal na Pangil
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760641
+    m_Localized: Gusto raw makipag-usap ng mammoth tungkol sa kasunduan sa paghiram.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760642
+    m_Localized: Timon ng Pirata
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760643
+    m_Localized: Isang beses lang inihagis ng kapitan. Hanggang ngayon paikot-ikot
+      pa rin ang barko.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954880
+    m_Localized: Sipit ng Alimango
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954881
+    m_Localized: Konting kurot lang daw ito sabi ng alimango. Iba ang opinyon ng
+      mga missile.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954882
+    m_Localized: Kawaling Bakal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954883
+    m_Localized: Handa na ang almusal, may kasamang yupi sa tabi.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954884
+    m_Localized: Stealth Batwing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954885
+    m_Localized: Hindi nila mahanap matapos ang stealth test. Sabi ng boss, pasado
+      na raw 'yan.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954886
+    m_Localized: Halo Flying Ring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954887
+    m_Localized: Sa sobrang bilis dumaan, puro 'Whoa!' lang ng mga nanonood ang nakuha
+      sa replay.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954888
+    m_Localized: Gasuklay na Buwan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954889
+    m_Localized: Nanunumpa ang astronomo na bilog pa raw ang buwan kahapon.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954890
+    m_Localized: Palakol ng Viking
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954891
+    m_Localized: Dinig hanggang kabilang baybayin ang lagapak nito.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954892
+    m_Localized: Espada ng Kabalyero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954893
+    m_Localized: Tawag dito ng panday ay espadang nagtatalo ang magkabilang dulo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954894
+    m_Localized: Cyberpunk Neon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954895
+    m_Localized: Sa bilis bumalik, dalawang beses nahuli ng speeding ticket sa iisang
+      kalye.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954896
+    m_Localized: Flying-V na Gitara
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954897
+    m_Localized: 'Sigaw ng crew bago ang bawat encore: ''Yuko kayo, babalik ''yan!'''
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954898
+    m_Localized: Angkla ng Pirata
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954899
+    m_Localized: Inihagis ng kapitan sa dagat. Mula noon, hindi na mapirmi sa pwesto
+      ang barko.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954900
+    m_Localized: Bakal ng Kabayo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954901
+    m_Localized: Tumigil nang pumusta laban dito ang mga tagapag-alaga ng kabayo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954902
+    m_Localized: Butong Zombie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954903
+    m_Localized: Tatlong beses nang ibinaon ng aso. Kusang bumabangon pa rin.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954904
+    m_Localized: Ninja Kunai Shuriken
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954905
+    m_Localized: Sa bilis bumalik, ang pagsalo talaga ang tunay na ninja move.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954906
+    m_Localized: Steampunk Gear at Piston
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954907
+    m_Localized: Grabe ang lakas ng tama para sa gawa lang sa mga tirang turnilyo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954908
+    m_Localized: Ahas na Jade ng Aztec
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954909
+    m_Localized: Tuwing dapithapon, nag-iiwan ng bukas na bintana ang bantay ng templo
+      para sa pagbalik nito.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954910
+    m_Localized: Sci-Fi Rocket Thruster
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954911
+    m_Localized: Hindi pa tapos maghiyawan ang mission control, nakabalik na agad
+      sa launchpad.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954912
+    m_Localized: Obsidian Gargoyle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954913
+    m_Localized: May isang sulok sa katedral na halatang may kulang na estatwa.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954914
+    m_Localized: Munting UFO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954915
+    m_Localized: Mabilis lumipad pero magaan tumama. Namasyal lang talaga ang mga
+      alien.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954916
+    m_Localized: Retro Arcade Polygon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954917
+    m_Localized: May batang nanunumpang lumabas daw ito sa screen nang matapos niya
+      ang level 99.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954918
+    m_Localized: Makamandag na Palaka
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954919
+    m_Localized: Dalawang padlock na ang nakakabit ngayon sa kulungan nito.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954920
+    m_Localized: Poot ng Kalangitan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954921
+    m_Localized: Sa bilis nitong bumalik, parang nag-shortcut lang sa orbit.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954922
+    m_Localized: Kumpol ng Amethyst
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954923
+    m_Localized: Binenta ito bilang paperweight. Isang linggo lang ang itinagal ng
+      mesa.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954924
+    m_Localized: Tansong Kompas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954925
+    m_Localized: Kahit saan ka nakaharap, laging nakaturo pabalik sa kamay mo ang
+      karayom.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954926
+    m_Localized: Bionic Cyber Spine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954927
+    m_Localized: Isang beses lang nanindigan ang robot. Tapos may nanghiram ng gulugod
+      niya.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954928
+    m_Localized: Batarang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954929
+    m_Localized: Ang sakit manapak para sa bagay na napulot lang sa kisame.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954930
+    m_Localized: Batong Magma ng Bulkan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954931
+    m_Localized: Hinahanap na ng bulkan ang paborito niyang bato.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954932
+    m_Localized: Tipak ng Yelo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954933
+    m_Localized: May nagtapyas mula sa glacier tapos nilagyan ng label na 'tirang
+      yelo'.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954934
+    m_Localized: Singsing ng Apoy at Yelo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954935
+    m_Localized: Lumala nang tuluyan ang away tungkol sa lakas ng aircon.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954936
+    m_Localized: Gintong Chakram
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954937
+    m_Localized: Sa bilis bumalik, pahirapan pa kung gusto mo itong ipamigay.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954938
+    m_Localized: Pakpak ng Dragon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954939
+    m_Localized: Isang daang taong walang nangahas maghagis nito. Hanggang sa nagising
+      ang dragon.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954940
+    m_Localized: Buntot ng Alakdan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954941
+    m_Localized: Laging nagche-check ng sapatos ang mga guide sa disyerto tuwing
+      lumalapag ito.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954942
+    m_Localized: Kalasag ng Bituin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954943
+    m_Localized: Masyadong mabilis bumalik para mapunta pa sa lost and found.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954944
+    m_Localized: Martilyo ng Bagyo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954945
+    m_Localized: Sa lakas ng hampas, parang nahuhuli na lang ang kulog.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,358 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_Common_ro
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: ro
+  m_SharedData: {fileID: 11400000, guid: 1175993c976c9354b904fe8655a9d07c, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2372206565517688973
+  m_TableData:
+  - m_Id: 1058603011
+    m_Localized: Nivel {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688973
+  - m_Id: 1066991618
+    m_Localized: '{0} energie'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688973
+  - m_Id: 1071185940
+    m_Localized: '{0}  <b>x{1} MONEDE</b>'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688973
+  - m_Id: 1071185941
+    m_Localized: <b>BONUS x{0} REVENDICAT</b>
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688973
+  - m_Id: 1071185942
+    m_Localized: "Vezi o reclam\u0103 ca s\u0103 c\xE2\u0219tigi \xEEn total {0}
+      monede?"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688973
+  - m_Id: 1071185949
+    m_Localized: 'DEBLOCATE: {0} / {1}'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688973
+  - m_Id: 1071185954
+    m_Localized: "URM\u0102TOAREA \xCEN {0}"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688973
+  - m_Id: 1071185956
+    m_Localized: "Ai c\xE2\u0219tigat {0} monede!"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688973
+  - m_Id: 1071185957
+    m_Localized: "Ai c\xE2\u0219tigat +{0} via\u021B\u0103!"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688973
+  - m_Id: 1071185962
+    m_Localized: '{0:0} DAUNE'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688973
+  - m_Id: 1071185963
+    m_Localized: RANG {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688973
+  - m_Id: 1071185964
+    m_Localized: "RANG {0}  \u2022  <color=#FF6666>BLOCAT (NV {1})</color>"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688973
+  - m_Id: 1071185970
+    m_Localized: "CUMP\u0102R\u0102  {0}"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688973
+  - m_Id: 1071185972
+    m_Localized: Cumperi {0} cu {1} monede?
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688973
+  - m_Id: 1071185973
+    m_Localized: NV {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688973
+  - m_Id: 1071185978
+    m_Localized: "RESETARE \xCEN: {0}z {1:D2}o {2:D2}m"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688973
+  - m_Id: 1071185979
+    m_Localized: 'MARELE PREMIU: {0:0}/{1:0}'
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688973
+  - m_Id: 1004077056
+    m_Localized: Da
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1050214400
+    m_Localized: Nu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1058603008
+    m_Localized: "E\u0219ti sigur?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1058603009
+    m_Localized: "Ie\u0219ire"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1058603010
+    m_Localized: Record
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1066991616
+    m_Localized: "\u021Aine ap\u0103sat pentru start"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1066991617
+    m_Localized: "\u021Aine ap\u0103sat \xEEn continuare"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185920
+    m_Localized: Start gratuit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185921
+    m_Localized: "OP\u021AIUNI"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185922
+    m_Localized: "Vibra\u021Bii"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185923
+    m_Localized: "Muzic\u0103"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185924
+    m_Localized: "Limb\u0103"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185925
+    m_Localized: "LIMB\u0102"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185926
+    m_Localized: Surse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185927
+    m_Localized: SURSE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185928
+    m_Localized: 'SURSE:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185929
+    m_Localized: Model 3D Bumerang 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185930
+    m_Localized: Model 3D Bumerang 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185931
+    m_Localized: Rachete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185932
+    m_Localized: Particule
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185933
+    m_Localized: Sunete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185934
+    m_Localized: Model 3D Stickman
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185935
+    m_Localized: VICTORIE!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185936
+    m_Localized: 'Nivel
+
+      finalizat!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185937
+    m_Localized: "Continu\u0103"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185938
+    m_Localized: "VEZI RECLAM\u0102"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185939
+    m_Localized: "\xCENCARC\u0102 RECLAM\u0102"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185943
+    m_Localized: Vezi reclama
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185944
+    m_Localized: Nu, mersi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185945
+    m_Localized: "Nivel\ne\u0219uat!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185946
+    m_Localized: "\xCEncearc\u0103 din nou"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185947
+    m_Localized: "F\u0103r\u0103 energie!\nVezi o reclam\u0103 pentru +1 energie?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185948
+    m_Localized: ALEGE NIVELUL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185950
+    m_Localized: ROATA NOROCULUI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185951
+    m_Localized: "ROTIRE GRATUIT\u0102"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185952
+    m_Localized: "SE \xCENV\xC2RTE..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185953
+    m_Localized: "REVENDIC\u0102"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185955
+    m_Localized: "\xCEnv\xE2rte \u0219i c\xE2\u0219tig\u0103 monede \u0219i vie\u021Bi!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185958
+    m_Localized: "VITEZ\u0102"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185959
+    m_Localized: RETUR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185960
+    m_Localized: DAUNE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185961
+    m_Localized: "RAZ\u0102"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185965
+    m_Localized: ECHIPAT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185966
+    m_Localized: "ECHIPEAZ\u0102"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185967
+    m_Localized: BLOCAT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185968
+    m_Localized: Se deschide reclama...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185969
+    m_Localized: "Vezi 1 reclam\u0103 ca s\u0103 deblochezi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185971
+    m_Localized: IA GRATIS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185974
+    m_Localized: "1 RECLAM\u0102"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185975
+    m_Localized: "DE\u021AINUT"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185976
+    m_Localized: GRATIS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185977
+    m_Localized: "MISIUNI S\u0102PT\u0102M\xC2NALE"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185980
+    m_Localized: REVENDICAT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185981
+    m_Localized: IA PREMIUL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185982
+    m_Localized: "REVENDIC\u0102"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1071185983
+    m_Localized: LUAT
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2372206565517688973
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 
+        m_SharedEntries:
+        - id: 1058603011
+        - id: 1066991618
+        - id: 1071185940
+        - id: 1071185941
+        - id: 1071185942
+        - id: 1071185949
+        - id: 1071185954
+        - id: 1071185956
+        - id: 1071185957
+        - id: 1071185962
+        - id: 1071185963
+        - id: 1071185964
+        - id: 1071185970
+        - id: 1071185972
+        - id: 1071185973
+        - id: 1071185978
+        - id: 1071185979

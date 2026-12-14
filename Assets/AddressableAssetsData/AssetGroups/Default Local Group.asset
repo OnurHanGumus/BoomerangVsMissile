@@ -32,13 +32,18 @@ MonoBehaviour:
     m_Address: Assets/Localization/Fonts/ChakraPetch/ChakraPetch_Dynamic SDF.asset
     m_ReadOnly: 0
     m_SerializedLabels:
+    - Locale-cs
     - Locale-da
     - Locale-fi
+    - Locale-fil
+    - Locale-hu
     - Locale-id
+    - Locale-ms
     - Locale-nl
     - Locale-no
     - Locale-pl
     - Locale-pt
+    - Locale-ro
     - Locale-sv
     - Locale-th
     - Locale-vi
@@ -47,6 +52,8 @@ MonoBehaviour:
     m_Address: Assets/Localization/Fonts/Tektur/Tektur_Dynamic SDF.asset
     m_ReadOnly: 0
     m_SerializedLabels:
+    - Locale-bg
+    - Locale-sr
     - Locale-uk
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c7da6e211b8e2254687b7afade5fd0d0

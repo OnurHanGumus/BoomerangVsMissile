@@ -1,0 +1,176 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: WeeklyTasks_cs
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: cs
+  m_SharedData: {fileID: 11400000, guid: 64c983b4dba62a545b1d94e935ad68b0, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2372206565517688985
+  m_TableData:
+  - m_Id: 370737152
+    m_Localized: "Spl\u0148 c\xEDle ({0}\xD7)"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688985
+  - m_Id: 404291584
+    m_Localized: "Spus\u0165 hru v r\u016Fzn\xE9 dny ({0}\xD7)"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688985
+  - m_Id: 404291585
+    m_Localized: "Dokon\u010Di \xFArove\u0148 ({0}\xD7)"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688985
+  - m_Id: 404291586
+    m_Localized: "Vyhraj v \u0159ad\u011B ({0}\xD7)"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688985
+  - m_Id: 404291587
+    m_Localized: "Rozto\u010D Kolo \u0161t\u011Bst\xED ({0}\xD7)"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688985
+  - m_Id: 404291588
+    m_Localized: "Zni\u010D rakety ({0} ks)"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688985
+  - m_Id: 404291589
+    m_Localized: "Zni\u010D: {1} ({0} ks)"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688985
+  - m_Id: 404291590
+    m_Localized: "Proraz panc\xED\u0159 raket ({0}\xD7)"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688985
+  - m_Id: 404291591
+    m_Localized: "Seber bonus z odm\u011Bnov\xE9 rakety ({0}\xD7)"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688985
+  - m_Id: 404291592
+    m_Localized: "Dos\xE1hni komba \"{1}\" ({0}\xD7)"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688985
+  - m_Id: 404291593
+    m_Localized: "Dokon\u010Di \xFArove\u0148 bez nouzov\xE9ho p\u0159ivol\xE1n\xED
+      ({0}\xD7)"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688985
+  - m_Id: 404291594
+    m_Localized: "Projdi \xFArove\u0148 s bumerangem \"{1}\" ({0}\xD7)"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688985
+  - m_Id: 404291595
+    m_Localized: "Vyhraj s r\u016Fzn\xFDmi bumerangy (po\u010Det: {0})"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688985
+  - m_Id: 404291596
+    m_Localized: "Standardn\xED rakety"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291597
+    m_Localized: "Rychl\xE9 mal\xE9 rakety"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291598
+    m_Localized: "V\xFDbu\u0161n\xE9 rakety"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291599
+    m_Localized: "Obrn\u011Bn\xE9 rakety"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291600
+    m_Localized: "Kazetov\xE9 rakety"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291601
+    m_Localized: "Mini kazetov\xE9 rakety"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291602
+    m_Localized: "T\u011B\u017Ek\xE9 obrn\u011Bn\xE9 rakety Mk.II"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291603
+    m_Localized: "Kazetov\xE9 rakety Mk.II"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291604
+    m_Localized: "Obrn\u011Bn\xE9 rakety Mk.III"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291605
+    m_Localized: "Obrn\u011Bn\xE9 rakety Juggernaut"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291606
+    m_Localized: "Kli\u010Dkuj\xEDc\xED rakety"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291607
+    m_Localized: "Balistick\xE9 rakety Mk.II"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291608
+    m_Localized: "Balistick\xE9 rakety Mk.III"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291609
+    m_Localized: "Balistick\xE9 rakety Apex"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291610
+    m_Localized: "\u0160t\xEDtov\xE9 rakety Aegis"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291611
+    m_Localized: Rakety Aegis Mk.II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291612
+    m_Localized: "Odm\u011Bnov\xE9 z\xE1sobovac\xED rakety"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2372206565517688985
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 
+        m_SharedEntries:
+        - id: 370737152
+        - id: 404291584
+        - id: 404291585
+        - id: 404291586
+        - id: 404291587
+        - id: 404291588
+        - id: 404291589
+        - id: 404291590
+        - id: 404291591
+        - id: 404291592
+        - id: 404291593
+        - id: 404291594
+        - id: 404291595

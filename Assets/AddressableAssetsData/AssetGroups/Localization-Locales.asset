@@ -45,6 +45,12 @@ MonoBehaviour:
     m_SerializedLabels:
     - Locale
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 33ba78f81de470a4eb8b90e6fa908db3
+    m_Address: Hungarian (hu)
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 35098dece4132d24ebabb2dd2c7cec43
     m_Address: French
     m_ReadOnly: 1
@@ -71,6 +77,18 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 3e73fd473bb6ed74a8a7b9a2b892347b
     m_Address: Norwegian (no)
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4531ef7758c701b44a22004efd697f72
+    m_Address: Romanian (ro)
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5ed54cf0dc571594fa7efe7374699560
+    m_Address: Czech (cs)
     m_ReadOnly: 1
     m_SerializedLabels:
     - Locale
@@ -105,8 +123,20 @@ MonoBehaviour:
     m_SerializedLabels:
     - Locale
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8daf75a6d39ee0047aa907b1fc2e95f1
+    m_Address: Filipino (fil)
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 99adfb239fe04bb46986ec9e6b545f9e
     m_Address: Japanese
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9ddafd668be38d743bd3a5c5a30e4f5d
+    m_Address: Bulgarian (bg)
     m_ReadOnly: 1
     m_SerializedLabels:
     - Locale
@@ -119,6 +149,12 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: b5405f119775e064cb1a65cca407a6c5
     m_Address: Chinese (Traditional) (zh-Hant)
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b8413157f1f6c5b4bab86bc571be7978
+    m_Address: Serbian (sr)
     m_ReadOnly: 1
     m_SerializedLabels:
     - Locale
@@ -137,6 +173,12 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: e24d78b4ba99c7749a5df21a95f30519
     m_Address: English
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e615fbcec197db64d9ee3226972a7423
+    m_Address: Malay (ms)
     m_ReadOnly: 1
     m_SerializedLabels:
     - Locale

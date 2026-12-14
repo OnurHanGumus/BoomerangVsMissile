@@ -1,0 +1,647 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Store_Boomerangs_cs
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: cs
+  m_SharedData: {fileID: 11400000, guid: e94f9895c1b287a4d8eaa9ba090d69ca, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 463011840
+    m_Localized: "Klasick\xE9 v\xE9\u010Dko"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566272
+    m_Localized: "Ka\u017Ed\xFD nov\xE1\u010Dek s n\xEDm za\u010D\xEDn\xE1. A i maz\xE1ci
+      ho po\u0159\xE1d nos\xED po ruce."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566273
+    m_Localized: "Zlat\xFD ban\xE1n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566274
+    m_Localized: "Kone\u010Dn\u011B sva\u010Dina, kter\xE1 se sama vr\xE1t\xED do
+      ruky."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566275
+    m_Localized: "Cukrov\xE1 h\u016Flka"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566276
+    m_Localized: "Jedin\xE1 sladkost, u kter\xE9 ti Je\u017E\xED\u0161ek p\u0159ik\xE1\u017Ee
+      ji zahodit."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566277
+    m_Localized: "\u0160a\u0161ek Harlek\xFDn"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 496566278
+    m_Localized: "Kr\xE1l se sm\xE1l, kdy\u017E ho \u0161a\u0161ek hodil. \u0160a\u0161ek
+      se sm\xE1l, kdy\u017E se vr\xE1til."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760576
+    m_Localized: "Melounov\xFD pl\xE1tek"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760577
+    m_Localized: "Sout\u011B\u017Ee v pliv\xE1n\xED pecek byly jen rozcvi\u010Dka."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760578
+    m_Localized: "Dvojit\xE9 chilli"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760579
+    m_Localized: "Tato dvojit\xE1 porce p\xE1l\xED i na zp\xE1te\u010Dn\xED cest\u011B."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760580
+    m_Localized: "V\u011Btev sakury"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760581
+    m_Localized: "Zahr\xE1dk\xE1\u0159sk\xFD spolek u\u017E psal, \u017Ee by ji cht\u011Bl
+      zp\xE1tky."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760582
+    m_Localized: "Tradi\u010Dn\xED kylie"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760583
+    m_Localized: "Jeden z nejrychlej\u0161\xEDch kousk\u016F v z\xE1kladn\xED v\xFDbav\u011B."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760584
+    m_Localized: "R\u016F\u017Eov\xFD donut"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760585
+    m_Localized: "Peka\u0159 tomu zp\xE1te\u010Dn\xEDmu letu \u0159\xEDk\xE1 don\xE1\u0161ka
+      a\u017E do ruky."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760586
+    m_Localized: "Kosti\u010Dkov\xFD bumerang"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760587
+    m_Localized: "Navrhl ho n\u011Bkdo, kdo p\u0159esn\u011B v\xED, jak bol\xED na
+      kostku \u0161l\xE1pnout."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760588
+    m_Localized: Kyber voxel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760589
+    m_Localized: "N\u011Bkde na sv\u011Bt\u011B te\u010F jednomu automatu chyb\xED
+      p\xE1r pixel\u016F."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760590
+    m_Localized: "Pastelov\xE9 origami"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760591
+    m_Localized: "Prvn\xED zku\u0161ebn\xED let vedl rovnou nad katedrou."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760592
+    m_Localized: "Mot\xFDl Morpho"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760593
+    m_Localized: "Cel\xE1 migrace v jednom jedin\xE9m hodu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760594
+    m_Localized: "Karetn\xED eso"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760595
+    m_Localized: "Ka\u017Ed\xFD hod je \u0161ance zahr\xE1t stejnou kartu dvakr\xE1t."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760596
+    m_Localized: "Dvoukrk\xE1 kytara"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760597
+    m_Localized: "M\xE1 r\xE1nu jako po\u0159\xE1dn\u011B p\u0159ebuzen\xFD power
+      akord."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760598
+    m_Localized: Pizza Pepperoni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760599
+    m_Localized: "Rozvoz\xE1k po\u0159\xE1d nech\xE1pe, pro\u010D se mu ka\u017Ed\xE1
+      objedn\xE1vka vrac\xED."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760600
+    m_Localized: "\u017Dralo\u010D\xED ploutev"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760601
+    m_Localized: "Plav\u010D\xEDk vyklidil baz\xE9n. U\u017E zase."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760602
+    m_Localized: "Egyptsk\xFD skarabeus"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760603
+    m_Localized: "Posledn\xED, kdo si ho p\u016Fj\u010Dil, nechal vzkaz v hieroglyfech,
+      \u017Ee ho ur\u010Dit\u011B vr\xE1t\xED."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760604
+    m_Localized: "Bambusov\xFD v\xFDhonek"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760605
+    m_Localized: "Panda podala reklamaci a \u017E\xE1d\xE1 okam\u017Eit\xE9 sta\u017Een\xED
+      z ob\u011Bhu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760606
+    m_Localized: "Vesm\xEDrn\xE1 mlhovina"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760607
+    m_Localized: "Astronom ji hodil k no\u010Dn\xED obloze. Na chv\xEDli se s n\xED
+      rozto\u010Dily i hv\u011Bzdy."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760608
+    m_Localized: "Kyber ekvaliz\xE9r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760609
+    m_Localized: "Naho\u010F beat. A chytej ho cestou zp\u011Bt."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760610
+    m_Localized: "Oce\xE1nsk\xFD delf\xEDn"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760611
+    m_Localized: "Nau\u010Dil se ten trik za jedno odpoledne. Te\u010F po ka\u017Ed\xE9m
+      chycen\xED \u010Dek\xE1 rybu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760612
+    m_Localized: Retro vinyl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760613
+    m_Localized: "Ka\u017Ed\xFD hod kon\u010D\xED t\xEDm, \u017Ee DJ nasad\xED tu
+      samou desku znovu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760614
+    m_Localized: "Vzdu\u0161n\xFD sp\xE1r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760615
+    m_Localized: "Testovac\xED pilot \u0159\xEDk\xE1, \u017Ee l\xE9t\xE1 par\xE1dn\u011B.
+      Te\u010F ho chce zp\xE1tky na sv\xE9 letadlo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760616
+    m_Localized: "\u010Cty\u0159list\xFD X-k\u0159\xED\u017E"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760617
+    m_Localized: "Vr\xE1t\xED se d\u0159\xEDv, ne\u017E stihne\u0161 \u0159\xEDct:
+      'Tady je zakopan\xFD poklad.'"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760618
+    m_Localized: "Asymetrick\xE1 kosa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760619
+    m_Localized: "M\xE1 drtiv\xFD \xFAder a s n\xE1vratem si d\xE1v\xE1 po\u0159\xE1dn\u011B
+      na\u010Das."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760620
+    m_Localized: "P\u0159\xEDzra\u010Dn\xFD pl\xE1\u0161\u0165"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760621
+    m_Localized: "Krej\u010D\xED p\u0159\xEDsah\xE1, \u017Ee zku\u0161ebn\xED kabinka
+      byla \xFApln\u011B pr\xE1zdn\xE1."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760622
+    m_Localized: "Hlubok\xE1 Omega"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760623
+    m_Localized: "Vyn\xE1lezce ji pojmenoval Omega a ode\u0161el do d\u016Fchodu.
+      Do ob\u011Bda byl zp\xE1tky u ponku."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760624
+    m_Localized: "Zvratn\xE1 S-vlna"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760625
+    m_Localized: "Vylet\xED z ruky bleskov\u011B a rozd\xE1v\xE1 tvrd\xE9 r\xE1ny."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760626
+    m_Localized: "Skl\xE1dac\xED n\u016F\u017Eky"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760627
+    m_Localized: "Ve \u0161kole \u0159\xEDkali, \u017Ee se s n\u016F\u017Ekami nem\xE1
+      b\u011Bhat. O l\xE9t\xE1n\xED nikdo nic ne\u0159\xEDkal."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760628
+    m_Localized: "Dvojit\xFD kl\xED\u010D"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760629
+    m_Localized: "Poctiv\xFD kus \u017Eeleza od mechanika, kter\xFD \xFA\u010Dtuje
+      podle po\u010Dtu prom\xE1\u010Dklin."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760630
+    m_Localized: Chapadlo chobotnice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760631
+    m_Localized: "N\u011Bkde v hlubin\xE1ch chobotnice po\u0159\xE1d po\u010D\xEDt\xE1
+      jen do sedmi."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760632
+    m_Localized: "Kmenov\xFD tesan\xFD k\xE1men"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760633
+    m_Localized: "Tref\xED t\u011B jako \u0161utr, o kter\xE9m ti \u0159\xEDkali,
+      a\u0165 ho rad\u0161i polo\u017E\xED\u0161."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760634
+    m_Localized: "Kmenov\xE9 k\u0159\xEDdlo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760635
+    m_Localized: "V\xEDtr ho vyzval na z\xE1vod. Te\u010F ten v\xEDtr \u017E\xE1d\xE1
+      odvetu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760636
+    m_Localized: "Kotou\u010D cirkul\xE1rky"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760637
+    m_Localized: "Truhl\xE1\u0159 n\xE1m ho p\u016Fj\u010Dil na v\xEDkend. Kuchy\u0148
+      m\xE1 dodnes rozd\u011Blanou."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760638
+    m_Localized: "Dvojit\xE1 samurajsk\xE1 katana"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760639
+    m_Localized: "Mistr cel\xFD \u017Eivot piloval hod. U\u010Dedn\xEDk po\u0159\xE1d
+      tr\xE9nuje chyt\xE1n\xED."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760640
+    m_Localized: "Dvojit\xFD kel"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760641
+    m_Localized: "Mamut by si s tebou r\xE1d promluvil o t\xE9 smlouv\u011B o v\xFDp\u016Fj\u010Dce."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760642
+    m_Localized: "Pir\xE1tsk\xE9 kormidlo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 500760643
+    m_Localized: "Kapit\xE1n ho hodil jednou. Pos\xE1dka dodnes pluje v kruz\xEDch."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954880
+    m_Localized: "Krab\xED klepeta"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954881
+    m_Localized: "Krab tomu \u0159\xEDk\xE1 lehk\xE9 \u0161t\xEDpnut\xED. Rakety
+      maj\xED jin\xFD n\xE1zor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954882
+    m_Localized: "Litinov\xE1 p\xE1nev"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954883
+    m_Localized: "Sn\xEDdan\u011B se pod\xE1v\xE1 s p\u0159\xEDlohou \u010Derstv\xFDch
+      prom\xE1\u010Dklin."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954884
+    m_Localized: "Stealth netop\xFD\u0159\xED k\u0159\xEDdlo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954885
+    m_Localized: "Pos\xE1dka hang\xE1ru ho ztratila p\u0159i testu maskov\xE1n\xED.
+      Veden\xED to uznalo jako \xFAsp\u011B\u0161nou zkou\u0161ku."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954886
+    m_Localized: "L\xE9taj\xEDc\xED kruh Halo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954887
+    m_Localized: "Prolet\u011Bl tak rychle, \u017Ee cel\xFD z\xE1znam je jen dav
+      k\u0159i\u010D\xEDc\xED: 'T\xFDjo!'"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954888
+    m_Localized: "M\u011Bs\xED\u010Dn\xED srpek"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954889
+    m_Localized: "Hv\u011Bzd\xE1\u0159 p\u0159\xEDsah\xE1, \u017Ee v\u010Dera byl
+      \xFApln\u011Bk o pozn\xE1n\xED pln\u011Bj\u0161\xED."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954890
+    m_Localized: "Vikingsk\xE1 sekera"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954891
+    m_Localized: "Pos\xE1dka sly\u0161ela tu r\xE1nu a\u017E na druh\xE9m b\u0159ehu
+      fjordu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954892
+    m_Localized: "Ryt\xED\u0159sk\xFD me\u010D"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954893
+    m_Localized: "Kr\xE1lovsk\xFD kov\xE1\u0159 \u0159\xEDk\xE1, \u017Ee je to me\u010D,
+      kde se oba konce h\xE1daj\xED, kter\xFD je \u0161pi\u010Dka."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954894
+    m_Localized: "Kyberpunkov\xFD neon"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954895
+    m_Localized: "Vrac\xED se tak rychle, \u017Ee chytne dv\u011B pokuty za rychlost
+      v t\xE9 sam\xE9 ulici."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954896
+    m_Localized: Kytara Flying-V
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954897
+    m_Localized: "Bed\u0148\xE1k p\u0159ed ka\u017Ed\xFDm p\u0159\xEDdavkem \u0159ve:
+      'Hlavy dol\u016F!'"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954898
+    m_Localized: "Pir\xE1tsk\xE1 kotva"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954899
+    m_Localized: "Kapit\xE1n ji hodil p\u0159es palubu. Od t\xE9 doby lo\u010F u\u017E
+      nikdy nest\xE1la na m\xEDst\u011B."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954900
+    m_Localized: "Podkova Divok\xE9ho z\xE1padu"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954901
+    m_Localized: "\u010Celed\xEDni ve st\xE1ji se proti n\xED u\u017E d\xE1vno p\u0159estali
+      s\xE1zet."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954902
+    m_Localized: "Toxick\xE1 zombie kost"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954903
+    m_Localized: "Pes ji zakopal t\u0159ikr\xE1t. Poka\u017Ed\xE9 se sama vyhrabala
+      zp\u011Bt."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954904
+    m_Localized: "Nind\u017Ea kunai \u0161uriken"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954905
+    m_Localized: "Vrac\xED se tak bleskov\u011B, \u017Ee nejv\u011Bt\u0161\xED um\u011Bn\xED
+      je ho v\u016Fbec chytit."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954906
+    m_Localized: "Steampunkov\xE9 kolo a p\xEDst"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954907
+    m_Localized: "Na to, \u017Ee vznikl ze zbyl\xFDch \u0161roubk\u016F, rozd\xE1v\xE1
+      p\u0159ekvapiv\u011B tvrd\xE9 r\xE1ny."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954908
+    m_Localized: "Azt\xE9ck\xFD nefritov\xFD had"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954909
+    m_Localized: "Str\xE1\u017Ece chr\xE1mu nech\xE1v\xE1 ka\u017Ed\xFD ve\u010Der
+      otev\u0159en\xE9 okno, aby se m\u011Bl kudy vr\xE1tit."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954910
+    m_Localized: "Sci-fi raketov\xE1 tryska"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954911
+    m_Localized: "\u0158\xEDdic\xED st\u0159edisko stihne sotva zatleskat a u\u017E
+      je zp\xE1tky na ramp\u011B."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954912
+    m_Localized: "Obsidi\xE1nov\xFD chrli\u010D"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954913
+    m_Localized: "Na katedr\xE1le te\u010F zeje jedna n\xE1padn\u011B pr\xE1zdn\xE1
+      \u0159\xEDmsa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954914
+    m_Localized: "Mini l\xE9taj\xEDc\xED tal\xED\u0159 (UFO)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954915
+    m_Localized: "Rychl\xFD let tam, lehk\xFD dotyk. Mimozem\u0161\u0165ani se prost\u011B
+      p\u0159ilet\u011Bli pod\xEDvat."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954916
+    m_Localized: "Retro ark\xE1dov\xFD polygon"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954917
+    m_Localized: "Jeden kluk p\u0159\xEDsah\xE1, \u017Ee mu vylet\u011Bl z obrazovky,
+      kdy\u017E poko\u0159il 99. \xFArove\u0148."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954918
+    m_Localized: "Jedovat\xE1 pralesni\u010Dka"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954919
+    m_Localized: "Ter\xE1rium te\u010F m\xE1 v\xEDko se dv\u011Bma visac\xEDmi z\xE1mky."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954920
+    m_Localized: "Nebesk\xFD hn\u011Bv"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954921
+    m_Localized: "Bleskov\xFD n\xE1vrat znamen\xE1 p\u0159ekvapiv\u011B kr\xE1tkou
+      ob\u011B\u017Enou dr\xE1hu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954922
+    m_Localized: "Ametystov\xE1 dr\xFAza"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954923
+    m_Localized: "V suven\xFDrech ji prod\xE1vali jako t\u011B\u017E\xEDtko. St\u016Fl
+      to vydr\u017Eel sotva t\xFDden."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954924
+    m_Localized: "Mosazn\xE1 v\u011Btrn\xE1 r\u016F\u017Eice"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954925
+    m_Localized: "St\u0159elka jako by v\u017Edycky ukazovala zp\xE1tky do tv\xE9
+      dlan\u011B."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954926
+    m_Localized: "Bionick\xE1 kyber p\xE1te\u0159"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954927
+    m_Localized: "Robot si postavil hlavu p\u0159esn\u011B jednou. Pak si n\u011Bkdo
+      p\u016Fj\u010Dil jeho p\xE1te\u0159."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954928
+    m_Localized: Batarang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954929
+    m_Localized: "Na to, \u017Ee se v\xE1lel na p\u016Fd\u011B mezi haramp\xE1d\xEDm,
+      m\xE1 po\u0159\xE1dnou p\xE1ru."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954930
+    m_Localized: "Sope\u010Dn\xE9 magma"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954931
+    m_Localized: "Sopka chce sv\u016Fj obl\xEDben\xFD \u0161utr zp\xE1tky."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954932
+    m_Localized: "Ledovcov\xFD st\u0159ep"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954933
+    m_Localized: "N\u011Bkdo ho od\u0161t\xEDpl z ledovce a nalepil na n\u011Bj cedulku
+      'zbytky k dojeden\xED'."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954934
+    m_Localized: "Kruh ohn\u011B a ledu"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954935
+    m_Localized: "H\xE1dka o termostat se kone\u010Dn\u011B vymkla z rukou."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954936
+    m_Localized: "Zlat\xFD \u010Dakram"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954937
+    m_Localized: "Vrac\xED se tak rychle, \u017Ee darovat ho n\u011Bkomu d\xE1 po\u0159\xE1dn\u011B
+      zabrat."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954938
+    m_Localized: "M\xFDtick\xE9 dra\u010D\xED k\u0159\xEDdlo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954939
+    m_Localized: "Cel\xFDch sto let se ho nikdo neodv\xE1\u017Eil hodit. A pak se
+      drak probudil."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954940
+    m_Localized: "\u017Dihadlo pou\u0161tn\xEDho \u0161t\xEDra"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954941
+    m_Localized: "Pou\u0161tn\xED pr\u016Fvodci si po jeho dopadu rad\u011Bji v\u017Edycky
+      vyklepou boty."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954942
+    m_Localized: "Hrdin\u016Fv hv\u011Bzdn\xFD \u0161t\xEDt"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954943
+    m_Localized: "Vrac\xED se p\u0159\xEDli\u0161 rychle na to, aby kdy skon\u010Dil
+      ve ztr\xE1t\xE1ch a n\xE1lezech."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954944
+    m_Localized: "Bou\u0159kov\xE9 kladivo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 504954945
+    m_Localized: "Ude\u0159\xED takovou silou, \u017Ee i hrom m\xE1 zpo\u017Ed\u011Bn\xED."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-Asset-Tables-Serbian (sr)
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Localization-Asset-Tables-Serbian (sr)
+  m_GUID: 930b2a497d11c1140945043a52335bee
+  m_SerializeEntries:
+  - m_GUID: 97c013b32f334ae4fb47d9e422d0be61
+    m_Address: UI_Fonts_sr
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-sr
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: e95a1fbec3759b145a188fe363235df0, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: c80fab7b3df9447489325bd4793538f2, type: 2}
+    - {fileID: 11400000, guid: fe1d5e8bd6818ed409b574d9b3a051a7, type: 2}
+    - {fileID: 11400000, guid: fa6f9415a872f674cb6a5237a32f6a95, type: 2}

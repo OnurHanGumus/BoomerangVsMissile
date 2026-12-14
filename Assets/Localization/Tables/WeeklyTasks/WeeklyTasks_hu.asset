@@ -1,0 +1,175 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: WeeklyTasks_hu
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: hu
+  m_SharedData: {fileID: 11400000, guid: 64c983b4dba62a545b1d94e935ad68b0, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2372206565517688986
+  m_TableData:
+  - m_Id: 370737152
+    m_Localized: "Teljes\xEDts {0} c\xE9lt"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688986
+  - m_Id: 404291584
+    m_Localized: "L\xE9pj be a j\xE1t\xE9kba {0} napon"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688986
+  - m_Id: 404291585
+    m_Localized: "Teljes\xEDts {0} p\xE1ly\xE1t"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688986
+  - m_Id: 404291586
+    m_Localized: "Nyerj meg {0} p\xE1ly\xE1t egym\xE1s ut\xE1n"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688986
+  - m_Id: 404291587
+    m_Localized: "P\xF6rgesd meg a Szerencsekereket {0} alkalommal"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688986
+  - m_Id: 404291588
+    m_Localized: "Semmis\xEDts meg {0} rak\xE9t\xE1t"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688986
+  - m_Id: 404291589
+    m_Localized: Robbants fel {0} {1}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688986
+  - m_Id: 404291590
+    m_Localized: "T\xF6rj sz\xE9t {0} rak\xE9tap\xE1nc\xE9lt"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688986
+  - m_Id: 404291591
+    m_Localized: "Gy\u0171jts be {0} jutalomrak\xE9ta-b\xF3nuszt"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688986
+  - m_Id: 404291592
+    m_Localized: "\xC9rj el \"{1}\" komb\xF3t {0} alkalommal"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688986
+  - m_Id: 404291593
+    m_Localized: "Teljes\xEDts {0} p\xE1ly\xE1t v\xE9szvisszah\xEDv\xE1s n\xE9lk\xFCl"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688986
+  - m_Id: 404291594
+    m_Localized: "Teljes\xEDts {0} p\xE1ly\xE1t ezzel: \"{1}\""
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688986
+  - m_Id: 404291595
+    m_Localized: "Teljes\xEDts p\xE1ly\xE1kat {0} k\xFCl\xF6nb\xF6z\u0151 bumer\xE1nggal"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688986
+  - m_Id: 404291596
+    m_Localized: "alaprak\xE9t\xE1t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291597
+    m_Localized: "gyors kisrak\xE9t\xE1t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291598
+    m_Localized: "robban\xF3 rak\xE9t\xE1t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291599
+    m_Localized: "p\xE1nc\xE9lozott rak\xE9t\xE1t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291600
+    m_Localized: "f\xFCrtrak\xE9t\xE1t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291601
+    m_Localized: "mini f\xFCrtrak\xE9t\xE1t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291602
+    m_Localized: "neh\xE9zp\xE1nc\xE9los Mk.II rak\xE9t\xE1t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291603
+    m_Localized: "Mk.II f\xFCrtrak\xE9t\xE1t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291604
+    m_Localized: "p\xE1nc\xE9lozott Mk.III rak\xE9t\xE1t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291605
+    m_Localized: "kolosszus p\xE1nc\xE9los rak\xE9t\xE1t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291606
+    m_Localized: "cikkcakkrak\xE9t\xE1t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291607
+    m_Localized: "ballisztikus Mk.II rak\xE9t\xE1t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291608
+    m_Localized: "ballisztikus Mk.III rak\xE9t\xE1t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291609
+    m_Localized: "cs\xFAcs ballisztikus rak\xE9t\xE1t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291610
+    m_Localized: "Aegis pajzsos rak\xE9t\xE1t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291611
+    m_Localized: "Aegis Mk.II rak\xE9t\xE1t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291612
+    m_Localized: "jutalomrak\xE9t\xE1t"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2372206565517688986
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 
+        m_SharedEntries:
+        - id: 370737152
+        - id: 404291584
+        - id: 404291585
+        - id: 404291586
+        - id: 404291587
+        - id: 404291588
+        - id: 404291589
+        - id: 404291590
+        - id: 404291591
+        - id: 404291592
+        - id: 404291593
+        - id: 404291594
+        - id: 404291595

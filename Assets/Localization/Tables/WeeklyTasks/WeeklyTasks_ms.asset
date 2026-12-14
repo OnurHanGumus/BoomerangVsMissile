@@ -1,0 +1,175 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: WeeklyTasks_ms
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: ms
+  m_SharedData: {fileID: 11400000, guid: 64c983b4dba62a545b1d94e935ad68b0, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2372206565517688983
+  m_TableData:
+  - m_Id: 370737152
+    m_Localized: Selesaikan {0} objektif
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688983
+  - m_Id: 404291584
+    m_Localized: Log masuk permainan selama {0} hari
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688983
+  - m_Id: 404291585
+    m_Localized: Selesaikan {0} tahap
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688983
+  - m_Id: 404291586
+    m_Localized: Menang {0} tahap berturut-turut
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688983
+  - m_Id: 404291587
+    m_Localized: Putar Roda Tuah sebanyak {0} kali
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688983
+  - m_Id: 404291588
+    m_Localized: Musnahkan {0} peluru berpandu
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688983
+  - m_Id: 404291589
+    m_Localized: Letupkan {0} {1}
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688983
+  - m_Id: 404291590
+    m_Localized: Pecahkan {0} perisai peluru berpandu
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688983
+  - m_Id: 404291591
+    m_Localized: Kumpul {0} kuasa Peluru Berpandu Ganjaran
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688983
+  - m_Id: 404291592
+    m_Localized: Capai kombo "{1}" sebanyak {0} kali
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688983
+  - m_Id: 404291593
+    m_Localized: Selesaikan {0} tahap tanpa Panggil Balik Kecemasan
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688983
+  - m_Id: 404291594
+    m_Localized: Lepasi {0} tahap guna "{1}"
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688983
+  - m_Id: 404291595
+    m_Localized: Lepasi tahap guna {0} bumerang berbeza
+    m_Metadata:
+      m_Items:
+      - rid: 2372206565517688983
+  - m_Id: 404291596
+    m_Localized: Peluru Berpandu Biasa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291597
+    m_Localized: Peluru Berpandu Kecil Laju
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291598
+    m_Localized: Peluru Berpandu Peletup
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291599
+    m_Localized: Peluru Berpandu Berperisai
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291600
+    m_Localized: Peluru Berpandu Kluster
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291601
+    m_Localized: Peluru Berpandu Kluster Mini
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291602
+    m_Localized: Peluru Berpandu Perisai Berat Mk.II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291603
+    m_Localized: Peluru Berpandu Kluster Mk.II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291604
+    m_Localized: Peluru Berpandu Berperisai Mk.III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291605
+    m_Localized: Peluru Berpandu Perisai Juggernaut
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291606
+    m_Localized: Peluru Berpandu Zigzag
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291607
+    m_Localized: Peluru Berpandu Balistik Mk.II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291608
+    m_Localized: Peluru Berpandu Balistik Mk.III
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291609
+    m_Localized: Peluru Berpandu Balistik Apex
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291610
+    m_Localized: Peluru Berpandu Perisai Aegis
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291611
+    m_Localized: Peluru Berpandu Aegis Mk.II
+    m_Metadata:
+      m_Items: []
+  - m_Id: 404291612
+    m_Localized: Peluru Berpandu Bekalan Ganjaran
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2372206565517688983
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 
+        m_SharedEntries:
+        - id: 370737152
+        - id: 404291584
+        - id: 404291585
+        - id: 404291586
+        - id: 404291587
+        - id: 404291588
+        - id: 404291589
+        - id: 404291590
+        - id: 404291591
+        - id: 404291592
+        - id: 404291593
+        - id: 404291594
+        - id: 404291595
