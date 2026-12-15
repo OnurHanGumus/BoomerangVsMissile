@@ -15,8 +15,9 @@ MonoBehaviour:
   Data:
     Id: 13
     Title: Pirate Anchor
-    Description: The captain tossed it overboard. That was the last time the ship stayed put.
-    Price: 58000
+    Description: The captain tossed it overboard. That was the last time the ship
+      stayed put.
+    Price: 150000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 9d041c3ec2a546f2a557e9795e6b31b9, type: 3}
     Prefab: {fileID: 668118317709568152, guid: 3475129e998325b43b99be3e22ee479e, type: 3}

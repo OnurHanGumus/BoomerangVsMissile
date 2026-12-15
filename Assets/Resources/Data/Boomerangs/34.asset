@@ -15,8 +15,9 @@ MonoBehaviour:
   Data:
     Id: 47
     Title: Circular Saw Blade
-    Description: The carpenter lent it to us for the weekend. His kitchen is still half finished.
-    Price: 37000
+    Description: The carpenter lent it to us for the weekend. His kitchen is still
+      half finished.
+    Price: 78000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: 2f2518739d4d46f392e85826f3373021, type: 3}
     Prefab: {fileID: 4924537472292902923, guid: 247c8b961647a3641af92c8cb66800a7, type: 3}

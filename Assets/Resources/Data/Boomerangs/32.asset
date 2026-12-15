@@ -16,7 +16,7 @@ MonoBehaviour:
     Id: 35
     Title: Tribal Carved Stone
     Description: It hits like a rock somebody was told to put down.
-    Price: 41000
+    Price: 78000
     PurchaseMethod: 0
     Icon: {fileID: 21300000, guid: f2569f79af6849a689181a71df85423d, type: 3}
     Prefab: {fileID: 6474647946602099141, guid: 356e8941f8a31f94986e180a6dac4e28, type: 3}
