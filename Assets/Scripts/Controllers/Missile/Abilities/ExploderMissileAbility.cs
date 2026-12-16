@@ -133,7 +133,6 @@ namespace Controllers.Missile.Abilities
                     float distanceX = Mathf.Abs(other.transform.position.x - currentX);
                     if (distanceX <= checkWidth)
                     {
-                        Debug.Log($"[ExploderMissileAbility] Path blocked! Detected missile '{other.name}' below at pos ({other.transform.position.x:F2}, {other.transform.position.y:F2}). DistanceX: {distanceX:F2} <= {checkWidth:F2}");
                         return false; // Path blocked!
                     }
                 }
@@ -159,7 +158,6 @@ namespace Controllers.Missile.Abilities
                 {
                     if (otherMissile.gameObject.activeInHierarchy && otherMissile.gameObject.activeSelf && !otherMissile.IsDead)
                     {
-                        Debug.Log($"[ExploderMissileAbility] Physics OverlapBox detected obstacle '{otherMissile.name}' on path!");
                         return false; // Path blocked!
                     }
                 }

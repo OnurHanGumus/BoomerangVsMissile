@@ -316,7 +316,6 @@ namespace Managers
             var levelData = _data.MissileData[_levelId];
             var typeList = levelData.MissileTypeList;
             int typeCount = typeList != null ? typeList.Count : 0;
-            Debug.Log("type count: " + typeCount);
             if (typeCount == 0)
             {
                 return;
@@ -409,7 +408,6 @@ namespace Managers
             if (!isTutorial)
             {
                 _additionalClusterMissiles += (childCount);
-                Debug.Log("cluster +1");
                 BroadcastWaveProgress();
             }
         }
@@ -420,7 +418,6 @@ namespace Managers
             {
                 ++_destroyedMissileCount;
             }
-            Debug.Log("destroyed missile count: " + _destroyedMissileCount + " additional: " + _additionalClusterMissiles + "\n instantiated missile count: " + _index);
             BroadcastWaveProgress();
             CheckWinCondition();
         }
@@ -470,7 +467,6 @@ namespace Managers
         private void OnExploderMissileCreated()
         {
             ++_index;
-            Debug.Log("exploder created, index is increased 1");
         }
 
         private void OnLevelSuccess()

@@ -296,8 +296,6 @@ namespace Managers
             _currentEnergy = newEnergy;
             _nextRestoreUtcTicks = nextRestoreUtcTicks;
             BroadcastState(true);
-
-            Debug.Log($"[EnergyManager] Added +{amount} Energy. Current Energy: {_currentEnergy}/{maxEnergy}");
         }
 
         private int OnGetCurrentEnergy()

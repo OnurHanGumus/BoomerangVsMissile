@@ -118,11 +118,6 @@ namespace Managers
             OnInitializeLevel();
         }
 
-        private void OnEnable()
-        {
-            Debug.Log(_currentLevelId);
-        }
-
         private void OnNextLevel()
         {
             if (_nextLevelId < 0) return;
