@@ -23,8 +23,26 @@ MonoBehaviour:
       MinLevel: 35
       CoinReward: 25
     - Tier: 2
-      MinLevel: 160
+      MinLevel: 65
       CoinReward: 50
     - Tier: 3
-      MinLevel: 400
+      MinLevel: 90
       CoinReward: 100
+    - Tier: 4
+      MinLevel: 150
+      CoinReward: 300
+    - Tier: 5
+      MinLevel: 280
+      CoinReward: 500
+    - Tier: 6
+      MinLevel: 340
+      CoinReward: 750
+    - Tier: 7
+      MinLevel: 450
+      CoinReward: 1000
+    - Tier: 8
+      MinLevel: 540
+      CoinReward: 1250
+    - Tier: 9
+      MinLevel: 620
+      CoinReward: 1500
