@@ -44,7 +44,7 @@ namespace Managers
         private int _currentLevelId;
         private LevelData _data;
         private int _currentModdedLevel = 0;
-        private bool _isLevelSuccessful = false;
+        private int _nextLevelId = -1;
         #endregion
 
         #endregion
@@ -104,7 +104,11 @@ namespace Managers
 
         private void OnLevelSuccessful()
         {
-            _isLevelSuccessful = true;
+            if (_nextLevelId >= 0) return;
+
+            // Save the unlock with the reward, keeping this attempt's IDs for tutorial and win UI listeners.
+            _nextLevelId = _currentLevelId == _maxReachedLevelId ? _maxReachedLevelId + 1 : _maxReachedLevelId;
+            ScoreSignals.Instance.onGrantLevelReward(_currentLevelId, _nextLevelId);
         }
 
         #endregion
@@ -121,17 +125,9 @@ namespace Managers
 
         private void OnNextLevel()
         {
-            if (_currentLevelId != _maxReachedLevelId)
-            {
-                _currentLevelId = _maxReachedLevelId;
-            }
-            else
-            {
-                _maxReachedLevelId++;
-                _currentLevelId = _maxReachedLevelId;
-                SaveSignals.Instance.onSave(_maxReachedLevelId, SaveLoadStates.Level, SaveFiles.SaveFile);
-            }
+            if (_nextLevelId < 0) return;
 
+            _currentLevelId = _nextLevelId;
             CoreGameSignals.Instance.onRestartLevel();
         }
 
@@ -143,10 +139,16 @@ namespace Managers
 
         private void OnRestartLevel()
         {
+            // Any exit from the results screen must retain the already saved unlock.
+            if (_nextLevelId >= 0)
+            {
+                _maxReachedLevelId = _nextLevelId;
+                _nextLevelId = -1;
+            }
+
             CoreGameSignals.Instance.onClearActiveLevel();
             CoreGameSignals.Instance.onReset();
             CoreGameSignals.Instance.onLevelInitialize();
-            _isLevelSuccessful = false;
         }
 
         private int OnGetLevelId()

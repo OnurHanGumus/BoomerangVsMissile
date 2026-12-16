@@ -18,6 +18,17 @@ MonoBehaviour:
     MinFullSpins: 5
     MaxFullSpins: 7
     JitterDegrees: 9
+    CoinMultipliers:
+      Tier1: 1
+      Tier2: 2
+      Tier3: 3
+      Tier4: 4
+      Tier5: 6
+      Tier6: 10
+      Tier7: 15
+      Tier8: 20
+      Tier9: 25
+      Tier10: 30
     Sectors:
     - PrizeType: 0
       Amount: 100

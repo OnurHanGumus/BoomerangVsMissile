@@ -89,8 +89,8 @@ namespace Managers
             ScoreSignals.Instance.onGetLastLevelReward += OnGetLastLevelReward;
             ScoreSignals.Instance.onGetLevelRewardBoostTotal += GetLevelRewardBoostTotal;
             ScoreSignals.Instance.onTryClaimLevelRewardBoost += TryClaimLevelRewardBoost;
-            CoreGameSignals.Instance.onLevelSuccessful += OnLevelSuccessful;
-            CoreGameSignals.Instance.onNextLevel += OnNextLevel;
+            ScoreSignals.Instance.onGrantLevelReward += OnGrantLevelReward;
+            FortuneWheelSignals.Instance.onGrantWheelCoins += OnGrantWheelCoins;
             CoreGameSignals.Instance.onRestartLevel += OnRestartLevel;
         }
 
@@ -107,8 +107,8 @@ namespace Managers
             ScoreSignals.Instance.onGetLastLevelReward -= OnGetLastLevelReward;
             ScoreSignals.Instance.onGetLevelRewardBoostTotal -= GetLevelRewardBoostTotal;
             ScoreSignals.Instance.onTryClaimLevelRewardBoost -= TryClaimLevelRewardBoost;
-            CoreGameSignals.Instance.onLevelSuccessful -= OnLevelSuccessful;
-            CoreGameSignals.Instance.onNextLevel -= OnNextLevel;
+            ScoreSignals.Instance.onGrantLevelReward -= OnGrantLevelReward;
+            FortuneWheelSignals.Instance.onGrantWheelCoins -= OnGrantWheelCoins;
             CoreGameSignals.Instance.onRestartLevel -= OnRestartLevel;
         }
 
@@ -133,15 +133,15 @@ namespace Managers
             }
         }
 
-        private void OnLevelSuccessful()
+        private void OnGrantLevelReward(int currentLevel, int unlockedLevelId)
         {
             GrantThrowBonuses();
-            int currentLevel = LevelSignals.Instance.onGetLevelId();
             _lastLevelReward = _levelRewardData.GetRewardForLevel(currentLevel);
             _winsSinceRewardOffer = (_winsSinceRewardOffer + 1) % RewardOfferInterval;
-            SaveSignals.Instance.onSave(_winsSinceRewardOffer, SaveLoadStates.WinsSinceRewardOffer, SaveFiles.SaveFile);
+            int newBalance = Money + _lastLevelReward;
+            SaveSignals.Instance.onSaveLevelClear(unlockedLevelId, newBalance, _winsSinceRewardOffer);
             _rewardOfferLevelId = _winsSinceRewardOffer == 0 ? currentLevel : -1;
-            OnScoreIncrease(ScoreTypeEnums.Money, _lastLevelReward);
+            Money = newBalance;
             ScoreSignals.Instance.onLevelRewardGranted(_lastLevelReward);
         }
 
@@ -190,9 +190,11 @@ namespace Managers
             SaveSignals.Instance.onSave(Money, SaveLoadStates.Money, SaveFiles.SaveFile);
         }
 
-        private void OnNextLevel()
+        private void OnGrantWheelCoins(int amount, long spinUtcTicks)
         {
-            SaveSignals.Instance.onSave(Money, SaveLoadStates.Money, SaveFiles.SaveFile);
+            int newBalance = Money + amount;
+            SaveSignals.Instance.onSaveWheelCoins(newBalance, spinUtcTicks);
+            Money = newBalance;
         }
 
         private int OnGetMoney()

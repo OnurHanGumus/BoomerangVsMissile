@@ -11,7 +11,10 @@ namespace Signals
     public class SaveSignals : MonoSingleton<SaveSignals>
     {
         public UnityAction<int, SaveLoadStates, SaveFiles> onSave = delegate { };
+        public UnityAction<int, int, int> onSaveLevelClear = delegate { };
         public UnityAction<int, int> onSaveLevelRewardBoost = delegate { };
+        public UnityAction<int, long> onSaveWheelCoins = delegate { };
+        public UnityAction<int, long, long> onSaveWheelEnergy = delegate { };
         public UnityAction<long, SaveLoadStates, SaveFiles> onSaveLong = delegate { };
         public UnityAction<int, SaveLoadStates, SaveFiles> onChangeSoundState = delegate { };
         public UnityAction<int, SaveLoadStates, SaveFiles> onChangePitchState = delegate { };

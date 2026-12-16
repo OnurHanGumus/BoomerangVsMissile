@@ -298,7 +298,24 @@ namespace Managers
                 cdBoomerangs,
                 missileData,
                 commentsData);
+            ApplyWeeklyRewards(playerLevel);
             _isDirty = true;
+        }
+
+        private void ApplyWeeklyRewards(int playerLevel)
+        {
+            BoomerangTierEnums tier = BoomerangTierEnums.Tier10;
+            while (tier > BoomerangTierEnums.Tier1 && playerLevel < cdBoomerangs.GetRequiredUnlockLevel(tier))
+            {
+                tier--;
+            }
+
+            int multiplier = _configData.CoinMultipliers.GetMultiplier(tier);
+            foreach (WeeklyTaskProgressData task in _state.Tasks)
+            {
+                task.Reward *= multiplier;
+            }
+            _state.GrandPrizeReward = _configData.GrandPrizeReward * multiplier;
         }
         #endregion
 
@@ -654,7 +671,7 @@ namespace Managers
 
         private int OnGetGrandPrizeReward()
         {
-            return _configData != null ? _configData.GrandPrizeReward : 1500;
+            return _state.GrandPrizeReward >= 0 ? _state.GrandPrizeReward : _configData.GrandPrizeReward;
         }
 
         private long OnGetRemainingSeconds()

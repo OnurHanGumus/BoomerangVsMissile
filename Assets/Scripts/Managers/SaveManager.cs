@@ -34,7 +34,10 @@ namespace Managers
         private void SubscribeEvents()
         {
             SaveSignals.Instance.onSave += OnSaveData;
+            SaveSignals.Instance.onSaveLevelClear += OnSaveLevelClear;
             SaveSignals.Instance.onSaveLevelRewardBoost += OnSaveLevelRewardBoost;
+            SaveSignals.Instance.onSaveWheelCoins += OnSaveWheelCoins;
+            SaveSignals.Instance.onSaveWheelEnergy += OnSaveWheelEnergy;
             SaveSignals.Instance.onSaveLong += OnSaveLong;
             SaveSignals.Instance.onChangeSoundState += OnSaveData;
             SaveSignals.Instance.onChangePitchState += OnSaveData;
@@ -56,7 +59,10 @@ namespace Managers
             if (SaveSignals.Instance != null)
             {
                 SaveSignals.Instance.onSave -= OnSaveData;
+                SaveSignals.Instance.onSaveLevelClear -= OnSaveLevelClear;
                 SaveSignals.Instance.onSaveLevelRewardBoost -= OnSaveLevelRewardBoost;
+                SaveSignals.Instance.onSaveWheelCoins -= OnSaveWheelCoins;
+                SaveSignals.Instance.onSaveWheelEnergy -= OnSaveWheelEnergy;
                 SaveSignals.Instance.onSaveLong -= OnSaveLong;
                 SaveSignals.Instance.onChangeSoundState -= OnSaveData;
                 SaveSignals.Instance.onChangePitchState -= OnSaveData;
@@ -91,9 +97,24 @@ namespace Managers
             _saveGameCommand.OnSaveData(saveType, value, saveFiles.ToString());
         }
 
+        private void OnSaveLevelClear(int unlockedLevelId, int money, int winsSinceRewardOffer)
+        {
+            _saveGameCommand.SaveLevelClear(unlockedLevelId, money, winsSinceRewardOffer, SaveFiles.SaveFile.ToString());
+        }
+
         private void OnSaveLevelRewardBoost(int levelId, int money)
         {
             _saveGameCommand.SaveLevelRewardBoost(levelId, money, SaveFiles.SaveFile.ToString());
+        }
+
+        private void OnSaveWheelCoins(int money, long spinUtcTicks)
+        {
+            _saveGameCommand.SaveWheelCoins(money, spinUtcTicks, SaveFiles.SaveFile.ToString());
+        }
+
+        private void OnSaveWheelEnergy(int energy, long nextRestoreUtcTicks, long spinUtcTicks)
+        {
+            _saveGameCommand.SaveWheelEnergy(energy, nextRestoreUtcTicks, spinUtcTicks, SaveFiles.SaveFile.ToString());
         }
 
         private void OnSaveLong(long value, SaveLoadStates saveType, SaveFiles saveFiles)

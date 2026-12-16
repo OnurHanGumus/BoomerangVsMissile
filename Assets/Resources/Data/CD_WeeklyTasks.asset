@@ -24,6 +24,17 @@ MonoBehaviour:
     HardRewardMax: 600
     RewardRoundStep: 10
     GrandPrizeReward: 1500
+    CoinMultipliers:
+      Tier1: 1
+      Tier2: 2
+      Tier3: 3
+      Tier4: 4
+      Tier5: 5
+      Tier6: 6
+      Tier7: 8
+      Tier8: 10
+      Tier9: 12
+      Tier10: 15
     EasyComboIndexMin: 1
     EasyComboIndexMax: 2
     MediumComboIndexMin: 2

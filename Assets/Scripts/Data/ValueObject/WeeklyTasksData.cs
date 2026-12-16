@@ -27,6 +27,21 @@ namespace Data.ValueObject
         [Min(5)] public int RewardRoundStep = 10;
         public int GrandPrizeReward = 1500;
 
+        [Tooltip("Applied to all six task rewards and the grand prize when the week is generated.")]
+        public TierCoinMultipliersData CoinMultipliers = new TierCoinMultipliersData
+        {
+            Tier1 = 1,
+            Tier2 = 2,
+            Tier3 = 3,
+            Tier4 = 4,
+            Tier5 = 5,
+            Tier6 = 6,
+            Tier7 = 8,
+            Tier8 = 10,
+            Tier9 = 12,
+            Tier10 = 15
+        };
+
         [Header("Combo Tier Index Ranges (CD_Comments index)")]
         public int EasyComboIndexMin = 1;
         public int EasyComboIndexMax = 2;

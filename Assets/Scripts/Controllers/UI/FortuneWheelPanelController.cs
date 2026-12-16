@@ -70,8 +70,10 @@ namespace Controllers.UI
         #region Private Variables
         private FortuneWheelData _data;
         private bool _isSpinning;
-        private bool _isRewardPending;
+        private bool _isResultPending;
         private int _pendingPrizeSectorIndex = -1;
+        private int _pendingPrizeAmount;
+        private int _coinMultiplier = 1;
         private long _lastSpinUtcTicks;
         private float _currentWheelAngle;
         private List<FortuneWheelSectorUI> _spawnedSectors = new List<FortuneWheelSectorUI>();
@@ -79,7 +81,7 @@ namespace Controllers.UI
         private float _cooldownUpdateTimer;
         private Tween _pointerFlickTween;
         private bool _hasPointerFlickTween;
-        private bool _hasWonResult;
+        private UISignals _uiSignals;
         private LocalizationSignals _localizationSignals;
         #endregion
 
@@ -195,6 +197,8 @@ namespace Controllers.UI
         #region Event Subscription
         private void SubscribeEvents()
         {
+            _uiSignals = UISignals.Instance;
+            _uiSignals.onOpenPanel += OnOpenPanel;
             if (FortuneWheelSignals.Instance != null)
             {
                 FortuneWheelSignals.Instance.onOpenFortuneWheel += OpenPanel;
@@ -208,6 +212,7 @@ namespace Controllers.UI
 
         private void UnsubscribeEvents()
         {
+            _uiSignals.onOpenPanel -= OnOpenPanel;
             if (FortuneWheelSignals.Instance != null)
             {
                 FortuneWheelSignals.Instance.onOpenFortuneWheel -= OpenPanel;
@@ -321,7 +326,7 @@ namespace Controllers.UI
                 FortuneWheelSectorUI sectorUI = sectorObj.GetComponent<FortuneWheelSectorUI>();
                 if (sectorUI != null)
                 {
-                    sectorUI.Setup(sectorData, coinSprite, lifeSprite, sliceTextColor);
+                    sectorUI.Setup(sectorData, coinSprite, lifeSprite, sliceTextColor, _coinMultiplier);
                     _spawnedSectors.Add(sectorUI);
                 }
             }
@@ -377,11 +382,41 @@ namespace Controllers.UI
         #endregion
 
         #region Open & Close Panel
-        public void OpenPanel()
+        private void OnOpenPanel(UIPanels panel)
         {
+            if (panel != UIPanels.FortuneWheelPanel || _isSpinning || _isResultPending)
+            {
+                return;
+            }
+
+            RefreshCoinPrizes();
             EnsureSectorsBuilt();
             UpdateUIState();
+        }
 
+        private void RefreshCoinPrizes()
+        {
+            BoomerangTierEnums tier = BoomerangTierEnums.Tier1;
+            while (tier < BoomerangTierEnums.Tier10 && BoomerangSignals.Instance.onIsTierUnlocked(tier + 1))
+            {
+                tier++;
+            }
+
+            int multiplier = _data.CoinMultipliers.GetMultiplier(tier);
+            if (multiplier == _coinMultiplier)
+            {
+                return;
+            }
+
+            _coinMultiplier = multiplier;
+            foreach (FortuneWheelSectorUI sector in _spawnedSectors)
+            {
+                sector.SetCoinMultiplier(multiplier);
+            }
+        }
+
+        public void OpenPanel()
+        {
             if (dialogContainer != null)
             {
                 dialogContainer.DOKill();
@@ -389,7 +424,7 @@ namespace Controllers.UI
                 dialogContainer.DOScale(Vector3.one, 0.25f).SetEase(Ease.OutBack).SetUpdate(true);
             }
 
-            UISignals.Instance.onOpenPanel?.Invoke(UIPanels.FortuneWheelPanel);
+            _uiSignals.onOpenPanel?.Invoke(UIPanels.FortuneWheelPanel);
         }
 
         public void ClosePanel()
@@ -399,13 +434,13 @@ namespace Controllers.UI
                 return;
             }
 
-            if (_isRewardPending)
+            if (_isResultPending)
             {
-                ClaimReward();
+                AcknowledgeResult();
             }
 
-            UISignals.Instance.onClosePanel?.Invoke(UIPanels.FortuneWheelPanel);
-            UISignals.Instance.onOpenPanel?.Invoke(UIPanels.StartPanel);
+            _uiSignals.onClosePanel?.Invoke(UIPanels.FortuneWheelPanel);
+            _uiSignals.onOpenPanel?.Invoke(UIPanels.StartPanel);
         }
 
         private void OnCloseButtonClicked()
@@ -422,9 +457,9 @@ namespace Controllers.UI
                 return;
             }
 
-            if (_isRewardPending)
+            if (_isResultPending)
             {
-                ClaimReward();
+                AcknowledgeResult();
                 UpdateUIState();
                 return;
             }
@@ -439,13 +474,15 @@ namespace Controllers.UI
 
         public void StartSpin()
         {
-            if (_isSpinning || !IsAvailable)
+            if (_isSpinning || _isResultPending || !IsAvailable)
             {
                 return;
             }
 
+            RefreshCoinPrizes();
             int targetSector = PickWeightedSector();
             _pendingPrizeSectorIndex = targetSector;
+            _pendingPrizeAmount = _data.Sectors[targetSector].GetPrizeAmount(_coinMultiplier);
             _isSpinning = true;
 
             if (closeButton != null)
@@ -466,7 +503,6 @@ namespace Controllers.UI
 
             spinButtonImage.sprite = spinActiveSprite;
             spinButtonImage.color = Color.white;
-            _hasWonResult = false;
 
             if (resultText != null)
             {
@@ -567,14 +603,16 @@ namespace Controllers.UI
 
         private void OnSpinEnded(int wonSectorIndex)
         {
+            if (!_isSpinning) return;
+
+            // The balance and cooldown must be saved together before the result is visible.
+            GrantDailyPrize(wonSectorIndex);
             _isSpinning = false;
-            _isRewardPending = true;
+            _isResultPending = true;
+            FortuneWheelSignals.Instance.onDailyWheelCooldownChanged();
 
             // Victory Haptics
             PitchSignals.Instance.onPlayPitch?.Invoke(PitchEnums.Win);
-
-            // Record cooldown UTC timestamp
-            RecordDailySpin();
 
             // Re-enable close button
             if (closeButton != null)
@@ -584,57 +622,45 @@ namespace Controllers.UI
             }
 
             // Display congratulatory prize result
-            FortuneWheelSectorData prize = _data.Sectors[wonSectorIndex];
-            _hasWonResult = true;
-            string rewardMessage = prize.PrizeType == FortuneWheelPrizeType.Coin
-                ? L10n.UI("wheel.won_coins", prize.Amount)
-                : L10n.UI("wheel.won_life", prize.Amount);
-
+            UpdateUIState();
             if (resultText != null)
             {
-                resultText.text = rewardMessage;
                 resultText.transform.DOKill();
                 resultText.transform.localScale = Vector3.one * 0.7f;
                 resultText.transform.DOScale(1f, 0.3f).SetEase(Ease.OutBack).SetUpdate(true);
             }
 
-            if (spinButtonText != null)
-            {
-                spinButtonText.text = L10n.UI("wheel.claim");
-            }
-
-            spinButtonImage.sprite = spinAvailableSprite;
-            spinButtonImage.color = Color.white;
-
-            if (spinButton != null)
-            {
-                spinButton.interactable = true;
-            }
-
             FortuneWheelSignals.Instance.onWheelSpinCompleted?.Invoke(wonSectorIndex);
         }
 
-        private void ClaimReward()
+        private string GetPendingPrizeMessage()
         {
-            if (!_isRewardPending || _pendingPrizeSectorIndex < 0 || _pendingPrizeSectorIndex >= _data.Sectors.Count)
-            {
-                return;
-            }
+            return _data.Sectors[_pendingPrizeSectorIndex].PrizeType == FortuneWheelPrizeType.Coin
+                ? L10n.UI("wheel.won_coins", _pendingPrizeAmount)
+                : L10n.UI("wheel.won_life", _pendingPrizeAmount);
+        }
 
-            FortuneWheelSectorData prize = _data.Sectors[_pendingPrizeSectorIndex];
-            _isRewardPending = false;
-            _hasWonResult = false;
+        private void GrantDailyPrize(int wonSectorIndex)
+        {
+            long spinUtcTicks = DateTime.UtcNow.Ticks;
+            switch (_data.Sectors[wonSectorIndex].PrizeType)
+            {
+                case FortuneWheelPrizeType.Coin:
+                    FortuneWheelSignals.Instance.onGrantWheelCoins(_pendingPrizeAmount, spinUtcTicks);
+                    break;
+                case FortuneWheelPrizeType.Life:
+                    FortuneWheelSignals.Instance.onGrantWheelEnergy(_pendingPrizeAmount, spinUtcTicks);
+                    break;
+                default:
+                    throw new ArgumentOutOfRangeException(nameof(wonSectorIndex));
+            }
+            _lastSpinUtcTicks = spinUtcTicks;
+        }
+
+        private void AcknowledgeResult()
+        {
+            _isResultPending = false;
             _pendingPrizeSectorIndex = -1;
-
-            if (prize.PrizeType == FortuneWheelPrizeType.Coin)
-            {
-                ScoreSignals.Instance.onScoreIncrease?.Invoke(ScoreTypeEnums.Money, prize.Amount);
-            }
-            else if (prize.PrizeType == FortuneWheelPrizeType.Life)
-            {
-                EnergySignals.Instance.onAddEnergy?.Invoke(prize.Amount);
-            }
-
             AudioSignals.Instance.onPlaySound(AudioSoundEnums.FortuneWheelClaim);
         }
 
@@ -700,13 +726,6 @@ namespace Controllers.UI
             return (cooldownTicks - elapsedTicks) / TimeSpan.TicksPerSecond;
         }
 
-        private void RecordDailySpin()
-        {
-            _lastSpinUtcTicks = DateTime.UtcNow.Ticks;
-            SaveSignals.Instance.onSaveLong?.Invoke(_lastSpinUtcTicks, SaveLoadStates.DailyWheelLastSpinTicks, SaveFiles.SaveFile);
-            FortuneWheelSignals.Instance.onDailyWheelCooldownChanged?.Invoke();
-        }
-
         private void LoadLastSpinTime()
         {
             if (SaveSignals.Instance != null)
@@ -722,20 +741,22 @@ namespace Controllers.UI
                 return;
             }
 
-            if (_isRewardPending)
+            if (_isResultPending)
             {
                 if (_pendingPrizeSectorIndex >= 0 && _pendingPrizeSectorIndex < _data.Sectors.Count && resultText != null)
                 {
-                    FortuneWheelSectorData pendingPrize = _data.Sectors[_pendingPrizeSectorIndex];
-                    resultText.text = pendingPrize.PrizeType == FortuneWheelPrizeType.Coin
-                        ? L10n.UI("wheel.won_coins", pendingPrize.Amount)
-                        : L10n.UI("wheel.won_life", pendingPrize.Amount);
+                    resultText.text = GetPendingPrizeMessage();
                 }
                 if (spinButtonText != null) spinButtonText.text = L10n.UI("wheel.claim");
                 if (spinButton != null) spinButton.interactable = true;
                 spinButtonImage.sprite = spinAvailableSprite;
                 spinButtonImage.color = Color.white;
                 return;
+            }
+
+            if (resultText != null)
+            {
+                resultText.text = L10n.UI("wheel.prompt");
             }
 
             long remainingSec = GetRemainingCooldownSeconds();
@@ -745,10 +766,6 @@ namespace Controllers.UI
                 if (spinButton != null) spinButton.interactable = true;
                 spinButtonImage.sprite = spinAvailableSprite;
                 spinButtonImage.color = Color.white;
-                if (resultText != null && !_hasWonResult)
-                {
-                    resultText.text = L10n.UI("wheel.prompt");
-                }
             }
             else
             {
@@ -758,10 +775,6 @@ namespace Controllers.UI
                 if (spinButton != null) spinButton.interactable = false;
                 spinButtonImage.sprite = spinCooldownSprite;
                 spinButtonImage.color = new Color(0.84f, 0.88f, 0.92f, 0.90f);
-                if (resultText != null && !_hasWonResult)
-                {
-                    resultText.text = L10n.UI("wheel.prompt");
-                }
             }
         }
         #endregion

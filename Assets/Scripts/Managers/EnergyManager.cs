@@ -64,6 +64,7 @@ namespace Managers
             EnergySignals.Instance.onTryConsumeEnergy += OnTryConsumeEnergy;
             EnergySignals.Instance.onIsStartFree += IsTutorialStartFree;
             EnergySignals.Instance.onAddEnergy += OnAddEnergy;
+            FortuneWheelSignals.Instance.onGrantWheelEnergy += AddEnergy;
             EnergySignals.Instance.onGetCurrentEnergy += OnGetCurrentEnergy;
             EnergySignals.Instance.onGetMaxEnergy += OnGetMaxEnergy;
             EnergySignals.Instance.onGetRemainingSeconds += OnGetRemainingSeconds;
@@ -71,6 +72,7 @@ namespace Managers
 
         private void UnsubscribeEvents()
         {
+            FortuneWheelSignals.Instance.onGrantWheelEnergy -= AddEnergy;
             if (EnergySignals.Instance != null)
             {
                 EnergySignals.Instance.onTryConsumeEnergy -= OnTryConsumeEnergy;
@@ -262,7 +264,9 @@ namespace Managers
             PitchSignals.Instance.onPlayPitch?.Invoke(PitchEnums.Win);
         }
 
-        private void OnAddEnergy(int amount)
+        private void OnAddEnergy(int amount) => AddEnergy(amount, 0L);
+
+        private void AddEnergy(int amount, long spinUtcTicks)
         {
             if (amount <= 0)
             {
@@ -273,15 +277,24 @@ namespace Managers
             EvaluateRegeneration(false);
 
             int maxEnergy = Mathf.Max(1, _data.MaxEnergy);
-            _currentEnergy += amount;
+            int newEnergy = _currentEnergy + amount;
+            long nextRestoreUtcTicks = newEnergy >= maxEnergy ? 0L : _nextRestoreUtcTicks;
 
-            if (_currentEnergy >= maxEnergy && _nextRestoreUtcTicks != 0L)
+            if (spinUtcTicks > 0L)
             {
-                _nextRestoreUtcTicks = 0L;
-                SaveNextRestoreTicks();
+                SaveSignals.Instance.onSaveWheelEnergy(newEnergy, nextRestoreUtcTicks, spinUtcTicks);
+            }
+            else
+            {
+                if (nextRestoreUtcTicks != _nextRestoreUtcTicks)
+                {
+                    SaveSignals.Instance.onSaveLong(nextRestoreUtcTicks, SaveLoadStates.EnergyNextRestoreTicks, SaveFiles.SaveFile);
+                }
+                SaveSignals.Instance.onSave(newEnergy, SaveLoadStates.Energy, SaveFiles.SaveFile);
             }
 
-            SaveCurrentEnergy();
+            _currentEnergy = newEnergy;
+            _nextRestoreUtcTicks = nextRestoreUtcTicks;
             BroadcastState(true);
 
             Debug.Log($"[EnergyManager] Added +{amount} Energy. Current Energy: {_currentEnergy}/{maxEnergy}");

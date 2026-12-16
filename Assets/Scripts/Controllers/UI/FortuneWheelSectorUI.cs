@@ -21,7 +21,7 @@ namespace Controllers.UI
 
         #endregion
 
-        public void Setup(FortuneWheelSectorData data, Sprite defaultCoinSprite = null, Sprite defaultLifeSprite = null, Color? textColor = null)
+        public void Setup(FortuneWheelSectorData data, Sprite defaultCoinSprite = null, Sprite defaultLifeSprite = null, Color? textColor = null, int coinMultiplier = 1)
         {
             _data = data;
 
@@ -53,16 +53,22 @@ namespace Controllers.UI
                     amountText.color = textColor.Value;
                 }
 
-                if (!string.IsNullOrEmpty(data.CustomLabel))
+                if (data.PrizeType == FortuneWheelPrizeType.Life)
                 {
-                    amountText.text = data.CustomLabel;
+                    amountText.text = string.IsNullOrEmpty(data.CustomLabel) ? $"+{data.Amount}" : data.CustomLabel;
                 }
                 else
                 {
-                    amountText.text = data.PrizeType == FortuneWheelPrizeType.Life
-                        ? $"+{data.Amount}"
-                        : $"{data.Amount}";
+                    SetCoinMultiplier(coinMultiplier);
                 }
+            }
+        }
+
+        public void SetCoinMultiplier(int multiplier)
+        {
+            if (_data.PrizeType == FortuneWheelPrizeType.Coin)
+            {
+                amountText.text = _data.GetPrizeAmount(multiplier).ToString();
             }
         }
 

@@ -17,6 +17,7 @@ namespace Signals
         public UnityAction<ScoreTypeEnums, int> onScoreIncrease = delegate { };
         public UnityAction<ScoreTypeEnums, int> onScoreDecrease = delegate { };
         public UnityAction<int> onHighScoreChanged = delegate { };
+        public UnityAction<int, int> onGrantLevelReward = delegate { };
         public UnityAction<int> onLevelRewardGranted = delegate { };
         public UnityAction<ThrowBonusData> onThrowBonusGranted = delegate { };
         public UnityAction onLevelRewardBoostClaimed = delegate { };

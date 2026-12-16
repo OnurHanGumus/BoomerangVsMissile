@@ -25,6 +25,21 @@ namespace Data.ValueObject
         [Tooltip("Angular jitter in degrees (+/-) so pointer does not stop on border.")]
         public float JitterDegrees = 9f;
 
+        [Tooltip("Coin prizes use the multiplier for the highest unlocked boomerang tier.")]
+        public TierCoinMultipliersData CoinMultipliers = new TierCoinMultipliersData
+        {
+            Tier1 = 1,
+            Tier2 = 2,
+            Tier3 = 3,
+            Tier4 = 4,
+            Tier5 = 6,
+            Tier6 = 10,
+            Tier7 = 15,
+            Tier8 = 20,
+            Tier9 = 25,
+            Tier10 = 30
+        };
+
         [Header("Default Prize Sectors (10 Sectors)")]
         public List<FortuneWheelSectorData> Sectors = new List<FortuneWheelSectorData>()
         {
