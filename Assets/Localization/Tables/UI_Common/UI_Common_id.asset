@@ -334,6 +334,14 @@ MonoBehaviour:
     m_Localized: DIAMBIL
     m_Metadata:
       m_Items: []
+  - m_Id: 764302329446400
+    m_Localized: Kebijakan Privasi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 764302375583744
+    m_Localized: Opsi Privasi
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds:

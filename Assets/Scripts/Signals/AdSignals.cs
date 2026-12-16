@@ -10,6 +10,9 @@ namespace Signals
 
         #region Public Variables
         public UnityAction onMobileAdsInitialized = delegate { };
+        public UnityAction<bool> onPrivacyOptionsAvailabilityChanged = delegate { };
+        public Func<bool> onIsPrivacyOptionsRequired = delegate { return false; };
+        public UnityAction<UnityAction> onShowPrivacyOptionsForm = delegate { };
         public UnityAction<UnityAction, UnityAction> onShowRewardedAd = delegate { };
         public UnityAction<UnityAction, UnityAction, UnityAction> onShowRewardedAdWithClose = delegate { };
         public UnityAction onPrepareRewardedAd = delegate { };

@@ -334,6 +334,14 @@ MonoBehaviour:
     m_Localized: TAGET
     m_Metadata:
       m_Items: []
+  - m_Id: 764302329446400
+    m_Localized: Privatlivspolitik
+    m_Metadata:
+      m_Items: []
+  - m_Id: 764302375583744
+    m_Localized: Privatlivsindstillinger
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds:

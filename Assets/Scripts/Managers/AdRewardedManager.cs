@@ -37,24 +37,18 @@ namespace Managers
             SubscribeEvents();
         }
 
-        private void Start()
-        {
-            // Both ad managers have subscribed by Start. Initialize the SDK once for both formats.
-            MobileAds.Initialize(_ => MobileAdsEventExecutor.ExecuteInUpdate(OnMobileAdsInitialized));
-        }
-
         private void OnMobileAdsInitialized()
         {
             if (_disposed || _isInitialized) return;
 
             _isInitialized = true;
-            AdSignals.Instance.onMobileAdsInitialized();
             RequestRewardedAd();
         }
 
         #region Event Subscription
         private void SubscribeEvents()
         {
+            AdSignals.Instance.onMobileAdsInitialized += OnMobileAdsInitialized;
             AdSignals.Instance.onShowRewardedAd += ShowRewardedAd;
             AdSignals.Instance.onShowRewardedAdWithClose += ShowRewardedAdWithClose;
             AdSignals.Instance.onPrepareRewardedAd += PrepareRewardedAd;
@@ -65,6 +59,7 @@ namespace Managers
         {
             if (AdSignals.Instance != null)
             {
+                AdSignals.Instance.onMobileAdsInitialized -= OnMobileAdsInitialized;
                 AdSignals.Instance.onShowRewardedAd -= ShowRewardedAd;
                 AdSignals.Instance.onShowRewardedAdWithClose -= ShowRewardedAdWithClose;
                 AdSignals.Instance.onPrepareRewardedAd -= PrepareRewardedAd;

@@ -331,6 +331,14 @@ MonoBehaviour:
     m_Localized: LUAT
     m_Metadata:
       m_Items: []
+  - m_Id: 764302329446400
+    m_Localized: "Politica de confiden\u021Bialitate"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 764302375583744
+    m_Localized: "Op\u021Biuni de confiden\u021Bialitate"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds:

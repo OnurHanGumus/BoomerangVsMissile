@@ -332,6 +332,14 @@ MonoBehaviour:
     m_Localized: SAATU
     m_Metadata:
       m_Items: []
+  - m_Id: 764302329446400
+    m_Localized: "Tietosuojak\xE4yt\xE4nt\xF6"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 764302375583744
+    m_Localized: Tietosuoja-asetukset
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds:

@@ -330,6 +330,14 @@ MonoBehaviour:
     m_Localized: TATT
     m_Metadata:
       m_Items: []
+  - m_Id: 764302329446400
+    m_Localized: "Personvernerkl\xE6ring"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 764302375583744
+    m_Localized: Personvernvalg
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds:

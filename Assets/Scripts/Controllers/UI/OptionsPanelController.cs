@@ -22,11 +22,15 @@ public class OptionsPanelController : MonoBehaviour
     [SerializeField] private Button languageButton;
     [SerializeField] private TextMeshProUGUI languageButtonText;
     [SerializeField] private LanguagePickerController languagePicker;
+    [SerializeField] private Button privacyPolicyButton;
+    [SerializeField] private string privacyPolicyUrl = "https://sites.google.com/view/missilevsboomerang/ana-sayfa";
+    [SerializeField] private Button privacyOptionsButton;
     #endregion
     #region Private Variables
     private bool _pitchActiveness;
     private float _musicVolume;
     private LocalizationSignals _localizationSignals;
+    private AdSignals _adSignals;
     #endregion
     #endregion
 
@@ -52,6 +56,12 @@ public class OptionsPanelController : MonoBehaviour
         _localizationSignals.onLocaleChanged += OnLocaleChanged;
         languageButton.onClick.AddListener(OpenLanguagePicker);
         RefreshLanguageButtonLabel(_localizationSignals.onGetCurrentLocale());
+
+        _adSignals = AdSignals.Instance;
+        _adSignals.onPrivacyOptionsAvailabilityChanged += OnPrivacyOptionsAvailabilityChanged;
+        privacyPolicyButton.onClick.AddListener(OpenPrivacyPolicy);
+        privacyOptionsButton.onClick.AddListener(OpenPrivacyOptions);
+        OnPrivacyOptionsAvailabilityChanged(_adSignals.onIsPrivacyOptionsRequired());
     }
 
     private void OnDestroy()
@@ -59,6 +69,9 @@ public class OptionsPanelController : MonoBehaviour
         musicVolumeSlider.onValueChanged.RemoveListener(OnMusicVolumeChanged);
         languageButton.onClick.RemoveListener(OpenLanguagePicker);
         _localizationSignals.onLocaleChanged -= OnLocaleChanged;
+        privacyPolicyButton.onClick.RemoveListener(OpenPrivacyPolicy);
+        privacyOptionsButton.onClick.RemoveListener(OpenPrivacyOptions);
+        _adSignals.onPrivacyOptionsAvailabilityChanged -= OnPrivacyOptionsAvailabilityChanged;
     }
 
     private void OnMusicVolumeChanged(float value)
@@ -101,6 +114,29 @@ public class OptionsPanelController : MonoBehaviour
     {
         AudioSignals.Instance.onPlaySound(AudioSoundEnums.Click);
         UISignals.Instance.onOpenPanel?.Invoke(UIPanels.SourcesPanel);
+    }
+
+    public void OpenPrivacyPolicy()
+    {
+        AudioSignals.Instance.onPlaySound(AudioSoundEnums.Click);
+        Application.OpenURL(privacyPolicyUrl);
+    }
+
+    public void OpenPrivacyOptions()
+    {
+        AudioSignals.Instance.onPlaySound(AudioSoundEnums.Click);
+        privacyOptionsButton.interactable = false;
+        _adSignals.onShowPrivacyOptionsForm(OnPrivacyOptionsClosed);
+    }
+
+    private void OnPrivacyOptionsClosed()
+    {
+        privacyOptionsButton.interactable = true;
+    }
+
+    private void OnPrivacyOptionsAvailabilityChanged(bool isRequired)
+    {
+        privacyOptionsButton.gameObject.SetActive(isRequired);
     }
 
     public void CloseOptionsPanel()

@@ -328,6 +328,14 @@ MonoBehaviour:
     m_Localized: "\xC1TV\xC9VE"
     m_Metadata:
       m_Items: []
+  - m_Id: 764302329446400
+    m_Localized: "Adatv\xE9delmi ir\xE1nyelvek"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 764302375583744
+    m_Localized: "Adatv\xE9delmi be\xE1ll\xEDt\xE1sok"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds:

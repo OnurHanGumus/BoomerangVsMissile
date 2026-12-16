@@ -1,0 +1,3 @@
+# Keep RichTap Haptics Android SDK classes accessed via Unity JNI (AndroidJavaClass/AndroidJavaObject)
+-keep class com.apprichtap.haptic.** { *; }
+-dontwarn com.apprichtap.haptic.**

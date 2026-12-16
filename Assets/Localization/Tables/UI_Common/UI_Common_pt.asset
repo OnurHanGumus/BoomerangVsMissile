@@ -328,6 +328,14 @@ MonoBehaviour:
     m_Localized: COLETADO
     m_Metadata:
       m_Items: []
+  - m_Id: 764302329446400
+    m_Localized: "Pol\xEDtica de Privacidade"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 764302375583744
+    m_Localized: "Op\xE7\xF5es de Privacidade"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds:
