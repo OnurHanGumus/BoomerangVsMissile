@@ -1,6 +1,8 @@
 using System;
 using Extensions;
 using GoogleMobileAds.Api;
+using GoogleMobileAds.Common;
+using Keys;
 using Signals;
 using UnityEngine;
 using UnityEngine.Events;
@@ -12,22 +14,13 @@ namespace Managers
         #region Self Variables
 
         #region Public Variables
-        public bool IsTest => isTest;
-        #endregion
-
-        #region Serialized Variables
-        [SerializeField] private bool isTest = true;
-        [SerializeField] private string rewardedId = "ca-app-pub-4708991160900195/8130269787";
+        public bool IsTest => AdUnitIds.IsTest;
         #endregion
 
         #region Private Variables
-#if UNITY_IOS
-        private const string TestRewardedId = "ca-app-pub-3940256099942544/1712485313";
-#else
-        private const string TestRewardedId = "ca-app-pub-3940256099942544/5224354917";
-#endif
         private RewardedAd _rewardedAd;
-        private AdRequest _adRequest;
+        private bool _isInitialized;
+        private bool _disposed;
         private UnityAction _pendingRewardCallback;
         private UnityAction _pendingRewardedCloseCallback;
         private UnityAction _pendingFailureCallback;
@@ -41,19 +34,22 @@ namespace Managers
         protected override void Awake()
         {
             base.Awake();
-            Init();
             SubscribeEvents();
         }
 
         private void Start()
         {
-            RequestRewardedAd();
+            // Both ad managers have subscribed by Start. Initialize the SDK once for both formats.
+            MobileAds.Initialize(_ => MobileAdsEventExecutor.ExecuteInUpdate(OnMobileAdsInitialized));
         }
 
-        private void Init()
+        private void OnMobileAdsInitialized()
         {
-            MobileAds.RaiseAdEventsOnUnityMainThread = true;
-            MobileAds.Initialize((InitializationStatus initStatus) => { });
+            if (_disposed || _isInitialized) return;
+
+            _isInitialized = true;
+            AdSignals.Instance.onMobileAdsInitialized();
+            RequestRewardedAd();
         }
 
         #region Event Subscription
@@ -78,6 +74,7 @@ namespace Managers
 
         protected override void OnDestroy()
         {
+            _disposed = true;
             base.OnDestroy();
             UnsubscribeEvents();
 
@@ -91,7 +88,7 @@ namespace Managers
 
         public void RequestRewardedAd()
         {
-            if (_isLoading || _isShowing)
+            if (!_isInitialized || _isLoading || _isShowing || _disposed)
             {
                 return;
             }
@@ -103,12 +100,8 @@ namespace Managers
             }
 
             _isLoading = true;
-            _adRequest = new AdRequest();
-            _adRequest.Keywords.Add("unity-admob-sample");
-
-            string adUnitId = isTest ? TestRewardedId : rewardedId;
-
-            RewardedAd.Load(adUnitId, _adRequest, OnAdLoaded);
+            RewardedAd.Load(AdUnitIds.Rewarded, new AdRequest(), (ad, error) =>
+                MobileAdsEventExecutor.ExecuteInUpdate(() => OnAdLoaded(ad, error)));
         }
 
         private void PrepareRewardedAd()
@@ -129,6 +122,12 @@ namespace Managers
                 return;
             }
 
+            if (_disposed)
+            {
+                ad.Destroy();
+                return;
+            }
+
             _rewardedAd = ad;
             RegisterAdEvents(_rewardedAd);
             AdSignals.Instance.onRewardedAdReady();
@@ -136,8 +135,10 @@ namespace Managers
 
         private void RegisterAdEvents(RewardedAd ad)
         {
-            ad.OnAdFullScreenContentClosed += () => HandleAdClosed(ad);
-            ad.OnAdFullScreenContentFailed += error => HandleAdFailedToOpen(ad, error);
+            ad.OnAdFullScreenContentClosed += () =>
+                MobileAdsEventExecutor.ExecuteInUpdate(() => HandleAdClosed(ad));
+            ad.OnAdFullScreenContentFailed += error =>
+                MobileAdsEventExecutor.ExecuteInUpdate(() => HandleAdFailedToOpen(ad, error));
         }
 
         private void HandleAdClosed(RewardedAd ad)
@@ -150,7 +151,7 @@ namespace Managers
 #if UNITY_EDITOR
             // In Unity Editor, if the tester closed the placeholder ad before Google's 5s countdown finished,
             // award the reward so testing works properly.
-            if (isTest && !_rewardGrantedForCurrentShow && _pendingRewardCallback != null)
+            if (IsTest && !_rewardGrantedForCurrentShow && _pendingRewardCallback != null)
             {
                 Debug.Log("[AdRewardedManager] Unity Editor test ad closed: awarding reward.");
                 GrantPendingReward();
@@ -169,7 +170,7 @@ namespace Managers
             Debug.LogWarning($"[AdRewardedManager] Rewarded ad failed to open full screen: {error}");
 
 #if UNITY_EDITOR
-            if (isTest && !_rewardGrantedForCurrentShow && _pendingRewardCallback != null)
+            if (IsTest && !_rewardGrantedForCurrentShow && _pendingRewardCallback != null)
             {
                 Debug.Log("[AdRewardedManager] Editor test fallback: awarding reward on open failure.");
                 GrantPendingReward();
@@ -231,19 +232,19 @@ namespace Managers
                 _pendingRewardCallback = onRewardEarned;
                 _pendingRewardedCloseCallback = onRewardedAdClosed;
                 _pendingFailureCallback = onAdFailedOrSkipped;
-                ad.Show(reward =>
+                ad.Show(reward => MobileAdsEventExecutor.ExecuteInUpdate(() =>
                 {
                     if (_isShowing && ad == _rewardedAd && !_rewardGrantedForCurrentShow)
                     {
                         Debug.Log($"[AdRewardedManager] User earned reward: {reward.Type} ({reward.Amount})");
                         GrantPendingReward();
                     }
-                });
+                }));
                 return;
             }
 
 #if UNITY_EDITOR
-            if (isTest)
+            if (IsTest)
             {
                 Debug.Log("[AdRewardedManager] Editor Simulation: Rewarded ad not cached yet, granting simulated reward.");
                 NotifyRewardEarned(onRewardEarned);

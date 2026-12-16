@@ -9,6 +9,7 @@ namespace Signals
         #region Self Variables
 
         #region Public Variables
+        public UnityAction onMobileAdsInitialized = delegate { };
         public UnityAction<UnityAction, UnityAction> onShowRewardedAd = delegate { };
         public UnityAction<UnityAction, UnityAction, UnityAction> onShowRewardedAdWithClose = delegate { };
         public UnityAction onPrepareRewardedAd = delegate { };

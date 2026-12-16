@@ -8747,6 +8747,14 @@ PrefabInstance:
       propertyPath: m_text
       value: 0/6
       objectReference: {fileID: 0}
+    - target: {fileID: 7249615259435154703, guid: 7384850aeead119499c6cdbd2cb882a8, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 90
+      objectReference: {fileID: 0}
+    - target: {fileID: 7249615259435154703, guid: 7384850aeead119499c6cdbd2cb882a8, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 50.39257
+      objectReference: {fileID: 0}
     - target: {fileID: 7461010774921552022, guid: 7384850aeead119499c6cdbd2cb882a8, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -21374,7 +21382,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 31e36a7d7dc7770439d8825959059f50, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  isTest: 1
   levelsRequiredForAd: 3
 --- !u!4 &1454551563
 Transform:

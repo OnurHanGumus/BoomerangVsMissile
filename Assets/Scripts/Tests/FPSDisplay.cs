@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class FPSDisplay : MonoBehaviour
 {
+#if SHOW_FPS && (UNITY_EDITOR || DEVELOPMENT_BUILD)
     #region Self Variables
 
     #region Public Variables
@@ -42,4 +43,5 @@ public class FPSDisplay : MonoBehaviour
         string text = string.Format("{0:0.0} ms ({1:0.} fps)", msec, fps);
         GUI.Label(rect, text, style);
     }
+#endif
 }
