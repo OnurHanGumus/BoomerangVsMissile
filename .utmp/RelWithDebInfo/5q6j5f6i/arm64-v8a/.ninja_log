@@ -1,5 +1,5 @@
 # ninja log v5
-2	242	8191954813913316	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	74f20ee1aa3201c
-242	399	8191954815334035	D:/Level_Up_Projects/BoomerangVsMissile/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/5q6j5f6i/obj/arm64-v8a/libswappywrapper.so	73fc96542d1f9376
 3	445	8192086249032730	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	74f20ee1aa3201c
 445	703	8192086251027867	D:/Level_Up_Projects/BoomerangVsMissile/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/5q6j5f6i/obj/arm64-v8a/libswappywrapper.so	73fc96542d1f9376
+1	265	8192115307494308	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	74f20ee1aa3201c
+266	549	8192115309837697	D:/Level_Up_Projects/BoomerangVsMissile/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/5q6j5f6i/obj/arm64-v8a/libswappywrapper.so	73fc96542d1f9376
